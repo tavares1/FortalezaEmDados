@@ -1,0 +1,2428 @@
+{
+  "metadata": {
+    "script": "scripts/sprint1/probe_endpoints.py",
+    "started_at_utc": "2026-12-29T17:38:15.141567+00:00",
+    "finished_at_utc": "2026-12-29T17:42:01.926614+00:00",
+    "user_agent": "Mozilla/5.0 (compatible; GenericHTTPClient/1.0)",
+    "min_host_interval_seconds": 1.05,
+    "timeout_seconds": 30.0,
+    "max_retries_per_call": 3,
+    "latency_runs_per_endpoint": 3,
+    "max_saved_sample_bytes": 5242880,
+    "total_endpoints_probed": 43
+  },
+  "derived_summaries": {
+    "fact_003_counts": {
+      "ckan_datasets_count": 640,
+      "ckan_groups_count": 12,
+      "ckan_organizations_count": 44,
+      "fortaleza_mapas_count": 546,
+      "fortaleza_mapas_categories_count": 9,
+      "fortaleza_mapas_subcategories_count": 60,
+      "fortaleza_mapas_by_type": {
+        "WMS": 46,
+        "MultiPolygon": 293,
+        "Point": 74,
+        "MultiPoint": 28,
+        "MultiLineString": 27,
+        "MAPPFOR": 29,
+        "Polygon": 43,
+        "LineString": 6
+      },
+      "fortaleza_mapas_geoserver_wms_layers": 124,
+      "fortaleza_mapas_geoserver_wfs_feature_types": 123,
+      "ide_sefin_wfs_feature_types": 319,
+      "ide_sefin_wms_named_layers": 358,
+      "ide_sefin_wfs_workspaces": {
+        "AEROLEVANTAMENTO": 125,
+        "CARTOGRAFIA_BASE": 12,
+        "IBGE": 2,
+        "LIMITES_ADMINISTRATIVOS": 9,
+        "OMI": 5,
+        "REDE_GEODESICA": 1,
+        "TRIBUTARIO": 153,
+        "USO_SOLO": 8,
+        "ZONEAMENTOS": 4
+      },
+      "ide_sefin_wms_workspaces": {
+        "AEROLEVANTAMENTO": 143,
+        "CAMADA_BASE": 1,
+        "CARTOGRAFIA_BASE": 12,
+        "IBGE": 4,
+        "IMAGEAMENTO": 17,
+        "LIMITES_ADMINISTRATIVOS": 9,
+        "OMI": 5,
+        "REDE_GEODESICA": 1,
+        "TRIBUTARIO": 153,
+        "USO_SOLO": 8,
+        "ZONEAMENTOS": 4,
+        "timeseries_area_edificada": 1
+      }
+    },
+    "fact_011_omi_metadata": {
+      "omi_wfs_layers": [
+        {
+          "name": "OMI:pgv_faces_quadra_valores",
+          "title": "Faces de quadra",
+          "abstract": "Valores unitários de terreno das faces de quadra do ano corrente e infraestrutura do trecho de logradouro da face.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "OMI:mercado_condominios_apartamento",
+          "title": "Preços de Mercado de Apartamentos",
+          "abstract": "Preços de mercado dos apartamentos e flats colhidos e geolocalizados pelo observatório urbano de valores (OUV) desde o ano de 2015 agrupados por condomínios. Esses preços não podem ser considerados como valores de mercado, pois são preços de oferta (\"de pedida\" do vendedor).",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "OMI:mercado_condominios_casas",
+          "title": "Preços de Mercado de Casas em Condominio",
+          "abstract": "",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "OMI:mercado_condominios_salas",
+          "title": "Preços de Mercado de Salas em Condominio",
+          "abstract": "",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "OMI:ouv_preco_mercado_terreno",
+          "title": "Preços de Mercado de Terreno",
+          "abstract": "Preços de mercado de terreno colhidos e geolocalizados pelo observatório urbano de valores (OUV) desde o ano de 2015. Esses preços não podem ser considerados como valores de mercado, pois são preços de oferta (\"de pedida\" do vendedor).",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        }
+      ],
+      "itbi_wfs_layers": [
+        {
+          "name": "TRIBUTARIO:itbi_dados",
+          "title": "Guias de ITBI",
+          "abstract": "",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2016",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2016",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2016.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2017",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2017",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2017.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2018",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2018",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2018.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2019",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2019",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2019.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2020",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2020",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2020.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2021",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2021",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2021.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        },
+        {
+          "name": "TRIBUTARIO:itbi_arrecadado_bairros_2022",
+          "title": "Valores Arrecadado de ITBI por Bairros - 2022",
+          "abstract": "A camada inclui os valores arrecadados de ITBI no regime de caixa. Agrupados por bairros de Fortaleza para o exercício de 2022.",
+          "default_crs": "urn:ogc:def:crs:EPSG::31984"
+        }
+      ],
+      "omi_terreno_fields": [
+        "territorial_id:int",
+        "classif_arquitetonica:string",
+        "cartografia:string",
+        "distrito:int",
+        "quadra:int",
+        "lote:int",
+        "faixa_area_terreno:string",
+        "endereco:string",
+        "bairro:string",
+        "longitude:number",
+        "latitude:number",
+        "x:number",
+        "y:number",
+        "testada:number",
+        "area_terreno:number",
+        "cota_terreno:number",
+        "esquina:int",
+        "ano_data_informacao:int",
+        "mes_data_informacao:int",
+        "data_informacao:date",
+        "preco_imovel:number",
+        "preco_imovel_unit:number",
+        "ativo:boolean",
+        "the_geom:Point"
+      ],
+      "omi_apartamento_fields": [
+        "cartografia:string",
+        "nomecondominio:string",
+        "endereco:string",
+        "tipo_condominio:string",
+        "tipo_uso:string",
+        "qtd_unidades:int",
+        "qtd_unidades_por_andar_condominio:int",
+        "qtd_pavimentos_condominio:int",
+        "qtd_elevadores:int",
+        "mediana_area_privativa:number",
+        "mediana_area_edificada:number",
+        "data_construcao:string",
+        "the_geom:Point",
+        "preco_imovel_mais_recente:number",
+        "mediana_preco_imovel_2005:number",
+        "mediana_preco_imovel_2006:number",
+        "mediana_preco_imovel_2007:number",
+        "mediana_preco_imovel_2008:number",
+        "mediana_preco_imovel_2009:number",
+        "mediana_preco_imovel_2010:number",
+        "mediana_preco_imovel_2011:number",
+        "mediana_preco_imovel_2012:number",
+        "mediana_preco_imovel_2013:number",
+        "mediana_preco_imovel_2014:number",
+        "mediana_preco_imovel_2015:number",
+        "mediana_preco_imovel_2016:number",
+        "mediana_preco_imovel_2017:number",
+        "mediana_preco_imovel_2018:number",
+        "mediana_preco_imovel_2019:number",
+        "mediana_preco_imovel_2020:number",
+        "mediana_preco_imovel_2021:number",
+        "mediana_preco_imovel_2022:number",
+        "mediana_preco_imovel_2023:number",
+        "mediana_preco_imovel_2024:number",
+        "qtd_dados:int",
+        "mediana_valor_venal_iptu_2024:number",
+        "nivel_avaliacao:number"
+      ],
+      "itbi_dados_fields": [
+        "tipo_beneficio:string",
+        "endereco:string",
+        "distrito:int",
+        "quadra:int",
+        "lote:int",
+        "exercicio_gi:int",
+        "data_cadastro_gi:date-time",
+        "area_terreno:number",
+        "fracao_ideal:number",
+        "area_privativa:number",
+        "area_comum:number",
+        "area_edificada:number",
+        "valor_venal_iptu:number",
+        "nivel_avaliacao_iptu:number",
+        "valor_base_calculo:number",
+        "valor_imposto:number",
+        "valor_imposto_beneficio:number",
+        "perc_beneficio:number",
+        "valor_m2_edificacao:number",
+        "valor_m2_terreno:number",
+        "situacao_quadra:string",
+        "idade:int",
+        "num_frentes:int",
+        "esquina:int",
+        "testada:number",
+        "qtd_pavimentos:int",
+        "qtd_unidades:int",
+        "andar:int",
+        "tipo_imovel:string",
+        "tipologia:string",
+        "padrao_construtivo:string",
+        "uso:string",
+        "ocupacao:string",
+        "geom:Point"
+      ]
+    },
+    "gtfs_ckan": {
+      "search_q_gtfs_count": 1,
+      "gtfs_package": {
+        "package_name": "especificacao-geral-feed-transito-gtfs-010-2025",
+        "package_title": "Especificação Geral sobre Feeds de Transporte Público (GTFS)",
+        "license_id": "other-open",
+        "license_title": "Other (Open)",
+        "organization": "Empresa de Transporte Urbano de Fortaleza - ETUFOR",
+        "resources": [
+          {
+            "name": "Especificação Geral de Feed de Trânsito - GTFS 03/2026",
+            "format": "ZIP",
+            "last_modified": "2026-04-01T13:13:56.823054",
+            "url": "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download/arquivo_google.zip"
+          }
+        ]
+      },
+      "gtfs_zip_probe": {
+        "url": "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download/arquivo_google.zip",
+        "http_status": 200,
+        "content_type": "application/zip",
+        "size_bytes": 8263085,
+        "sha256": "af67153827babe20fe022bd760bbbf7ab9c8305c9362896f6af3651dfbfb2fcc"
+      },
+      "transport_related_slugs_count": 32,
+      "transport_related_slugs": [
+        "dados_mobilidade_onibus_2015_gps_paradas_validacao",
+        "empresas_onibus",
+        "empresas_onibus_02_2015",
+        "especificacao-geral-feed-transito-gtfs-010-2025",
+        "estacoes-bicicletar",
+        "frota_onibus_fortaleza_02_2015",
+        "frota_onibus_fortaleza_04_2015",
+        "frota_onibus_fortaleza_06_2014",
+        "informacoes_rotas_onibus_03_2015",
+        "linhas_onibus_03_2015",
+        "linhas_onibus_2012",
+        "linhas_onibus_2013",
+        "linhas_onibus_2014",
+        "linhas_onibus_fortaleza",
+        "linhas_onibus_janeiro_marco_2015",
+        "mapa-horario-rotas-onibus-etufor",
+        "mapa-paradas-onibus-fortaleza-outubro-2025",
+        "mapa-terminiais-onibus-fortaleza",
+        "mappfor-acao-relevante-mobilidade",
+        "mappfor-obra-mobilidade",
+        "mobilidade-urbana-bicicletas-integradas",
+        "mobilidade-urbana-estacoes-bicicletar-mini",
+        "mobilidade-urbana-estacoes-bicicletar-prefeitura",
+        "mobilidade-urbana-estacoes-bicicletar-unimed",
+        "mobilidade-urbana-estacoes-de-carros-eletricos-compartilhados-vamo",
+        "mobilidade-urbana-faixas-exclusivas-para-brt",
+        "mobilidade-urbana-terminais-de-onibus",
+        "paradas_onibus_03_2015",
+        "pda-etufor",
+        "pontos_controle_onibus_fortaleza",
+        "transporte-escolar",
+        "viagens-bicicletar"
+      ]
+    },
+    "querido_diario_2304400": {
+      "ref_url_error": "run1: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010); run2: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010); run3: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)",
+      "current_cities_final_url": "https://api.queridodiario.org.br/cities/2304400",
+      "current_cities_http_status": 200,
+      "current_cities_payload": {
+        "city": {
+          "territory_id": "2304400",
+          "territory_name": "Fortaleza",
+          "state_code": "CE",
+          "publication_urls": [
+            "https://diariooficial.fortaleza.ce.gov.br/"
+          ],
+          "level": "1",
+          "availability_date": ""
+        }
+      },
+      "current_gazettes_final_url": "https://api.queridodiario.org.br/gazettes?territory_ids=2304400&size=5",
+      "current_gazettes_http_status": 200,
+      "current_gazettes_total": 0,
+      "current_gazettes_error": null
+    },
+    "fact_014_checks": {
+      "inpe_ref_http_status": 404,
+      "inpe_v1_root_http_status": 200,
+      "inpe_v1_collections_count": 80,
+      "inpe_v1_search_s2_matched": 228,
+      "inpe_cog_range_http_status": 206,
+      "inpe_official_notice_paragraphs": [
+        "Informamos que, a partir de hoje, 24 de novembro de 2026, está sendo disponibilizado o sistema de autenticação para acesso aos dados da plataforma. A implementação tem como objetivo aprimorar o controle de acesso e proporcionar maior segurança na utilização dos dados e recursos disponibilizados. Com essa mudança, os códigos, scripts e aplicações que atualmente acessam os dados sem autenticação deverão ser adaptados para utilizar as credenciais de acesso fornecidas pela plataforma.",
+        "Para permitir uma transição gradual, os usuários terão até “04 de janeiro de 2027” para realizar as adequações necessárias. Durante esse período, o acesso sem autenticação continuará sendo permitido, possibilitando que os usuários migrem seus códigos e aplicações sem interrupções inesperadas em seus fluxos de trabalho.",
+        "Após o término desse prazo, a autenticação será obrigatória para acessar os dados.",
+        "As instruções sobre o processo de autenticação, incluindo a geração e utilização das credenciais de acesso, estão disponíveis na Documentação online."
+      ],
+      "inmet_automatic_total": 662,
+      "inmet_manual_total": 86,
+      "inmet_ce_automatic_count": 14,
+      "inmet_ce_automatic_stations": [
+        {
+          "CD_ESTACAO": "A360",
+          "DC_NOME": "ACARAU",
+          "CD_SITUACAO": "Pane",
+          "DT_INICIO_OPERACAO": "2009-04-21T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A315",
+          "DC_NOME": "BARBALHA",
+          "CD_SITUACAO": "Pane",
+          "DT_INICIO_OPERACAO": "2007-05-30T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A347",
+          "DC_NOME": "CAMPOS SALES",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2008-03-06T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A342",
+          "DC_NOME": "CRATEUS",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2008-12-10T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A314",
+          "DC_NOME": "GUARAMIRANGA",
+          "CD_SITUACAO": "Pane",
+          "DT_INICIO_OPERACAO": "2007-05-25T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A319",
+          "DC_NOME": "IGUATU",
+          "CD_SITUACAO": "Pane",
+          "DT_INICIO_OPERACAO": "2007-05-29T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A359",
+          "DC_NOME": "ITAPIPOCA",
+          "CD_SITUACAO": "Pane",
+          "DT_INICIO_OPERACAO": "2008-09-04T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A358",
+          "DC_NOME": "JAGUARIBE",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2008-09-09T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A332",
+          "DC_NOME": "MORADA NOVA",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2007-08-23T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A369",
+          "DC_NOME": "QUIXADA",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2018-03-19T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A325",
+          "DC_NOME": "QUIXERAMOBIM",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2007-07-08T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A306",
+          "DC_NOME": "SOBRAL",
+          "CD_SITUACAO": "Pane",
+          "DT_INICIO_OPERACAO": "2003-02-11T22:00:00.000-02:00"
+        },
+        {
+          "CD_ESTACAO": "A324",
+          "DC_NOME": "TAUA",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2007-07-11T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "A368",
+          "DC_NOME": "TIANGUA",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "2018-03-14T21:00:00.000-03:00"
+        }
+      ],
+      "inmet_ce_manual_count": 2,
+      "inmet_ce_manual_stations": [
+        {
+          "CD_ESTACAO": "82588",
+          "DC_NOME": "MORADA NOVA",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "1962-09-30T21:00:00.000-03:00"
+        },
+        {
+          "CD_ESTACAO": "82586",
+          "DC_NOME": "QUIXERAMOBIM",
+          "CD_SITUACAO": "Operante",
+          "DT_INICIO_OPERACAO": "1895-12-31T21:00:00.000-03:00"
+        }
+      ],
+      "inmet_fortaleza_present_in_catalog": false,
+      "inmet_6m_anon_status": 204,
+      "inmet_12m_anon_status": 204,
+      "inmet_token_route_response": "CHAVE INVÁLIDA!",
+      "inmet_bulk_2026_zip_head_status": 200,
+      "inmet_bulk_2026_zip_size_bytes": 90261887
+    },
+    "ibge_4714_fortaleza_2022": {
+      "93_População residente": {
+        "unidade": "Pessoas",
+        "serie": {
+          "2022": "2428708"
+        }
+      },
+      "6318_Área da unidade territorial": {
+        "unidade": "Quilômetros quadrados",
+        "serie": {
+          "2022": "312.353"
+        }
+      },
+      "614_Densidade demográfica": {
+        "unidade": "Habitante por quilômetro quadrado",
+        "serie": {
+          "2022": "7775.52"
+        }
+      }
+    },
+    "supesp_check": {
+      "default_tls_error": "run1: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010); run2: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010); run3: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
+      "os_tls_http_status": 403,
+      "os_tls_raw_error": "HTTP 403: <html><head><title>Error Page</title></head> <body>The requested URL was rejected. Please consult with your administrator.<br/><br/> Your support ID is 8f34b748-1dcb-44c3-a1ac-b4c7ccef0023<h2>Error 403 - Forbidden</h2>F5 site: b-sp4-sao<br/><br/><a href='javascript:history.back();'>[Go Back]</a></bo",
+      "alt_domain_http_status": 403,
+      "alt_domain_raw_error": "HTTP 403: <html><head><title>Error Page</title></head> <body>The requested URL was rejected. Please consult with your administrator.<br/><br/> Your support ID is 3cafaa6c-83f9-43ed-a600-6aa1fc26ba05<h2>Error 403 - Forbidden</h2>F5 site: sp4-sao<br/><br/><a href='javascript:history.back();'>[Go Back]</a></body"
+    }
+  },
+  "endpoints": [
+    {
+      "id": "fortaleza_mapas_categories",
+      "source_group": "Fortaleza em Mapas",
+      "endpoint_name": "API v1 — Categories",
+      "url_reference": "https://mapas.fortaleza.ce.gov.br/api/v1/categories",
+      "url_tested": "https://mapas.fortaleza.ce.gov.br/api/v1/categories",
+      "final_url": "https://mapas.fortaleza.ce.gov.br/api/v1/categories",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        462.57,
+        412.9,
+        373.25
+      ],
+      "latency_ms_median": 412.9,
+      "attempts_total": 3,
+      "size_bytes": 1242,
+      "auth_required": "nenhuma_observada",
+      "item_count": 9,
+      "schema_fields": [
+        "description",
+        "id",
+        "name"
+      ],
+      "sha256": "1619ca6a99044b2a4aabd6539427f457610d3a34c52201324bbefcc0c336c28a",
+      "sample_file": "data/sprint1/endpoints/samples/fortaleza_mapas_categories.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Eixos temáticos do Fortaleza em Mapas (Ipplan).",
+      "collected_at_utc": "2026-12-29T17:38:17.616790+00:00"
+    },
+    {
+      "id": "fortaleza_mapas_subcategories",
+      "source_group": "Fortaleza em Mapas",
+      "endpoint_name": "API v1 — Subcategories",
+      "url_reference": "https://mapas.fortaleza.ce.gov.br/api/v1/subcategories",
+      "url_tested": "https://mapas.fortaleza.ce.gov.br/api/v1/subcategories",
+      "final_url": "https://mapas.fortaleza.ce.gov.br/api/v1/subcategories",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        516.68,
+        579.2,
+        512.57
+      ],
+      "latency_ms_median": 516.68,
+      "attempts_total": 3,
+      "size_bytes": 8729,
+      "auth_required": "nenhuma_observada",
+      "item_count": 60,
+      "schema_fields": [
+        "category",
+        "description",
+        "id",
+        "name"
+      ],
+      "sha256": "32a37e1cc88dc630ff44a6215cb3a1ced5e4ee4d32810def3ef5673ac61852d2",
+      "sample_file": "data/sprint1/endpoints/samples/fortaleza_mapas_subcategories.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Subcategorias temáticas.",
+      "collected_at_utc": "2026-12-29T17:38:20.924341+00:00"
+    },
+    {
+      "id": "fortaleza_mapas_maps",
+      "source_group": "Fortaleza em Mapas",
+      "endpoint_name": "API v1 — Maps (Catálogo)",
+      "url_reference": "https://mapas.fortaleza.ce.gov.br/api/v1/maps",
+      "url_tested": "https://mapas.fortaleza.ce.gov.br/api/v1/maps",
+      "final_url": "https://mapas.fortaleza.ce.gov.br/api/v1/maps",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        482.77,
+        522.38,
+        525.85
+      ],
+      "latency_ms_median": 522.38,
+      "attempts_total": 3,
+      "size_bytes": 192433,
+      "auth_required": "nenhuma_observada",
+      "item_count": 546,
+      "schema_fields": [
+        "description",
+        "id",
+        "name",
+        "source",
+        "subcategory",
+        "type",
+        "year"
+      ],
+      "sha256": "be4846b53967edf427cfbe178d9ea001c86a83c5bab16903a3437331a85406bb",
+      "sample_file": "data/sprint1/endpoints/samples/fortaleza_mapas_maps.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Catálogo completo de mapas publicados; usado para auditar FACT-003.",
+      "collected_at_utc": "2026-12-29T17:38:24.092615+00:00"
+    },
+    {
+      "id": "fortaleza_mapas_geojson_bairros",
+      "source_group": "Fortaleza em Mapas",
+      "endpoint_name": "API v1 — GeoJSON (id=21 Bairros)",
+      "url_reference": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson",
+      "url_tested": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=21",
+      "final_url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=21",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        1179.61,
+        1094.96,
+        1042.45
+      ],
+      "latency_ms_median": 1094.96,
+      "attempts_total": 3,
+      "size_bytes": 830507,
+      "auth_required": "nenhuma_observada",
+      "item_count": 121,
+      "schema_fields": [
+        "type",
+        "features[].id",
+        "features[].geometry.type",
+        "properties.Código da  Região",
+        "properties.Código do  Bairro",
+        "properties.Código do  IBGE",
+        "properties.Fonte",
+        "properties.Nome",
+        "properties.Regional Antiga",
+        "properties.Regional Atual",
+        "properties.Território",
+        "properties.ano_ref",
+        "properties.data",
+        "properties.epsg_codif",
+        "properties.id",
+        "properties.Área (ha)"
+      ],
+      "sha256": "66e0ac3e54deccff978f0e5976dbe1418ca37a0dd50ba3f5cf8c691d73348343",
+      "sample_file": "data/sprint1/endpoints/samples/fortaleza_mapas_geojson_bairros.geojson",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Parâmetro obrigatório ?id=<int>; id=21 corresponde aos 121 Bairros de Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:38:27.940413+00:00"
+    },
+    {
+      "id": "fortaleza_mapas_geoserver_wms",
+      "source_group": "Fortaleza em Mapas",
+      "endpoint_name": "GeoServer OWS — WMS GetCapabilities",
+      "url_reference": "https://mapas.fortaleza.ce.gov.br/api/geoserver/ows",
+      "url_tested": "https://mapas.fortaleza.ce.gov.br/api/geoserver/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+      "final_url": "https://mapas.fortaleza.ce.gov.br/api/geoserver/ows?service=WMS&version=1.3.0&request=GetCapabilities",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/xml; charset=UTF-8",
+      "latency_ms_runs": [
+        510.45,
+        497.02,
+        476.35
+      ],
+      "latency_ms_median": 497.02,
+      "attempts_total": 3,
+      "size_bytes": 391710,
+      "auth_required": "nenhuma_observada",
+      "item_count": 124,
+      "schema_fields": [
+        "WMS_Capabilities",
+        "Layer.Name",
+        "Layer.Title",
+        "Layer.Abstract",
+        "Layer.CRS"
+      ],
+      "sha256": "38a3f65c295231b2040e3d2ab1ec47c526338e752a599293ec9fd3a5ae7ca158",
+      "sample_file": "data/sprint1/endpoints/samples/fortaleza_mapas_geoserver_wms.xml",
+      "raw_error": null,
+      "extra": {
+        "workspaces": {
+          "AGUA_ESGOTO": 12,
+          "ASSISTENCIA_SOCIAL": 6,
+          "ATIVIDADES_ECONOMICAS": 4,
+          "CULTURA_ESPORTE_LAZER": 7,
+          "GAS": 2,
+          "INTERNET": 4,
+          "LIMITES_ADMINISTRATIVOS": 27,
+          "LIMPEZA_PUBLICA": 28,
+          "PATRIMONIO_HISTORICO_CULTURAL": 10,
+          "SAUDE": 22,
+          "SAUDE_ANIMAL": 2
+        }
+      },
+      "notes": "Serviço OGC WMS 1.3.0 via proxy GeoServer do Ipplan.",
+      "collected_at_utc": "2026-12-29T17:38:30.520934+00:00"
+    },
+    {
+      "id": "fortaleza_mapas_geoserver_wfs",
+      "source_group": "Fortaleza em Mapas",
+      "endpoint_name": "GeoServer OWS — WFS GetCapabilities",
+      "url_reference": "https://mapas.fortaleza.ce.gov.br/api/geoserver/ows",
+      "url_tested": "https://mapas.fortaleza.ce.gov.br/api/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities",
+      "final_url": "https://mapas.fortaleza.ce.gov.br/api/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/xml; charset=UTF-8",
+      "latency_ms_runs": [
+        442.23,
+        443.22,
+        450.93
+      ],
+      "latency_ms_median": 443.22,
+      "attempts_total": 3,
+      "size_bytes": 167234,
+      "auth_required": "nenhuma_observada",
+      "item_count": 123,
+      "schema_fields": [
+        "WFS_Capabilities",
+        "FeatureType.Name",
+        "FeatureType.Title",
+        "FeatureType.Abstract",
+        "FeatureType.DefaultCRS"
+      ],
+      "sha256": "c57195f52fcd9f7f790295d18c32acb34fdc18a9d439d06b3c4b4d2cd4a5fd75",
+      "sample_file": "data/sprint1/endpoints/samples/fortaleza_mapas_geoserver_wfs.xml",
+      "raw_error": null,
+      "extra": {
+        "workspaces": {
+          "AGUA_ESGOTO": 12,
+          "ASSISTENCIA_SOCIAL": 6,
+          "ATIVIDADES_ECONOMICAS": 4,
+          "CULTURA_ESPORTE_LAZER": 7,
+          "GAS": 2,
+          "INTERNET": 4,
+          "LIMITES_ADMINISTRATIVOS": 27,
+          "LIMPEZA_PUBLICA": 28,
+          "PATRIMONIO_HISTORICO_CULTURAL": 10,
+          "SAUDE": 21,
+          "SAUDE_ANIMAL": 2
+        }
+      },
+      "notes": "Serviço OGC WFS 2.0.0 via proxy GeoServer do Ipplan.",
+      "collected_at_utc": "2026-12-29T17:38:33.638021+00:00"
+    },
+    {
+      "id": "ckan_package_list",
+      "source_group": "CKAN Fortaleza",
+      "endpoint_name": "CKAN API v3 — package_list",
+      "url_reference": "https://dados.fortaleza.ce.gov.br/api/3/action/package_list",
+      "url_tested": "https://dados.fortaleza.ce.gov.br/api/3/action/package_list",
+      "final_url": "https://dados.fortaleza.ce.gov.br/api/3/action/package_list",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json;charset=utf-8",
+      "latency_ms_runs": [
+        388.48,
+        362.73,
+        382.87
+      ],
+      "latency_ms_median": 382.87,
+      "attempts_total": 3,
+      "size_bytes": 19938,
+      "auth_required": "nenhuma_observada",
+      "item_count": 640,
+      "schema_fields": [
+        "help",
+        "success",
+        "result"
+      ],
+      "sha256": "6ed0b53bf0ba45f7e38332f2a3614ca0cb177ec24db22a7801d71d74ae8db081",
+      "sample_file": "data/sprint1/endpoints/samples/ckan_package_list.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Lista completa de slugs de datasets; audita FACT-003.",
+      "collected_at_utc": "2026-12-29T17:38:36.123205+00:00"
+    },
+    {
+      "id": "ckan_group_list",
+      "source_group": "CKAN Fortaleza",
+      "endpoint_name": "CKAN API v3 — group_list",
+      "url_reference": "https://dados.fortaleza.ce.gov.br/api/3/action/",
+      "url_tested": "https://dados.fortaleza.ce.gov.br/api/3/action/group_list",
+      "final_url": "https://dados.fortaleza.ce.gov.br/api/3/action/group_list",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json;charset=utf-8",
+      "latency_ms_runs": [
+        363.11,
+        360.76,
+        363.83
+      ],
+      "latency_ms_median": 363.11,
+      "attempts_total": 3,
+      "size_bytes": 273,
+      "auth_required": "nenhuma_observada",
+      "item_count": 12,
+      "schema_fields": [
+        "help",
+        "success",
+        "result"
+      ],
+      "sha256": "6cc6cc3ee23fc5de98f136960c04258711312dae318d1954da2ce056a722a96b",
+      "sample_file": "data/sprint1/endpoints/samples/ckan_group_list.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Contagem de grupos temáticos (ref. cita 12 grupos).",
+      "collected_at_utc": "2026-12-29T17:38:39.253847+00:00"
+    },
+    {
+      "id": "ckan_organization_list",
+      "source_group": "CKAN Fortaleza",
+      "endpoint_name": "CKAN API v3 — organization_list",
+      "url_reference": "https://dados.fortaleza.ce.gov.br/api/3/action/",
+      "url_tested": "https://dados.fortaleza.ce.gov.br/api/3/action/organization_list",
+      "final_url": "https://dados.fortaleza.ce.gov.br/api/3/action/organization_list",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json;charset=utf-8",
+      "latency_ms_runs": [
+        368.68,
+        357.97,
+        368.82
+      ],
+      "latency_ms_median": 368.68,
+      "attempts_total": 3,
+      "size_bytes": 548,
+      "auth_required": "nenhuma_observada",
+      "item_count": 44,
+      "schema_fields": [
+        "help",
+        "success",
+        "result"
+      ],
+      "sha256": "f4f2d198cb23b0d6f6148aacdc486a6b4686bb63d924132787b57d4ddf9ffd3d",
+      "sample_file": "data/sprint1/endpoints/samples/ckan_organization_list.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Contagem de organizações publicadoras (ref. cita 44 organizações).",
+      "collected_at_utc": "2026-12-29T17:38:42.406086+00:00"
+    },
+    {
+      "id": "ckan_package_show_gtfs",
+      "source_group": "CKAN Fortaleza",
+      "endpoint_name": "CKAN API v3 — package_show (GTFS)",
+      "url_reference": "https://dados.fortaleza.ce.gov.br/api/3/action/package_show",
+      "url_tested": "https://dados.fortaleza.ce.gov.br/api/3/action/package_show?id=especificacao-geral-feed-transito-gtfs-010-2025",
+      "final_url": "https://dados.fortaleza.ce.gov.br/api/3/action/package_show?id=especificacao-geral-feed-transito-gtfs-010-2025",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json;charset=utf-8",
+      "latency_ms_runs": [
+        402.31,
+        384.39,
+        380.76
+      ],
+      "latency_ms_median": 384.39,
+      "attempts_total": 3,
+      "size_bytes": 3197,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "author",
+        "author_email",
+        "creator_user_id",
+        "extras",
+        "groups",
+        "id",
+        "isopen",
+        "license_id",
+        "license_title",
+        "maintainer",
+        "maintainer_email",
+        "metadata_created",
+        "metadata_modified",
+        "name",
+        "notes",
+        "num_resources",
+        "num_tags",
+        "organization",
+        "owner_org",
+        "private",
+        "relationships_as_object",
+        "relationships_as_subject",
+        "resources",
+        "state",
+        "tags",
+        "title",
+        "tracking_summary",
+        "type",
+        "url",
+        "version"
+      ],
+      "sha256": "5f57602e9721cbf73ee701874ccbc78eb7a39a727382c1da479059754683e4e6",
+      "sample_file": "data/sprint1/endpoints/samples/ckan_package_show_gtfs.json",
+      "raw_error": null,
+      "extra": {
+        "package_name": "especificacao-geral-feed-transito-gtfs-010-2025",
+        "package_title": "Especificação Geral sobre Feeds de Transporte Público (GTFS)",
+        "license_id": "other-open",
+        "license_title": "Other (Open)",
+        "organization": "Empresa de Transporte Urbano de Fortaleza - ETUFOR",
+        "resources": [
+          {
+            "name": "Especificação Geral de Feed de Trânsito - GTFS 03/2026",
+            "format": "ZIP",
+            "last_modified": "2026-04-01T13:13:56.823054",
+            "url": "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download/arquivo_google.zip"
+          }
+        ]
+      },
+      "notes": "Metadados completos do dataset GTFS publicado no CKAN Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:38:45.554069+00:00"
+    },
+    {
+      "id": "ckan_package_search_gtfs",
+      "source_group": "CKAN Fortaleza",
+      "endpoint_name": "CKAN API v3 — package_search (q=gtfs)",
+      "url_reference": "https://dados.fortaleza.ce.gov.br/api/3/action/",
+      "url_tested": "https://dados.fortaleza.ce.gov.br/api/3/action/package_search?q=gtfs&rows=10",
+      "final_url": "https://dados.fortaleza.ce.gov.br/api/3/action/package_search?q=gtfs&rows=10",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json;charset=utf-8",
+      "latency_ms_runs": [
+        370.35,
+        386.98,
+        373.03
+      ],
+      "latency_ms_median": 373.03,
+      "attempts_total": 3,
+      "size_bytes": 3213,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "author",
+        "author_email",
+        "creator_user_id",
+        "extras",
+        "groups",
+        "id",
+        "isopen",
+        "license_id",
+        "license_title",
+        "maintainer",
+        "maintainer_email",
+        "metadata_created",
+        "metadata_modified",
+        "name",
+        "notes",
+        "num_resources",
+        "num_tags",
+        "organization",
+        "owner_org",
+        "private",
+        "relationships_as_object",
+        "relationships_as_subject",
+        "resources",
+        "state",
+        "tags",
+        "title",
+        "type",
+        "url",
+        "version"
+      ],
+      "sha256": "4b881cf69db18053e84feef97de8dc1ddc4fcf32346c4f8acb71a051493adfb7",
+      "sample_file": "data/sprint1/endpoints/samples/ckan_package_search_gtfs.json",
+      "raw_error": null,
+      "extra": {
+        "total_matched": 1
+      },
+      "notes": "Verificação de disponibilidade de GTFS no CKAN Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:38:48.726030+00:00"
+    },
+    {
+      "id": "ckan_gtfs_zip_head",
+      "source_group": "CKAN Fortaleza",
+      "endpoint_name": "Recurso GTFS ZIP — HEAD + SHA-256 streaming",
+      "url_reference": "https://dados.fortaleza.ce.gov.br/dataset/especificacao-geral-feed-transito-gtfs-010-2025",
+      "url_tested": "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download/arquivo_google.zip",
+      "final_url": "https://dados.fortaleza.ce.gov.br/dataset/d6f1e64c-aca3-4867-8f39-53b7c9c2d211/resource/7058bfbe-5ba2-45f4-9a91-af1508a7c05b/download/arquivo_google.zip",
+      "method": "HEAD",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/zip",
+      "latency_ms_runs": [
+        407.18,
+        440.99,
+        585.1
+      ],
+      "latency_ms_median": 440.99,
+      "attempts_total": 3,
+      "size_bytes": 8263085,
+      "auth_required": "nenhuma_observada",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "af67153827babe20fe022bd760bbbf7ab9c8305c9362896f6af3651dfbfb2fcc",
+      "sample_file": null,
+      "raw_error": null,
+      "extra": {},
+      "notes": "Arquivo > 5 MB não salvo no repositório; SHA-256 e tamanho coletados em streaming.",
+      "collected_at_utc": "2026-12-29T17:38:57.053605+00:00"
+    },
+    {
+      "id": "ide_sefin_portal_geoservicos",
+      "source_group": "IDE-SEFIN",
+      "endpoint_name": "Portal — Página Geoserviços",
+      "url_reference": "https://ide.sefin.fortaleza.ce.gov.br/geoservicos",
+      "url_tested": "https://ide.sefin.fortaleza.ce.gov.br/geoservicos",
+      "final_url": "https://ide.sefin.fortaleza.ce.gov.br/geoservicos",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/html; charset=utf-8",
+      "latency_ms_runs": [
+        411.04,
+        443.41,
+        422.64
+      ],
+      "latency_ms_median": 422.64,
+      "attempts_total": 3,
+      "size_bytes": 33436,
+      "auth_required": "nenhuma_observada",
+      "item_count": 13,
+      "schema_fields": [
+        "html.title",
+        "a[href]"
+      ],
+      "sha256": "1a88fd852faf7fc3cde7363b6bd1a0a5705f56131bd8c45d10cda6e5c9c6fdc0",
+      "sample_file": "data/sprint1/endpoints/samples/ide_sefin_portal_geoservicos.html",
+      "raw_error": null,
+      "extra": {
+        "html_title": "IDE-SEFIN"
+      },
+      "notes": "Página oficial da IDE-SEFIN que referencia os endpoints GeoServer WMS/WFS/WCS.",
+      "collected_at_utc": "2026-12-29T17:38:59.576352+00:00"
+    },
+    {
+      "id": "ide_sefin_wfs_capabilities",
+      "source_group": "IDE-SEFIN",
+      "endpoint_name": "GeoServer — WFS 2.0.0 GetCapabilities",
+      "url_reference": "https://ide.sefin.fortaleza.ce.gov.br/geoservicos",
+      "url_tested": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+      "final_url": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/xml",
+      "latency_ms_runs": [
+        620.27,
+        546.88,
+        518.91
+      ],
+      "latency_ms_median": 546.88,
+      "attempts_total": 3,
+      "size_bytes": 390780,
+      "auth_required": "nenhuma_observada",
+      "item_count": 319,
+      "schema_fields": [
+        "WFS_Capabilities",
+        "FeatureType.Name",
+        "FeatureType.Title",
+        "FeatureType.Abstract",
+        "FeatureType.DefaultCRS"
+      ],
+      "sha256": "e7c215be4d55693f81dd2f8487e765cc86be2c61623a1b4087bd120bbcd54854",
+      "sample_file": "data/sprint1/endpoints/samples/ide_sefin_wfs_capabilities.xml",
+      "raw_error": null,
+      "extra": {
+        "workspaces": {
+          "AEROLEVANTAMENTO": 125,
+          "CARTOGRAFIA_BASE": 12,
+          "IBGE": 2,
+          "LIMITES_ADMINISTRATIVOS": 9,
+          "OMI": 5,
+          "REDE_GEODESICA": 1,
+          "TRIBUTARIO": 153,
+          "USO_SOLO": 8,
+          "ZONEAMENTOS": 4
+        }
+      },
+      "notes": "Endpoint WFS oficial listado em ide.sefin.fortaleza.ce.gov.br/geoservicos; audita FACT-003 e FACT-011.",
+      "collected_at_utc": "2026-12-29T17:39:02.198205+00:00"
+    },
+    {
+      "id": "ide_sefin_wms_capabilities",
+      "source_group": "IDE-SEFIN",
+      "endpoint_name": "GeoServer — WMS 1.3.0 GetCapabilities",
+      "url_reference": "https://ide.sefin.fortaleza.ce.gov.br/geoservicos",
+      "url_tested": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+      "final_url": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wms?service=WMS&version=1.3.0&request=GetCapabilities",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/xml",
+      "latency_ms_runs": [
+        697.83,
+        727.44,
+        696.29
+      ],
+      "latency_ms_median": 697.83,
+      "attempts_total": 3,
+      "size_bytes": 1008448,
+      "auth_required": "nenhuma_observada",
+      "item_count": 358,
+      "schema_fields": [
+        "WMS_Capabilities",
+        "Layer.Name",
+        "Layer.Title",
+        "Layer.Abstract",
+        "Layer.CRS"
+      ],
+      "sha256": "ac77b97c1fc19b89e00041777de3185a2d987d8fc8831907ac5399d01fb7f466",
+      "sample_file": "data/sprint1/endpoints/samples/ide_sefin_wms_capabilities.xml",
+      "raw_error": null,
+      "extra": {
+        "workspaces": {
+          "AEROLEVANTAMENTO": 143,
+          "CAMADA_BASE": 1,
+          "CARTOGRAFIA_BASE": 12,
+          "IBGE": 4,
+          "IMAGEAMENTO": 17,
+          "LIMITES_ADMINISTRATIVOS": 9,
+          "OMI": 5,
+          "REDE_GEODESICA": 1,
+          "TRIBUTARIO": 153,
+          "USO_SOLO": 8,
+          "ZONEAMENTOS": 4,
+          "timeseries_area_edificada": 1
+        }
+      },
+      "notes": "Endpoint WMS oficial listado em ide.sefin.fortaleza.ce.gov.br/geoservicos; audita FACT-003 e FACT-011.",
+      "collected_at_utc": "2026-12-29T17:39:05.542762+00:00"
+    },
+    {
+      "id": "ide_sefin_omi_terreno_schema",
+      "source_group": "IDE-SEFIN",
+      "endpoint_name": "WFS DescribeFeatureType — OMI:ouv_preco_mercado_terreno",
+      "url_reference": "https://ide.sefin.fortaleza.ce.gov.br/",
+      "url_tested": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=OMI:ouv_preco_mercado_terreno&outputFormat=application/json",
+      "final_url": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=OMI:ouv_preco_mercado_terreno&outputFormat=application/json",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        395.02,
+        388.73,
+        422.22
+      ],
+      "latency_ms_median": 395.02,
+      "attempts_total": 3,
+      "size_bytes": 2682,
+      "auth_required": "nenhuma_observada",
+      "item_count": 24,
+      "schema_fields": [
+        "territorial_id:int",
+        "classif_arquitetonica:string",
+        "cartografia:string",
+        "distrito:int",
+        "quadra:int",
+        "lote:int",
+        "faixa_area_terreno:string",
+        "endereco:string",
+        "bairro:string",
+        "longitude:number",
+        "latitude:number",
+        "x:number",
+        "y:number",
+        "testada:number",
+        "area_terreno:number",
+        "cota_terreno:number",
+        "esquina:int",
+        "ano_data_informacao:int",
+        "mes_data_informacao:int",
+        "data_informacao:date",
+        "preco_imovel:number",
+        "preco_imovel_unit:number",
+        "ativo:boolean",
+        "the_geom:Point"
+      ],
+      "sha256": "28b93bfcecf78ecf493e73bac14bbc4eeed69e0daf85e8565453ed1f33e7c1ed",
+      "sample_file": "data/sprint1/endpoints/samples/ide_sefin_omi_terreno_schema.json",
+      "raw_error": null,
+      "extra": {
+        "type_name": "ouv_preco_mercado_terreno"
+      },
+      "notes": "Somente esquema (sem registros/PII); audita FACT-011.",
+      "collected_at_utc": "2026-12-29T17:39:08.400937+00:00"
+    },
+    {
+      "id": "ide_sefin_omi_apartamento_schema",
+      "source_group": "IDE-SEFIN",
+      "endpoint_name": "WFS DescribeFeatureType — OMI:mercado_condominios_apartamento",
+      "url_reference": "https://ide.sefin.fortaleza.ce.gov.br/",
+      "url_tested": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=OMI:mercado_condominios_apartamento&outputFormat=application/json",
+      "final_url": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=OMI:mercado_condominios_apartamento&outputFormat=application/json",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        385.61,
+        424.62,
+        406.29
+      ],
+      "latency_ms_median": 406.29,
+      "attempts_total": 3,
+      "size_bytes": 4500,
+      "auth_required": "nenhuma_observada",
+      "item_count": 37,
+      "schema_fields": [
+        "cartografia:string",
+        "nomecondominio:string",
+        "endereco:string",
+        "tipo_condominio:string",
+        "tipo_uso:string",
+        "qtd_unidades:int",
+        "qtd_unidades_por_andar_condominio:int",
+        "qtd_pavimentos_condominio:int",
+        "qtd_elevadores:int",
+        "mediana_area_privativa:number",
+        "mediana_area_edificada:number",
+        "data_construcao:string",
+        "the_geom:Point",
+        "preco_imovel_mais_recente:number",
+        "mediana_preco_imovel_2005:number",
+        "mediana_preco_imovel_2006:number",
+        "mediana_preco_imovel_2007:number",
+        "mediana_preco_imovel_2008:number",
+        "mediana_preco_imovel_2009:number",
+        "mediana_preco_imovel_2010:number",
+        "mediana_preco_imovel_2011:number",
+        "mediana_preco_imovel_2012:number",
+        "mediana_preco_imovel_2013:number",
+        "mediana_preco_imovel_2014:number",
+        "mediana_preco_imovel_2015:number",
+        "mediana_preco_imovel_2016:number",
+        "mediana_preco_imovel_2017:number",
+        "mediana_preco_imovel_2018:number",
+        "mediana_preco_imovel_2019:number",
+        "mediana_preco_imovel_2020:number",
+        "mediana_preco_imovel_2021:number",
+        "mediana_preco_imovel_2022:number",
+        "mediana_preco_imovel_2023:number",
+        "mediana_preco_imovel_2024:number",
+        "qtd_dados:int",
+        "mediana_valor_venal_iptu_2024:number",
+        "nivel_avaliacao:number"
+      ],
+      "sha256": "5e4b5dec1e6ae356e46a17da9f47a3284d7d2b15e7600a17870e12e9980ad04c",
+      "sample_file": "data/sprint1/endpoints/samples/ide_sefin_omi_apartamento_schema.json",
+      "raw_error": null,
+      "extra": {
+        "type_name": "mercado_condominios_apartamento"
+      },
+      "notes": "Somente esquema (sem registros/PII); audita FACT-011.",
+      "collected_at_utc": "2026-12-29T17:39:11.534737+00:00"
+    },
+    {
+      "id": "ide_sefin_itbi_dados_schema",
+      "source_group": "IDE-SEFIN",
+      "endpoint_name": "WFS DescribeFeatureType — TRIBUTARIO:itbi_dados",
+      "url_reference": "https://ide.sefin.fortaleza.ce.gov.br/",
+      "url_tested": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=TRIBUTARIO:itbi_dados&outputFormat=application/json",
+      "final_url": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=TRIBUTARIO:itbi_dados&outputFormat=application/json",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        404.12,
+        437.67,
+        408.05
+      ],
+      "latency_ms_median": 408.05,
+      "attempts_total": 3,
+      "size_bytes": 3791,
+      "auth_required": "nenhuma_observada",
+      "item_count": 34,
+      "schema_fields": [
+        "tipo_beneficio:string",
+        "endereco:string",
+        "distrito:int",
+        "quadra:int",
+        "lote:int",
+        "exercicio_gi:int",
+        "data_cadastro_gi:date-time",
+        "area_terreno:number",
+        "fracao_ideal:number",
+        "area_privativa:number",
+        "area_comum:number",
+        "area_edificada:number",
+        "valor_venal_iptu:number",
+        "nivel_avaliacao_iptu:number",
+        "valor_base_calculo:number",
+        "valor_imposto:number",
+        "valor_imposto_beneficio:number",
+        "perc_beneficio:number",
+        "valor_m2_edificacao:number",
+        "valor_m2_terreno:number",
+        "situacao_quadra:string",
+        "idade:int",
+        "num_frentes:int",
+        "esquina:int",
+        "testada:number",
+        "qtd_pavimentos:int",
+        "qtd_unidades:int",
+        "andar:int",
+        "tipo_imovel:string",
+        "tipologia:string",
+        "padrao_construtivo:string",
+        "uso:string",
+        "ocupacao:string",
+        "geom:Point"
+      ],
+      "sha256": "18fb5429f560befa323f0911b8301466911c18fd9c3c29ab36d26027891bf9aa",
+      "sample_file": "data/sprint1/endpoints/samples/ide_sefin_itbi_dados_schema.json",
+      "raw_error": null,
+      "extra": {
+        "type_name": "itbi_dados"
+      },
+      "notes": "Somente esquema (sem registros/PII); confirma existência de camada separada de guias ITBI.",
+      "collected_at_utc": "2026-12-29T17:39:14.702694+00:00"
+    },
+    {
+      "id": "ibge_localidades_fortaleza",
+      "source_group": "IBGE",
+      "endpoint_name": "Localidades v1 — Município 2304400",
+      "url_reference": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/2304400",
+      "url_tested": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/2304400",
+      "final_url": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/2304400",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms_runs": [
+        269.54,
+        327.96,
+        334.14
+      ],
+      "latency_ms_median": 327.96,
+      "attempts_total": 3,
+      "size_bytes": 433,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "id",
+        "microrregiao",
+        "nome",
+        "regiao-imediata"
+      ],
+      "sha256": "68781f3d3f45c9229678fdf406b1f4ff583993fec7402b5079d4b1ee27b5e2c3",
+      "sample_file": "data/sprint1/endpoints/samples/ibge_localidades_fortaleza.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Metadados oficiais de localização e hierarquia geográfica de Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:39:17.141250+00:00"
+    },
+    {
+      "id": "ibge_agregados_4714_metadados",
+      "source_group": "IBGE",
+      "endpoint_name": "Agregados v3 — Tabela 4714 Metadados (Censo 2022)",
+      "url_reference": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/metadados",
+      "url_tested": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/metadados",
+      "final_url": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/metadados",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms_runs": [
+        326.31,
+        319.02,
+        340.41
+      ],
+      "latency_ms_median": 326.31,
+      "attempts_total": 3,
+      "size_bytes": 657,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "URL",
+        "assunto",
+        "classificacoes",
+        "id",
+        "nivelTerritorial",
+        "nome",
+        "periodicidade",
+        "pesquisa",
+        "variaveis"
+      ],
+      "sha256": "84f6da58f6b881c4e5b417913605f1a7e3b4b8e70bf889e07e8a4e42a2eee715",
+      "sample_file": "data/sprint1/endpoints/samples/ibge_agregados_4714_metadados.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Metadados da tabela 4714 (População, Área e Densidade — Censo 2022).",
+      "collected_at_utc": "2026-12-29T17:39:20.295720+00:00"
+    },
+    {
+      "id": "ibge_agregados_4714_fortaleza",
+      "source_group": "IBGE",
+      "endpoint_name": "Agregados v3 — Tabela 4714 Valores 2304400 (2022)",
+      "url_reference": "https://servicodados.ibge.gov.br/api/v3/agregados/",
+      "url_tested": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93|6318|614?localidades=N6[2304400]",
+      "final_url": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93|6318|614?localidades=N6[2304400]",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms_runs": [
+        290.73,
+        312.48,
+        300.94
+      ],
+      "latency_ms_median": 300.94,
+      "attempts_total": 3,
+      "size_bytes": 768,
+      "auth_required": "nenhuma_observada",
+      "item_count": 3,
+      "schema_fields": [
+        "id",
+        "resultados",
+        "unidade",
+        "variavel"
+      ],
+      "sha256": "ee9e26b5d6e9de4413adaaf9d56ffaee8b952e2144fc32f8a0e9fdb6ccf469c6",
+      "sample_file": "data/sprint1/endpoints/samples/ibge_agregados_4714_fortaleza.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Consulta real de população residente, área territorial e densidade demográfica de Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:39:23.398146+00:00"
+    },
+    {
+      "id": "ibge_malhas_v3_fortaleza",
+      "source_group": "IBGE",
+      "endpoint_name": "Malhas v3 — Município 2304400 (GeoJSON)",
+      "url_reference": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/2304400",
+      "url_tested": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/2304400?formato=application/vnd.geo+json",
+      "final_url": "https://servicodados.ibge.gov.br/api/v3/malhas/municipios/2304400?formato=application/vnd.geo+json",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/vnd.geo+json; charset=utf-8",
+      "latency_ms_runs": [
+        304.53,
+        302.46,
+        278.88
+      ],
+      "latency_ms_median": 302.46,
+      "attempts_total": 3,
+      "size_bytes": 5097,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "type",
+        "features[].id",
+        "features[].geometry.type",
+        "properties.codarea"
+      ],
+      "sha256": "5056e714188ab643c0ef6fb0ac47d461867b12ad38b08e6cf2f83b26021372c4",
+      "sample_file": "data/sprint1/endpoints/samples/ibge_malhas_v3_fortaleza.geojson",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Malha municipal oficial em GeoJSON pela API v3.",
+      "collected_at_utc": "2026-12-29T17:39:26.552348+00:00"
+    },
+    {
+      "id": "ibge_malhas_v4_fortaleza",
+      "source_group": "IBGE",
+      "endpoint_name": "Malhas v4 — Município 2304400 (GeoJSON)",
+      "url_reference": "https://servicodados.ibge.gov.br/api/v4/malhas/municipios/2304400",
+      "url_tested": "https://servicodados.ibge.gov.br/api/v4/malhas/municipios/2304400?formato=application/vnd.geo+json",
+      "final_url": "https://servicodados.ibge.gov.br/api/v4/malhas/municipios/2304400?formato=application/vnd.geo+json",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/vnd.geo+json; charset=utf-8",
+      "latency_ms_runs": [
+        276.45,
+        270.44,
+        279.95
+      ],
+      "latency_ms_median": 276.45,
+      "attempts_total": 3,
+      "size_bytes": 5864,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "type",
+        "features[].id",
+        "features[].geometry.type",
+        "properties.codarea"
+      ],
+      "sha256": "06599a3720eea6159b6776e39a7629d34012c44db2f73c11d7b832b5001dc077",
+      "sample_file": "data/sprint1/endpoints/samples/ibge_malhas_v4_fortaleza.geojson",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Malha municipal oficial em GeoJSON pela API v4.",
+      "collected_at_utc": "2026-12-29T17:39:29.701915+00:00"
+    },
+    {
+      "id": "querido_diario_ref_cities_2304400",
+      "source_group": "Querido Diário",
+      "endpoint_name": "URL da Referência — /cities/2304400",
+      "url_reference": "https://api.queridodiario.ok.org.br/cities/2304400",
+      "url_tested": "https://api.queridodiario.ok.org.br/cities/2304400",
+      "final_url": null,
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": null,
+      "http_status_runs": [
+        null,
+        null,
+        null
+      ],
+      "content_type": null,
+      "latency_ms_runs": [
+        214.17,
+        184.58,
+        207.57
+      ],
+      "latency_ms_median": 207.57,
+      "attempts_total": 3,
+      "size_bytes": null,
+      "auth_required": "indeterminado (ConnectError)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": null,
+      "sample_file": null,
+      "raw_error": "run1: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010); run2: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010); run3: ConnectError: [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1010)",
+      "extra": {},
+      "notes": "Host citado no plano mestre (api.queridodiario.ok.org.br).",
+      "collected_at_utc": "2026-12-29T17:39:32.003319+00:00"
+    },
+    {
+      "id": "querido_diario_atual_cities_2304400",
+      "source_group": "Querido Diário",
+      "endpoint_name": "URL Oficial Atual — /api/cities/2304400",
+      "url_reference": "https://api.queridodiario.ok.org.br/cities/2304400",
+      "url_tested": "https://queridodiario.ok.org.br/api/cities/2304400",
+      "final_url": "https://api.queridodiario.org.br/cities/2304400",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        19267.42,
+        380.65,
+        1320.78
+      ],
+      "latency_ms_median": 1320.78,
+      "attempts_total": 3,
+      "size_bytes": 183,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "city"
+      ],
+      "sha256": "f944ce112b359578f00bd7e9eeae3637f9e4d4523abbc6e8a3eeae06e4b4fd15",
+      "sample_file": "data/sprint1/endpoints/samples/querido_diario_atual_cities_2304400.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Rota ativa no domínio principal queridodiario.ok.org.br/api; verifica nível de cobertura de Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:39:53.631768+00:00"
+    },
+    {
+      "id": "querido_diario_atual_gazettes_2304400",
+      "source_group": "Querido Diário",
+      "endpoint_name": "URL Oficial Atual — /api/gazettes (2304400)",
+      "url_reference": "https://api.queridodiario.ok.org.br/gazettes?territory_ids=2304400&size=5",
+      "url_tested": "https://queridodiario.ok.org.br/api/gazettes?territory_ids=2304400&size=5",
+      "final_url": "https://api.queridodiario.org.br/gazettes?territory_ids=2304400&size=5",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        6999.57,
+        9591.18,
+        18628.37
+      ],
+      "latency_ms_median": 9591.18,
+      "attempts_total": 3,
+      "size_bytes": 34,
+      "auth_required": "nenhuma_observada",
+      "item_count": 0,
+      "schema_fields": [
+        "gazettes",
+        "total_gazettes"
+      ],
+      "sha256": "793fe89fb92de1ade9bb48c394cc304d35c610e14197faf9fea47ba909ac1f09",
+      "sample_file": "data/sprint1/endpoints/samples/querido_diario_atual_gazettes_2304400.json",
+      "raw_error": null,
+      "extra": {
+        "total_gazettes": 0
+      },
+      "notes": "Consulta de edições indexadas de Fortaleza (2304400); redireciona para api.queridodiario.org.br.",
+      "collected_at_utc": "2026-12-29T17:40:28.851910+00:00"
+    },
+    {
+      "id": "querido_diario_atual_openapi",
+      "source_group": "Querido Diário",
+      "endpoint_name": "URL Oficial Atual — /api/openapi.json",
+      "url_reference": "https://api.queridodiario.ok.org.br/docs",
+      "url_tested": "https://queridodiario.ok.org.br/api/openapi.json",
+      "final_url": "https://api.queridodiario.org.br/openapi.json",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        26110.96,
+        2896.63,
+        2088.23
+      ],
+      "latency_ms_median": 2896.63,
+      "attempts_total": 3,
+      "size_bytes": 45577,
+      "auth_required": "nenhuma_observada",
+      "item_count": 1,
+      "schema_fields": [
+        "components",
+        "info",
+        "openapi",
+        "paths"
+      ],
+      "sha256": "1193fc787c2671e495624d13e08c31e6982e34cabed5628c7b2f57044b025995",
+      "sample_file": "data/sprint1/endpoints/samples/querido_diario_atual_openapi.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Especificação OpenAPI 3.1.0 da API pública em queridodiario.ok.org.br/api.",
+      "collected_at_utc": "2026-12-29T17:40:59.949998+00:00"
+    },
+    {
+      "id": "inpe_bdc_stac_ref",
+      "source_group": "INPE Brazil Data Cube",
+      "endpoint_name": "URL da Referência — brazildatacube.dpi.inpe.br/stac/",
+      "url_reference": "https://brazildatacube.dpi.inpe.br/stac/",
+      "url_tested": "https://brazildatacube.dpi.inpe.br/stac/",
+      "final_url": "https://brazildatacube.dpi.inpe.br/stac/",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 404,
+      "http_status_runs": [
+        404,
+        404,
+        404
+      ],
+      "content_type": "text/html",
+      "latency_ms_runs": [
+        558.91,
+        527.43,
+        551.54
+      ],
+      "latency_ms_median": 551.54,
+      "attempts_total": 3,
+      "size_bytes": 146,
+      "auth_required": "nenhuma_observada",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "55f7d9e99b8e2d4e0e193b2f0275501e6d9c1ebd29cadbea6a0da48a8587e3e0",
+      "sample_file": "data/sprint1/endpoints/samples/inpe_bdc_stac_ref.html",
+      "raw_error": "HTTP 404: <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1></center> <hr><center>nginx</center> </body> </html>",
+      "extra": {},
+      "notes": "URL legada citada na referência; audita FACT-014.",
+      "collected_at_utc": "2026-12-29T17:41:02.595717+00:00"
+    },
+    {
+      "id": "inpe_bdc_stac_v1_root",
+      "source_group": "INPE Brazil Data Cube",
+      "endpoint_name": "URL Oficial Atual — STAC v1 Root (anônimo)",
+      "url_reference": "https://brazildatacube.dpi.inpe.br/stac/",
+      "url_tested": "https://data.inpe.br/bdc/stac/v1/",
+      "final_url": "https://data.inpe.br/bdc/stac/v1/",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        551.28,
+        551.96,
+        568.75
+      ],
+      "latency_ms_median": 551.96,
+      "attempts_total": 3,
+      "size_bytes": 14745,
+      "auth_required": "nenhuma_hoje (transicao ate 2027-01-04; obrigatoria apos)",
+      "item_count": 1,
+      "schema_fields": [
+        "conformsTo",
+        "description",
+        "id",
+        "links",
+        "stac_version",
+        "title",
+        "type"
+      ],
+      "sha256": "925d2af27511b4281fd1089c4fd0fcc829080b4b62fa4d0e9dd9d6fb164e215e",
+      "sample_file": "data/sprint1/endpoints/samples/inpe_bdc_stac_v1_root.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Catálogo STAC v1 atual do INPE em data.inpe.br; audita FACT-014.",
+      "collected_at_utc": "2026-12-29T17:41:05.275767+00:00"
+    },
+    {
+      "id": "inpe_bdc_stac_v1_collections",
+      "source_group": "INPE Brazil Data Cube",
+      "endpoint_name": "URL Oficial Atual — STAC v1 /collections (anônimo)",
+      "url_reference": "https://brazildatacube.dpi.inpe.br/stac/",
+      "url_tested": "https://data.inpe.br/bdc/stac/v1/collections",
+      "final_url": "https://data.inpe.br/bdc/stac/v1/collections",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json",
+      "latency_ms_runs": [
+        15749.95,
+        944.95,
+        943.49
+      ],
+      "latency_ms_median": 944.95,
+      "attempts_total": 3,
+      "size_bytes": 638029,
+      "auth_required": "nenhuma_hoje (transicao ate 2027-01-04; obrigatoria apos)",
+      "item_count": 80,
+      "schema_fields": [
+        "bdc:bands_quicklook",
+        "bdc:grs",
+        "bdc:public",
+        "bdc:type",
+        "deprecated",
+        "description",
+        "extent",
+        "id",
+        "item_assets",
+        "keywords",
+        "license",
+        "links",
+        "platform",
+        "properties",
+        "providers",
+        "stac_extensions",
+        "stac_version",
+        "summaries",
+        "title",
+        "type",
+        "version"
+      ],
+      "sha256": "c8f4413acaaef989af76ce50f6e400282bd08067d09a744b713cb8bb1d6a16ee",
+      "sample_file": "data/sprint1/endpoints/samples/inpe_bdc_stac_v1_collections.json",
+      "raw_error": null,
+      "extra": {
+        "collection_ids_sample": [
+          "landsat-2",
+          "mosaic-cbers4a-paraiba-3m-1",
+          "mosaic-landsat-sp-6m-1",
+          "mosaic-s2-paraiba-3m-1",
+          "mosaic-s2-yanomami_territory-6m-1",
+          "modisa-ocsmart-rrs-monthly-1",
+          "LANDSAT-16D-1",
+          "GOES-GL-DSWRF-Daily-1",
+          "RESOURCESAT1_AWIFS_L2_DN-1",
+          "CB4A-WPM-L2-DN-1",
+          "s2_msi_mq_wqp-1",
+          "CB4-PAN10M-L2-DN-1",
+          "S2_L1C_BUNDLE-1",
+          "RESOURCESAT1_LISS3_L2_DN-1",
+          "mosaic-landsat-amazon-3m-1"
+        ]
+      },
+      "notes": "Listagem de coleções STAC sem token.",
+      "collected_at_utc": "2026-12-29T17:41:23.509865+00:00"
+    },
+    {
+      "id": "inpe_bdc_stac_v1_search_fortaleza",
+      "source_group": "INPE Brazil Data Cube",
+      "endpoint_name": "URL Oficial Atual — STAC v1 /search S2-16D-2 bbox Fortaleza (anônimo)",
+      "url_reference": "https://brazildatacube.dpi.inpe.br/stac/",
+      "url_tested": "https://data.inpe.br/bdc/stac/v1/search?collections=S2-16D-2&bbox=-38.65,-3.90,-38.40,-3.68&limit=2",
+      "final_url": "https://data.inpe.br/bdc/stac/v1/search?collections=S2-16D-2&bbox=-38.65,-3.90,-38.40,-3.68&limit=2",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/geo+json",
+      "latency_ms_runs": [
+        555.39,
+        569.97,
+        561.41
+      ],
+      "latency_ms_median": 561.41,
+      "attempts_total": 3,
+      "size_bytes": 30368,
+      "auth_required": "nenhuma_hoje (transicao ate 2027-01-04; obrigatoria apos)",
+      "item_count": 228,
+      "schema_fields": [
+        "assets",
+        "bbox",
+        "collection",
+        "geometry",
+        "id",
+        "links",
+        "properties",
+        "stac_extensions",
+        "stac_version",
+        "type"
+      ],
+      "sha256": "4fc6a11d6b281d9d14f80f8fff08c72f1eeab0ce40fa43ed67887d15eeb87770",
+      "sample_file": "data/sprint1/endpoints/samples/inpe_bdc_stac_v1_search_fortaleza.json",
+      "raw_error": null,
+      "extra": {
+        "matched": 228,
+        "returned": 2,
+        "first_item_id": "S2-16D_V2_038010_20261117",
+        "first_item_datetime": "2026-11-17T00:00:00.000000Z",
+        "first_item_assets": [
+          "B01",
+          "B02",
+          "B03",
+          "B04",
+          "B05",
+          "B06",
+          "B07",
+          "B08",
+          "B09",
+          "B11",
+          "B12",
+          "B8A",
+          "CLEAROB",
+          "EVI",
+          "NBR",
+          "NDVI",
+          "PROVENANCE",
+          "SCL",
+          "TOTALOB",
+          "thumbnail"
+        ]
+      },
+      "notes": "Busca Sentinel-2 16 dias sobre Fortaleza sem autenticação.",
+      "collected_at_utc": "2026-12-29T17:41:26.286581+00:00"
+    },
+    {
+      "id": "inpe_bdc_cog_range_anon",
+      "source_group": "INPE Brazil Data Cube",
+      "endpoint_name": "Asset COG Sentinel-2 NDVI — GET Range 0-1023 (anônimo)",
+      "url_reference": "https://data.inpe.br/",
+      "url_tested": "https://data.inpe.br/bdc/data/s2-16d/v2/038/010/2026/11/17/S2-16D_V2_038010_20261117_NDVI.tif",
+      "final_url": "https://data.inpe.br/bdc/data/s2-16d/v2/038/010/2026/11/17/S2-16D_V2_038010_20261117_NDVI.tif",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 206,
+      "http_status_runs": [
+        206,
+        206,
+        206
+      ],
+      "content_type": "image/tiff",
+      "latency_ms_runs": [
+        544.11,
+        555.31,
+        545.76
+      ],
+      "latency_ms_median": 545.76,
+      "attempts_total": 3,
+      "size_bytes": 1024,
+      "auth_required": "nenhuma_hoje (transicao ate 2027-01-04; obrigatoria apos)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "137edfb342059006106816a6482a521a9c6454d4eb7d3f7afc6bf29230783203",
+      "sample_file": null,
+      "raw_error": null,
+      "extra": {},
+      "notes": "Teste de leitura parcial (1 KB) de COG sem token em 2026-12-29.",
+      "collected_at_utc": "2026-12-29T17:41:29.443467+00:00"
+    },
+    {
+      "id": "inpe_bdc_aviso_autenticacao",
+      "source_group": "INPE Brazil Data Cube",
+      "endpoint_name": "Comunicado Oficial — Autenticação BIG/BDC",
+      "url_reference": "https://data.inpe.br/",
+      "url_tested": "https://data.inpe.br/autenticacao-big-bdc/",
+      "final_url": "https://data.inpe.br/autenticacao-big-bdc/",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/html; charset=UTF-8",
+      "latency_ms_runs": [
+        807.76,
+        818.63,
+        826.66
+      ],
+      "latency_ms_median": 818.63,
+      "attempts_total": 3,
+      "size_bytes": 81776,
+      "auth_required": "nenhuma_observada",
+      "item_count": 31,
+      "schema_fields": [
+        "html.title",
+        "a[href]"
+      ],
+      "sha256": "45f471ead8713c68cae56856ab09d0101a8e137a69b319b057aa303dd07fc80f",
+      "sample_file": "data/sprint1/endpoints/samples/inpe_bdc_aviso_autenticacao.html",
+      "raw_error": null,
+      "extra": {
+        "html_title": "Autenticação BIG/BDC – BIG"
+      },
+      "notes": "Comunicado oficial do INPE sobre início da autenticação (24/11/2026) e prazo de transição (04/01/2027).",
+      "collected_at_utc": "2026-12-29T17:41:32.899606+00:00"
+    },
+    {
+      "id": "inmet_estacoes_automaticas",
+      "source_group": "INMET",
+      "endpoint_name": "API Tempo — Estações Automáticas (/estacoes/T)",
+      "url_reference": "https://apitempo.inmet.gov.br/estacoes/T",
+      "url_tested": "https://apitempo.inmet.gov.br/estacoes/T",
+      "final_url": "https://apitempo.inmet.gov.br/estacoes/T",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms_runs": [
+        253.52,
+        269.7,
+        276.8
+      ],
+      "latency_ms_median": 269.7,
+      "attempts_total": 3,
+      "size_bytes": 258721,
+      "auth_required": "nenhuma_observada",
+      "item_count": 662,
+      "schema_fields": [
+        "CD_DISTRITO",
+        "CD_ESTACAO",
+        "CD_OSCAR",
+        "CD_SITUACAO",
+        "CD_WSI",
+        "DC_NOME",
+        "DT_FIM_OPERACAO",
+        "DT_INICIO_OPERACAO",
+        "FL_CAPITAL",
+        "SG_ENTIDADE",
+        "SG_ESTADO",
+        "TP_ESTACAO",
+        "VL_ALTITUDE",
+        "VL_LATITUDE",
+        "VL_LONGITUDE"
+      ],
+      "sha256": "4d01a6b7ff294f5b9e301d069b314a1e18256b59df9048612479427e5743809a",
+      "sample_file": "data/sprint1/endpoints/samples/inmet_estacoes_automaticas.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Catálogo público de estações automáticas; verifica presença de estações no CE/Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:41:35.287693+00:00"
+    },
+    {
+      "id": "inmet_estacoes_manuais",
+      "source_group": "INMET",
+      "endpoint_name": "API Tempo — Estações Convencionais (/estacoes/M)",
+      "url_reference": "https://apitempo.inmet.gov.br/estacoes/M",
+      "url_tested": "https://apitempo.inmet.gov.br/estacoes/M",
+      "final_url": "https://apitempo.inmet.gov.br/estacoes/M",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms_runs": [
+        188.01,
+        208.4,
+        242.64
+      ],
+      "latency_ms_median": 208.4,
+      "attempts_total": 3,
+      "size_bytes": 33855,
+      "auth_required": "nenhuma_observada",
+      "item_count": 86,
+      "schema_fields": [
+        "CD_DISTRITO",
+        "CD_ESTACAO",
+        "CD_OSCAR",
+        "CD_SITUACAO",
+        "CD_WSI",
+        "DC_NOME",
+        "DT_FIM_OPERACAO",
+        "DT_INICIO_OPERACAO",
+        "FL_CAPITAL",
+        "SG_ENTIDADE",
+        "SG_ESTADO",
+        "TP_ESTACAO",
+        "VL_ALTITUDE",
+        "VL_LATITUDE",
+        "VL_LONGITUDE"
+      ],
+      "sha256": "e13d809eb8080e8b4752c9059a4f290d30aa73ecec252d68d04df5ba6b490c44",
+      "sample_file": "data/sprint1/endpoints/samples/inmet_estacoes_manuais.json",
+      "raw_error": null,
+      "extra": {},
+      "notes": "Catálogo público de estações convencionais; verifica presença de estações no CE/Fortaleza.",
+      "collected_at_utc": "2026-12-29T17:41:38.422886+00:00"
+    },
+    {
+      "id": "inmet_estacao_6m_anon",
+      "source_group": "INMET",
+      "endpoint_name": "API Tempo — Série 6 meses sem token (A369 Quixadá)",
+      "url_reference": "https://apitempo.inmet.gov.br/estacao/",
+      "url_tested": "https://apitempo.inmet.gov.br/estacao/2026-01-01/2026-06-30/A369",
+      "final_url": "https://apitempo.inmet.gov.br/estacao/2026-01-01/2026-06-30/A369",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 204,
+      "http_status_runs": [
+        204,
+        204,
+        204
+      ],
+      "content_type": null,
+      "latency_ms_runs": [
+        172.21,
+        163.96,
+        171.27
+      ],
+      "latency_ms_median": 171.27,
+      "attempts_total": 3,
+      "size_bytes": 0,
+      "auth_required": "exigida_em_rota_token (rota anonima retorna HTTP 204 vazio)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sample_file": null,
+      "raw_error": null,
+      "extra": {},
+      "notes": "Testa janela de 6 meses sem token em estação operante do CE (audita FACT-014).",
+      "collected_at_utc": "2026-12-29T17:41:41.504675+00:00"
+    },
+    {
+      "id": "inmet_estacao_12m_anon",
+      "source_group": "INMET",
+      "endpoint_name": "API Tempo — Série 12 meses sem token (A369 Quixadá)",
+      "url_reference": "https://apitempo.inmet.gov.br/estacao/",
+      "url_tested": "https://apitempo.inmet.gov.br/estacao/2025-01-01/2025-12-31/A369",
+      "final_url": "https://apitempo.inmet.gov.br/estacao/2025-01-01/2025-12-31/A369",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 204,
+      "http_status_runs": [
+        204,
+        204,
+        204
+      ],
+      "content_type": null,
+      "latency_ms_runs": [
+        175.42,
+        170.53,
+        196.29
+      ],
+      "latency_ms_median": 175.42,
+      "attempts_total": 3,
+      "size_bytes": 0,
+      "auth_required": "exigida_em_rota_token (rota anonima retorna HTTP 204 vazio)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sample_file": null,
+      "raw_error": null,
+      "extra": {},
+      "notes": "Testa janela de 12 meses sem token em estação operante do CE (audita FACT-014).",
+      "collected_at_utc": "2026-12-29T17:41:44.682035+00:00"
+    },
+    {
+      "id": "inmet_token_route_check",
+      "source_group": "INMET",
+      "endpoint_name": "API Tempo — Verificação de rota /token/estacao/ (chave de teste inválida)",
+      "url_reference": "https://apitempo.inmet.gov.br/",
+      "url_tested": "https://apitempo.inmet.gov.br/token/estacao/2026-12-20/2026-12-28/A369/CHAVE_TESTE",
+      "final_url": "https://apitempo.inmet.gov.br/token/estacao/2026-12-20/2026-12-28/A369/CHAVE_TESTE",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/plain; charset=utf-8",
+      "latency_ms_runs": [
+        177.29,
+        175.77,
+        182.56
+      ],
+      "latency_ms_median": 177.29,
+      "attempts_total": 3,
+      "size_bytes": 16,
+      "auth_required": "exigida (token INMET — resposta 'CHAVE INVÁLIDA!')",
+      "item_count": 1,
+      "schema_fields": [
+        "text/plain"
+      ],
+      "sha256": "7d71c758b219e867eb8a419f2f857cd78f1e9c4d8b0cfceb45c9c24f104009f3",
+      "sample_file": "data/sprint1/endpoints/samples/inmet_token_route_check.txt",
+      "raw_error": null,
+      "extra": {
+        "text_preview": "CHAVE INVÁLIDA!"
+      },
+      "notes": "Confirma que a rota autenticada valida chave (retorna 'CHAVE INVÁLIDA!' sem criação de conta).",
+      "collected_at_utc": "2026-12-29T17:41:47.806656+00:00"
+    },
+    {
+      "id": "inmet_dados_historicos_portal",
+      "source_group": "INMET",
+      "endpoint_name": "Portal INMET — Página Dados Históricos Anuais (ZIP)",
+      "url_reference": "https://portal.inmet.gov.br/dadoshistoricos",
+      "url_tested": "https://portal.inmet.gov.br/dadoshistoricos",
+      "final_url": "https://portal.inmet.gov.br/dadoshistoricos",
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "text/html; charset=UTF-8",
+      "latency_ms_runs": [
+        1100.86,
+        1097.77,
+        1113.12
+      ],
+      "latency_ms_median": 1100.86,
+      "attempts_total": 3,
+      "size_bytes": 63984,
+      "auth_required": "nenhuma_observada",
+      "item_count": 154,
+      "schema_fields": [
+        "html.title",
+        "a[href]"
+      ],
+      "sha256": "2177eab3fd68440d5d6e5a225a488054974e598ed362606ece1809176a64e8f8",
+      "sample_file": "data/sprint1/endpoints/samples/inmet_dados_historicos_portal.html",
+      "raw_error": null,
+      "extra": {
+        "html_title": "Instituto Nacional de Meteorologia - INMET"
+      },
+      "notes": "Alternativa oficial em lote (ZIPs anuais sem token).",
+      "collected_at_utc": "2026-12-29T17:41:51.133719+00:00"
+    },
+    {
+      "id": "inmet_dados_historicos_2026_zip_head",
+      "source_group": "INMET",
+      "endpoint_name": "Portal INMET — HEAD 2026.zip (Automáticas)",
+      "url_reference": "https://portal.inmet.gov.br/dadoshistoricos",
+      "url_tested": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip",
+      "final_url": "https://portal.inmet.gov.br/uploads/dadoshistoricos/2026.zip",
+      "method": "HEAD",
+      "tls_mode": "default_certifi",
+      "http_status": 200,
+      "http_status_runs": [
+        200,
+        200,
+        200
+      ],
+      "content_type": "application/zip",
+      "latency_ms_runs": [
+        177.77,
+        180.37,
+        174.86
+      ],
+      "latency_ms_median": 177.77,
+      "attempts_total": 3,
+      "size_bytes": 90261887,
+      "auth_required": "nenhuma_observada",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": null,
+      "sample_file": null,
+      "raw_error": null,
+      "extra": {},
+      "notes": "HEAD apenas (arquivo anual consolidado > 5 MB, não baixado).",
+      "collected_at_utc": "2026-12-29T17:41:53.408030+00:00"
+    },
+    {
+      "id": "supesp_estatisticas_default_tls",
+      "source_group": "SUPESP",
+      "endpoint_name": "Estatísticas SSPDS — TLS padrão (certifi)",
+      "url_reference": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "url_tested": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "final_url": null,
+      "method": "GET",
+      "tls_mode": "default_certifi",
+      "http_status": null,
+      "http_status_runs": [
+        null,
+        null,
+        null
+      ],
+      "content_type": null,
+      "latency_ms_runs": [
+        548.15,
+        570.1,
+        562.28
+      ],
+      "latency_ms_median": 562.28,
+      "attempts_total": 3,
+      "size_bytes": null,
+      "auth_required": "indeterminado (ConnectError)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": null,
+      "sample_file": null,
+      "raw_error": "run1: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010); run2: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010); run3: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)",
+      "extra": {},
+      "notes": "Testa com bundle CA padrão do Python/httpx (certifi).",
+      "collected_at_utc": "2026-12-29T17:41:56.063669+00:00"
+    },
+    {
+      "id": "supesp_estatisticas_os_tls",
+      "source_group": "SUPESP",
+      "endpoint_name": "Estatísticas SSPDS — TLS SO (truststore)",
+      "url_reference": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "url_tested": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "final_url": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "method": "GET",
+      "tls_mode": "os_truststore",
+      "http_status": 403,
+      "http_status_runs": [
+        403,
+        403,
+        403
+      ],
+      "content_type": "text/html; charset=UTF-8",
+      "latency_ms_runs": [
+        557.4,
+        543.32,
+        554.76
+      ],
+      "latency_ms_median": 554.76,
+      "attempts_total": 3,
+      "size_bytes": 311,
+      "auth_required": "bloqueio_waf_403 (F5/Volterra)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "64faf4f76aae3bc41aac8f13d727d56645de28d140cb548f555a48f24b215afb",
+      "sample_file": "data/sprint1/endpoints/samples/supesp_estatisticas_os_tls.html",
+      "raw_error": "HTTP 403: <html><head><title>Error Page</title></head> <body>The requested URL was rejected. Please consult with your administrator.<br/><br/> Your support ID is 8f34b748-1dcb-44c3-a1ac-b4c7ccef0023<h2>Error 403 - Forbidden</h2>F5 site: b-sp4-sao<br/><br/><a href='javascript:history.back();'>[Go Back]</a></bo",
+      "extra": {},
+      "notes": "Testa com truststore do SO (resolve CA intermediária); registra resposta bruta (ex.: WAF 403) sem contorno.",
+      "collected_at_utc": "2026-12-29T17:41:59.200384+00:00"
+    },
+    {
+      "id": "supesp_dominio_alternativo_os_tls",
+      "source_group": "SUPESP",
+      "endpoint_name": "Estatísticas SSPDS — Domínio alternativo supesp.ce.gov.br (truststore)",
+      "url_reference": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "url_tested": "https://www.supesp.ce.gov.br/estatistica-sspds/",
+      "final_url": "https://www.ce.gov.br/supesp/estatistica-sspds/",
+      "method": "GET",
+      "tls_mode": "os_truststore",
+      "http_status": 403,
+      "http_status_runs": [
+        403,
+        403,
+        403
+      ],
+      "content_type": "text/html; charset=UTF-8",
+      "latency_ms_runs": [
+        630.83,
+        625.78,
+        620.68
+      ],
+      "latency_ms_median": 625.78,
+      "attempts_total": 3,
+      "size_bytes": 309,
+      "auth_required": "bloqueio_waf_403 (F5/Volterra)",
+      "item_count": null,
+      "schema_fields": [],
+      "sha256": "cd80c59e0da4e90b2e8a1f753b47dda5a1af891f73f7a9e9568f0f01b30209cb",
+      "sample_file": "data/sprint1/endpoints/samples/supesp_dominio_alternativo_os_tls.html",
+      "raw_error": "HTTP 403: <html><head><title>Error Page</title></head> <body>The requested URL was rejected. Please consult with your administrator.<br/><br/> Your support ID is 3cafaa6c-83f9-43ed-a600-6aa1fc26ba05<h2>Error 403 - Forbidden</h2>F5 site: sp4-sao<br/><br/><a href='javascript:history.back();'>[Go Back]</a></body",
+      "extra": {},
+      "notes": "Verifica domínio alternativo oficial da SUPESP sob truststore do SO.",
+      "collected_at_utc": "2026-12-29T17:42:01.914162+00:00"
+    }
+  ]
+}

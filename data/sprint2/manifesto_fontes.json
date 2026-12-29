@@ -1,0 +1,104 @@
+{
+  "fontes": [
+    {
+      "arquivo": "fm_bairros.geojson",
+      "descricao": "Fortaleza em Mapas, mapa 21 (Iplanfor)",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=21",
+      "bytes": 830628,
+      "sha256": "27e3cf823e1a59a81cae9ea8875555df9a293ffb50df608a2d4a7ca6c50f325c",
+      "sha256_feicoes": "841c68db1c66ab792d2e9dcbfbe994b7024570b8a8167682deffc60f0aa0611a",
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:46+00:00"
+    },
+    {
+      "arquivo": "fm_territorios.geojson",
+      "descricao": "Fortaleza em Mapas, mapa 110 (Iplanfor)",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=110",
+      "bytes": 460466,
+      "sha256": "f7eddef0e8888b6ef846bdfa4f7e6d544ee746d5fe5e7c21a60cfa34cea4e860",
+      "sha256_feicoes": "db8190ef714b134ecf7da0b9b1f18beca9905eb50b26bdeaf6a543f6cada514b",
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:48+00:00"
+    },
+    {
+      "arquivo": "fm_ser_atuais.geojson",
+      "descricao": "Fortaleza em Mapas, mapa 17 (Iplanfor)",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=17",
+      "bytes": 290333,
+      "sha256": "af864e8958788e8b19b22c9c6b5e90ac11d087b33a9e3aecae5175f1dc8f7e85",
+      "sha256_feicoes": "e3ec36872012a7995f566ce13a9e783236f36f9248040d9235fb051a4c743a24",
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:49+00:00"
+    },
+    {
+      "arquivo": "fm_ser_antigas.geojson",
+      "descricao": "Fortaleza em Mapas, mapa 15 (Iplanfor)",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=15",
+      "bytes": 263234,
+      "sha256": "7e1de47089cc16480c8e01e2288bd7af10a49550444459468687f160cc30795c",
+      "sha256_feicoes": "6d6ceaa9618b0d69ed0aea319b58f7ef8196b4d5786539573f7f26c5779af06e",
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:51+00:00"
+    },
+    {
+      "arquivo": "fm_limite.geojson",
+      "descricao": "Fortaleza em Mapas, mapa 12 (Ipece, Lei Estadual 16.821/2019)",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=12",
+      "bytes": 67436,
+      "sha256": "88a01854a62f5eea8ec8d271d816fff2918c85b38b457924da4d564bd95eb085",
+      "sha256_feicoes": "267ba945ae004ed49c986651998c87c761ab88206ea376c12ce67b1dc492ff3e",
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:53+00:00"
+    },
+    {
+      "arquivo": "ckan_bairros_2025.kmz",
+      "descricao": "Dados Abertos Fortaleza, conjunto bairros",
+      "url": "https://dados.fortaleza.ce.gov.br/dataset/a90409b9-4c2c-4ad0-bcc0-3e24a381c531/resource/08c58502-965e-4f28-bb6e-b08dab04b788/download/bairros_2025.kmz",
+      "bytes": 518515,
+      "sha256": "c49f0f61a67ae893f88bbe20914b157857488f3e46893cc0f85fbb699db93a69",
+      "sha256_feicoes": null,
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:54+00:00"
+    },
+    {
+      "arquivo": "ckan_regionais_ate_2019-12-27.kml",
+      "descricao": "Dados Abertos Fortaleza, conjunto reginais-antigas",
+      "url": "https://dados.fortaleza.ce.gov.br/dataset/5818f355-6fa6-46da-830d-ad2a923ae970/resource/0981db29-aaee-4ea5-9254-27e8717d53ee/download/regionais-ate-27-12-2019.kml",
+      "bytes": 662303,
+      "sha256": "7863f38e3b0bdcc7b90d45d6b71cc2b85d6fd8971de863578dd52030eed8c358",
+      "sha256_feicoes": null,
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:56+00:00"
+    },
+    {
+      "arquivo": "ibge_areas_2025.xls",
+      "descricao": "IBGE, Areas Territoriais 2025",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/estrutura_territorial/areas_territoriais/2025/AR_BR_RG_UF_RGINT_RGI_MUN_2025.xls",
+      "bytes": 924672,
+      "sha256": "7307482460cb361aa6b84e3d28f4aaa8d1ac6cac9eeaaa3a0ed901fccff8dfd9",
+      "sha256_feicoes": null,
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:56+00:00"
+    },
+    {
+      "arquivo": "ibge_municipios_ce_2022.zip",
+      "descricao": "IBGE, Malha Municipal 2022",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/UFs/CE/CE_Municipios_2022.zip",
+      "bytes": 3431440,
+      "sha256": "ce18ef19e7d993b65a6b00ea7a4442e78ac53c827dadd71e81c208accb1dcf30",
+      "sha256_feicoes": null,
+      "no_repositorio": true,
+      "coletado_em": "2026-12-29T17:31:59+00:00"
+    },
+    {
+      "arquivo": "ibge_setores_ce_2022.gpkg",
+      "descricao": "IBGE, Malha de Setores Censitarios 2022",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/CE/CE_setores_CD2022.gpkg",
+      "bytes": 35737600,
+      "sha256": "879ed9b7640906793c16ab1c02a24f5f24843f00b6330af9a7f882872d169aba",
+      "sha256_feicoes": null,
+      "no_repositorio": false,
+      "coletado_em": "2026-12-29T17:32:01+00:00"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "fact_id": "FACT-006",
+  "premise_note": "Parte estritamente aritmética: trata 12 m²/hab como premissa da referência (verificação jurídica da redação do Art. 433 da LC nº 270/2019 compete ao worker S1-B) e 6,7% como premissa secundária de levantamento de 2017 não auditada em fonte primária.",
+  "reference_values": {
+    "green_share_pct": 6.7,
+    "green_area_km2": 20.93,
+    "iavh_2022_m2_per_hab": 8.62,
+    "deficit_2022_km2": 8.22,
+    "deficit_2026_km2": 10.06
+  },
+  "recalc_oficial_area_312_353_target_12": {
+    "2022": {
+      "population": 2428708.0,
+      "area_km2": 312.353,
+      "green_share_pct": 6.7,
+      "target_m2_per_hab": 12.0,
+      "green_area_km2": 20.927651,
+      "iavh_m2_per_hab": 8.616783,
+      "required_area_km2": 29.144496,
+      "deficit_km2": 8.216845,
+      "surplus_km2": 0.0,
+      "deficit_m2_per_hab": 3.383217,
+      "breakeven_green_share_pct": 9.3306
+    },
+    "2026": {
+      "population": 2582360.0,
+      "area_km2": 312.353,
+      "green_share_pct": 6.7,
+      "target_m2_per_hab": 12.0,
+      "green_area_km2": 20.927651,
+      "iavh_m2_per_hab": 8.10408,
+      "required_area_km2": 30.98832,
+      "deficit_km2": 10.060669,
+      "surplus_km2": 0.0,
+      "deficit_m2_per_hab": 3.89592,
+      "breakeven_green_share_pct": 9.9209
+    }
+  },
+  "recalc_oficial_area_312_353_target_15_sbau": {
+    "2022": {
+      "population": 2428708.0,
+      "area_km2": 312.353,
+      "green_share_pct": 6.7,
+      "target_m2_per_hab": 15.0,
+      "green_area_km2": 20.927651,
+      "iavh_m2_per_hab": 8.616783,
+      "required_area_km2": 36.43062,
+      "deficit_km2": 15.502969,
+      "surplus_km2": 0.0,
+      "deficit_m2_per_hab": 6.383217,
+      "breakeven_green_share_pct": 11.6633
+    },
+    "2026": {
+      "population": 2582360.0,
+      "area_km2": 312.353,
+      "green_share_pct": 6.7,
+      "target_m2_per_hab": 15.0,
+      "green_area_km2": 20.927651,
+      "iavh_m2_per_hab": 8.10408,
+      "required_area_km2": 38.7354,
+      "deficit_km2": 17.807749,
+      "surplus_km2": 0.0,
+      "deficit_m2_per_hab": 6.89592,
+      "breakeven_green_share_pct": 12.4012
+    }
+  },
+  "recalc_polygon_oficial_2022_aea_target_12": {
+    "2022": {
+      "population": 2428708.0,
+      "area_km2": 312.352792,
+      "green_share_pct": 6.7,
+      "target_m2_per_hab": 12.0,
+      "green_area_km2": 20.927637,
+      "iavh_m2_per_hab": 8.616778,
+      "required_area_km2": 29.144496,
+      "deficit_km2": 8.216859,
+      "surplus_km2": 0.0,
+      "deficit_m2_per_hab": 3.383222,
+      "breakeven_green_share_pct": 9.3306
+    },
+    "2026": {
+      "population": 2582360.0,
+      "area_km2": 312.352792,
+      "green_share_pct": 6.7,
+      "target_m2_per_hab": 12.0,
+      "green_area_km2": 20.927637,
+      "iavh_m2_per_hab": 8.104074,
+      "required_area_km2": 30.98832,
+      "deficit_km2": 10.060683,
+      "surplus_km2": 0.0,
+      "deficit_m2_per_hab": 3.895926,
+      "breakeven_green_share_pct": 9.9209
+    }
+  },
+  "delta_per_1pp_green_share": {
+    "area_km2": 3.12353,
+    "iavh_2022_m2_hab": 1.286087,
+    "iavh_2026_m2_hab": 1.209564
+  },
+  "sensitivity_table_target_12": [
+    {
+      "green_share_pct": 4.0,
+      "row_type": "grade",
+      "green_area_km2": 12.4941,
+      "iavh_2022_m2_hab": 5.1443,
+      "deficit_2022_km2": 16.6504,
+      "iavh_2026_m2_hab": 4.8383,
+      "deficit_2026_km2": 18.4942
+    },
+    {
+      "green_share_pct": 5.0,
+      "row_type": "grade",
+      "green_area_km2": 15.6176,
+      "iavh_2022_m2_hab": 6.4304,
+      "deficit_2022_km2": 13.5268,
+      "iavh_2026_m2_hab": 6.0478,
+      "deficit_2026_km2": 15.3707
+    },
+    {
+      "green_share_pct": 6.0,
+      "row_type": "grade",
+      "green_area_km2": 18.7412,
+      "iavh_2022_m2_hab": 7.7165,
+      "deficit_2022_km2": 10.4033,
+      "iavh_2026_m2_hab": 7.2574,
+      "deficit_2026_km2": 12.2471
+    },
+    {
+      "green_share_pct": 6.5,
+      "row_type": "grade",
+      "green_area_km2": 20.3029,
+      "iavh_2022_m2_hab": 8.3596,
+      "deficit_2022_km2": 8.8416,
+      "iavh_2026_m2_hab": 7.8622,
+      "deficit_2026_km2": 10.6854
+    },
+    {
+      "green_share_pct": 6.7,
+      "row_type": "grade",
+      "green_area_km2": 20.9277,
+      "iavh_2022_m2_hab": 8.6168,
+      "deficit_2022_km2": 8.2168,
+      "iavh_2026_m2_hab": 8.1041,
+      "deficit_2026_km2": 10.0607
+    },
+    {
+      "green_share_pct": 7.0,
+      "row_type": "grade",
+      "green_area_km2": 21.8647,
+      "iavh_2022_m2_hab": 9.0026,
+      "deficit_2022_km2": 7.2798,
+      "iavh_2026_m2_hab": 8.4669,
+      "deficit_2026_km2": 9.1236
+    },
+    {
+      "green_share_pct": 8.0,
+      "row_type": "grade",
+      "green_area_km2": 24.9882,
+      "iavh_2022_m2_hab": 10.2887,
+      "deficit_2022_km2": 4.1563,
+      "iavh_2026_m2_hab": 9.6765,
+      "deficit_2026_km2": 6.0001
+    },
+    {
+      "green_share_pct": 9.0,
+      "row_type": "grade",
+      "green_area_km2": 28.1118,
+      "iavh_2022_m2_hab": 11.5748,
+      "deficit_2022_km2": 1.0327,
+      "iavh_2026_m2_hab": 10.8861,
+      "deficit_2026_km2": 2.8765
+    },
+    {
+      "green_share_pct": 9.3306,
+      "row_type": "breakeven_2022",
+      "green_area_km2": 29.1445,
+      "iavh_2022_m2_hab": 12.0,
+      "deficit_2022_km2": 0.0,
+      "iavh_2026_m2_hab": 11.286,
+      "deficit_2026_km2": 1.8438
+    },
+    {
+      "green_share_pct": 9.9209,
+      "row_type": "breakeven_2026",
+      "green_area_km2": 30.9883,
+      "iavh_2022_m2_hab": 12.7592,
+      "deficit_2022_km2": 0.0,
+      "iavh_2026_m2_hab": 12.0,
+      "deficit_2026_km2": 0.0
+    },
+    {
+      "green_share_pct": 10.0,
+      "row_type": "grade",
+      "green_area_km2": 31.2353,
+      "iavh_2022_m2_hab": 12.8609,
+      "deficit_2022_km2": 0.0,
+      "iavh_2026_m2_hab": 12.0956,
+      "deficit_2026_km2": 0.0
+    },
+    {
+      "green_share_pct": 12.0,
+      "row_type": "grade",
+      "green_area_km2": 37.4824,
+      "iavh_2022_m2_hab": 15.433,
+      "deficit_2022_km2": 0.0,
+      "iavh_2026_m2_hab": 14.5148,
+      "deficit_2026_km2": 0.0
+    }
+  ]
+}

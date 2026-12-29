@@ -12,3 +12,16 @@ desktop.ini
 
 # Logs
 *.log
+
+# Python
+__pycache__/
+
+# Arquivos brutos de terceiros: não redistribuir até confirmar os termos
+# (docs/legal/PARECER_GATES_SPRINTS_1_2.md, questão F). Os scripts baixam da fonte.
+data/**/raw/
+data/sprint1/endpoints/samples/
+data/sprint1/recalc/fortaleza_*.geojson
+
+# Ainda não publicados
+ref/
+docs/legal/lai/

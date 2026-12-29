@@ -1,0 +1,1347 @@
+{
+  "generated_at_utc": "2026-12-29T17:45:51.531967+00:00",
+  "audit_reference_date": "2026-12-29",
+  "fact_001": {
+    "fact_id": "FACT-001",
+    "municipio_ibge": "2304400",
+    "municipio_nome": "Fortaleza (CE)",
+    "censo_2022_pop": 2428708,
+    "censo_2022_area_oficial_km2": 312.353,
+    "censo_2022_densidade_hab_km2": 7775.52,
+    "estimativa_pop_2024": 2574412,
+    "estimativa_pop_2025": 2578483,
+    "estimativa_pop_2026": 2582360,
+    "ref_censo_2022_pop": 2428708,
+    "ref_estimativa_2026_pop": 2582360,
+    "matches_reference_2022": true,
+    "matches_reference_2026": true,
+    "crescimento_abs_2022_2026": 153652,
+    "crescimento_pct_2022_2026": 6.3265
+  },
+  "fact_004": {
+    "fact_id": "FACT-004",
+    "h3_version": "4.5.1",
+    "malha_municipal_ano": 2022,
+    "reference_values": {
+      "res_9_municipal": 2965,
+      "res_9_urbano": 2363,
+      "res_10_municipal": 20758,
+      "res_10_urbano": 16538,
+      "source_in_ref": "8. unknown_url"
+    },
+    "municipal_malha_oficial_2022_2304400": {
+      "source_zip_manifest": {
+        "source_id": "ibge_malha_municipal_2022_ce_zip",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/UFs/CE/CE_Municipios_2022.zip",
+        "final_url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/UFs/CE/CE_Municipios_2022.zip",
+        "http_status": 200,
+        "bytes": 3431440,
+        "sha256": "ce18ef19e7d993b65a6b00ea7a4442e78ac53c827dadd71e81c208accb1dcf30",
+        "downloaded_at_utc": "2026-12-29T17:44:06.315114+00:00",
+        "verified_at_utc": "2026-12-29T17:45:52.927624+00:00",
+        "fetched_at_utc": "2026-12-29T17:45:52.927624+00:00",
+        "saved_in_repo": null,
+        "omitted_over_5mb": false,
+        "cache_reused": true,
+        "note": "ZIP bruto mantido em cache temporário fora do repositório; validado via HEAD Content-Length e SHA-256."
+      },
+      "shapefile_metadata": {
+        "record": {
+          "CD_MUN": "2304400",
+          "NM_MUN": "Fortaleza",
+          "SIGLA_UF": "CE",
+          "AREA_KM2": 312.353
+        },
+        "ano_referencia": 2022,
+        "geom_type": "Polygon",
+        "vertex_count": 2594,
+        "shapefile_member": "CE_Municipios_2022.shp"
+      },
+      "clipped_geojson_in_repo": "data/sprint1/recalc/fortaleza_malha_municipal_2022.geojson",
+      "clipped_geojson_bytes": 97712,
+      "clipped_geojson_sha256": "daddd4daf57deac07a81d013f62e37e9d09af9a3af8592c21dd2c0bbae191ca0",
+      "h3": {
+        "h3_version": "4.5.1",
+        "shapely_version": "2.2.0",
+        "pyproj_version": "3.8.0",
+        "polygon_areas": {
+          "sirgas2000_utm24s_epsg31984_km2": 312.124439,
+          "albers_equal_area_ibge_grs80_km2": 312.352792,
+          "geodesic_grs80_km2": 312.35279
+        },
+        "resolutions": {
+          "res_8": {
+            "resolution": 8,
+            "count_center": 356,
+            "count_overlap": 419,
+            "count_full": 301,
+            "global_avg_hex_area_km2": 0.7373276,
+            "fortaleza_mean_hex_area_grs80_km2": 0.88058061,
+            "local_vs_global_area_ratio_grs80": 1.194287,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.88448275,
+            "local_vs_global_area_ratio_h3_sphere": 1.199579,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 313.4867,
+            "naive_area_div_global_avg": 423.63,
+            "independent_grid_disk_validation": {
+              "center_grid_disk": 356,
+              "center_diff_vs_h3": 0,
+              "overlap_grid_disk": 419,
+              "overlap_diff_vs_h3": 0,
+              "full_grid_disk": 301,
+              "full_diff_vs_h3": 0
+            }
+          },
+          "res_9": {
+            "resolution": 9,
+            "count_center": 2479,
+            "count_overlap": 2661,
+            "count_full": 2325,
+            "global_avg_hex_area_km2": 0.10533251,
+            "fortaleza_mean_hex_area_grs80_km2": 0.12579716,
+            "local_vs_global_area_ratio_grs80": 1.194286,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.12635461,
+            "local_vs_global_area_ratio_h3_sphere": 1.199578,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 311.8512,
+            "naive_area_div_global_avg": 2965.4,
+            "reference_count": 2965,
+            "ref_vs_center_pct": 19.6,
+            "ref_vs_overlap_pct": 11.42,
+            "independent_grid_disk_validation": {
+              "center_grid_disk": 2479,
+              "center_diff_vs_h3": 0,
+              "overlap_grid_disk": 2661,
+              "overlap_diff_vs_h3": 0,
+              "full_grid_disk": 2325,
+              "full_diff_vs_h3": 0
+            }
+          },
+          "res_10": {
+            "resolution": 10,
+            "count_center": 17376,
+            "count_overlap": 17868,
+            "count_full": 16947,
+            "global_avg_hex_area_km2": 0.0150475,
+            "fortaleza_mean_hex_area_grs80_km2": 0.01797103,
+            "local_vs_global_area_ratio_grs80": 1.194286,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.01805066,
+            "local_vs_global_area_ratio_h3_sphere": 1.199579,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 312.2645,
+            "naive_area_div_global_avg": 20757.78,
+            "reference_count": 20758,
+            "ref_vs_center_pct": 19.46,
+            "ref_vs_overlap_pct": 16.17
+          }
+        }
+      }
+    },
+    "urbano_ibge_2022_tipo_area_urbanizada": {
+      "source_zip_manifest": {
+        "source_id": "ibge_areas_urbanizadas_2022_zip",
+        "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/tipologias_do_territorio/areas_urbanizadas_do_brasil/2022/Shapefile/AreasUrbanizadas2022_Brasil.zip",
+        "final_url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/tipologias_do_territorio/areas_urbanizadas_do_brasil/2022/Shapefile/AreasUrbanizadas2022_Brasil.zip",
+        "http_status": 200,
+        "bytes": 54451323,
+        "sha256": "5e41d6c72c4d733f43f95cbe87a7a50861bf8d8032b3d158b703c5198cbdb434",
+        "downloaded_at_utc": "2026-12-29T17:44:32.942151+00:00",
+        "verified_at_utc": "2026-12-29T17:45:54.152946+00:00",
+        "fetched_at_utc": "2026-12-29T17:45:54.152946+00:00",
+        "saved_in_repo": null,
+        "omitted_over_5mb": true,
+        "cache_reused": true,
+        "note": "ZIP bruto mantido em cache temporário fora do repositório; validado via HEAD Content-Length e SHA-256."
+      },
+      "clipped_geojson_in_repo": "data/sprint1/recalc/fortaleza_areas_urbanizadas_2022.geojson",
+      "clipped_geojson_bytes": 124089,
+      "clipped_geojson_sha256": "4817773d3bb5783feae784fb2e134bdc1358e424960c07beaa076d8e3832929f",
+      "class_breakdown": [
+        {
+          "tipo": "Loteamento vazio",
+          "densidade": "Loteamento vazio",
+          "feature_count": 5,
+          "area_albers_km2": 0.5738
+        },
+        {
+          "tipo": "Outros equipamentos urbanos",
+          "densidade": "Densa",
+          "feature_count": 5,
+          "area_albers_km2": 0.1128
+        },
+        {
+          "tipo": "Vazio intraurbano",
+          "densidade": "Densa",
+          "feature_count": 17,
+          "area_albers_km2": 5.9357
+        },
+        {
+          "tipo": "Área urbanizada",
+          "densidade": "Densa",
+          "feature_count": 65,
+          "area_albers_km2": 247.4711
+        },
+        {
+          "tipo": "Área urbanizada",
+          "densidade": "Pouco densa",
+          "feature_count": 21,
+          "area_albers_km2": 1.3876
+        }
+      ],
+      "h3_area_urbanizada_only": {
+        "h3_version": "4.5.1",
+        "shapely_version": "2.2.0",
+        "pyproj_version": "3.8.0",
+        "polygon_areas": {
+          "sirgas2000_utm24s_epsg31984_km2": 248.676127,
+          "albers_equal_area_ibge_grs80_km2": 248.858695,
+          "geodesic_grs80_km2": 248.858685
+        },
+        "resolutions": {
+          "res_8": {
+            "resolution": 8,
+            "count_center": 283,
+            "count_overlap": 393,
+            "count_full": 152,
+            "global_avg_hex_area_km2": 0.7373276,
+            "fortaleza_mean_hex_area_grs80_km2": 0.88060326,
+            "local_vs_global_area_ratio_grs80": 1.194318,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.88450565,
+            "local_vs_global_area_ratio_h3_sphere": 1.19961,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 249.2107,
+            "naive_area_div_global_avg": 337.51,
+            "independent_grid_disk_validation": {
+              "center_grid_disk": 283,
+              "center_diff_vs_h3": 0,
+              "overlap_grid_disk": 393,
+              "overlap_diff_vs_h3": 0,
+              "full_grid_disk": 152,
+              "full_diff_vs_h3": 0
+            }
+          },
+          "res_9": {
+            "resolution": 9,
+            "count_center": 1972,
+            "count_overlap": 2388,
+            "count_full": 1554,
+            "global_avg_hex_area_km2": 0.10533251,
+            "fortaleza_mean_hex_area_grs80_km2": 0.12580023,
+            "local_vs_global_area_ratio_grs80": 1.194315,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.12635771,
+            "local_vs_global_area_ratio_h3_sphere": 1.199608,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 248.0781,
+            "naive_area_div_global_avg": 2362.6,
+            "reference_count": 2363,
+            "ref_vs_center_pct": 19.83,
+            "ref_vs_overlap_pct": -1.05,
+            "independent_grid_disk_validation": {
+              "center_grid_disk": 1972,
+              "center_diff_vs_h3": 0,
+              "overlap_grid_disk": 2388,
+              "overlap_diff_vs_h3": 0,
+              "full_grid_disk": 1554,
+              "full_diff_vs_h3": 0
+            }
+          },
+          "res_10": {
+            "resolution": 10,
+            "count_center": 13846,
+            "count_overlap": 15199,
+            "count_full": 12533,
+            "global_avg_hex_area_km2": 0.0150475,
+            "fortaleza_mean_hex_area_grs80_km2": 0.01797145,
+            "local_vs_global_area_ratio_grs80": 1.194315,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.01805109,
+            "local_vs_global_area_ratio_h3_sphere": 1.199607,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 248.8327,
+            "naive_area_div_global_avg": 16538.21,
+            "reference_count": 16538,
+            "ref_vs_center_pct": 19.44,
+            "ref_vs_overlap_pct": 8.81
+          }
+        }
+      },
+      "h3_all_mapped_classes_clipped": {
+        "h3_version": "4.5.1",
+        "shapely_version": "2.2.0",
+        "pyproj_version": "3.8.0",
+        "polygon_areas": {
+          "sirgas2000_utm24s_epsg31984_km2": 255.293547,
+          "albers_equal_area_ibge_grs80_km2": 255.48098,
+          "geodesic_grs80_km2": 255.480971
+        },
+        "resolutions": {
+          "res_8": {
+            "resolution": 8,
+            "count_center": 289,
+            "count_overlap": 394,
+            "count_full": 196,
+            "global_avg_hex_area_km2": 0.7373276,
+            "fortaleza_mean_hex_area_grs80_km2": 0.88060371,
+            "local_vs_global_area_ratio_grs80": 1.194318,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.88450609,
+            "local_vs_global_area_ratio_h3_sphere": 1.199611,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 254.4945,
+            "naive_area_div_global_avg": 346.5,
+            "independent_grid_disk_validation": {
+              "center_grid_disk": 289,
+              "center_diff_vs_h3": 0,
+              "overlap_grid_disk": 394,
+              "overlap_diff_vs_h3": 0,
+              "full_grid_disk": 196,
+              "full_diff_vs_h3": 0
+            }
+          },
+          "res_9": {
+            "resolution": 9,
+            "count_center": 2020,
+            "count_overlap": 2402,
+            "count_full": 1699,
+            "global_avg_hex_area_km2": 0.10533251,
+            "fortaleza_mean_hex_area_grs80_km2": 0.12580034,
+            "local_vs_global_area_ratio_grs80": 1.194316,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.12635782,
+            "local_vs_global_area_ratio_h3_sphere": 1.199609,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 254.1167,
+            "naive_area_div_global_avg": 2425.47,
+            "independent_grid_disk_validation": {
+              "center_grid_disk": 2020,
+              "center_diff_vs_h3": 0,
+              "overlap_grid_disk": 2402,
+              "overlap_diff_vs_h3": 0,
+              "full_grid_disk": 1699,
+              "full_diff_vs_h3": 0
+            }
+          },
+          "res_10": {
+            "resolution": 10,
+            "count_center": 14213,
+            "count_overlap": 15392,
+            "count_full": 13137,
+            "global_avg_hex_area_km2": 0.0150475,
+            "fortaleza_mean_hex_area_grs80_km2": 0.01797147,
+            "local_vs_global_area_ratio_grs80": 1.194316,
+            "local_vs_global_area_pct_grs80": 19.43,
+            "fortaleza_mean_hex_area_h3_sphere_km2": 0.01805111,
+            "local_vs_global_area_ratio_h3_sphere": 1.199608,
+            "local_vs_global_area_pct_h3_sphere": 19.96,
+            "sum_center_cells_area_grs80_km2": 255.4285,
+            "naive_area_div_global_avg": 16978.3
+          }
+        }
+      }
+    },
+    "diagnostic_ref_error_origin": {
+      "classification": "INFERENCIA_HIPOTESE",
+      "explanation": "A divergência muito provavelmente decorre de a referência ter dividido a área territorial (312,353 km² e 248,86 km²) pela área média GLOBAL do hexágono H3 (0,1053325 km² na Res 9; 0,0150475 km² na Res 10) sem gerar a grade sobre o polígono real de Fortaleza. No elipsoide GRS80, cada hexágono H3 em Fortaleza é 19.43% maior que a média global (19.96% na área esférica de h3.cell_area). A refutação não depende desta hipótese: os 2.965 hexágonos municipais da referência superam até a contagem por interseção (2.661).",
+      "ref_check_res9_mun": 2965.4,
+      "ref_check_res9_urb": 2362.61,
+      "ref_check_res10_mun": 20757.8,
+      "ref_check_res10_urb": 16538.29
+    }
+  },
+  "fact_006": {
+    "fact_id": "FACT-006",
+    "premise_note": "Parte estritamente aritmética: trata 12 m²/hab como premissa da referência (verificação jurídica da redação do Art. 433 da LC nº 270/2019 compete ao worker S1-B) e 6,7% como premissa secundária de levantamento de 2017 não auditada em fonte primária.",
+    "reference_values": {
+      "green_share_pct": 6.7,
+      "green_area_km2": 20.93,
+      "iavh_2022_m2_per_hab": 8.62,
+      "deficit_2022_km2": 8.22,
+      "deficit_2026_km2": 10.06
+    },
+    "recalc_oficial_area_312_353_target_12": {
+      "2022": {
+        "population": 2428708.0,
+        "area_km2": 312.353,
+        "green_share_pct": 6.7,
+        "target_m2_per_hab": 12.0,
+        "green_area_km2": 20.927651,
+        "iavh_m2_per_hab": 8.616783,
+        "required_area_km2": 29.144496,
+        "deficit_km2": 8.216845,
+        "surplus_km2": 0.0,
+        "deficit_m2_per_hab": 3.383217,
+        "breakeven_green_share_pct": 9.3306
+      },
+      "2026": {
+        "population": 2582360.0,
+        "area_km2": 312.353,
+        "green_share_pct": 6.7,
+        "target_m2_per_hab": 12.0,
+        "green_area_km2": 20.927651,
+        "iavh_m2_per_hab": 8.10408,
+        "required_area_km2": 30.98832,
+        "deficit_km2": 10.060669,
+        "surplus_km2": 0.0,
+        "deficit_m2_per_hab": 3.89592,
+        "breakeven_green_share_pct": 9.9209
+      }
+    },
+    "recalc_oficial_area_312_353_target_15_sbau": {
+      "2022": {
+        "population": 2428708.0,
+        "area_km2": 312.353,
+        "green_share_pct": 6.7,
+        "target_m2_per_hab": 15.0,
+        "green_area_km2": 20.927651,
+        "iavh_m2_per_hab": 8.616783,
+        "required_area_km2": 36.43062,
+        "deficit_km2": 15.502969,
+        "surplus_km2": 0.0,
+        "deficit_m2_per_hab": 6.383217,
+        "breakeven_green_share_pct": 11.6633
+      },
+      "2026": {
+        "population": 2582360.0,
+        "area_km2": 312.353,
+        "green_share_pct": 6.7,
+        "target_m2_per_hab": 15.0,
+        "green_area_km2": 20.927651,
+        "iavh_m2_per_hab": 8.10408,
+        "required_area_km2": 38.7354,
+        "deficit_km2": 17.807749,
+        "surplus_km2": 0.0,
+        "deficit_m2_per_hab": 6.89592,
+        "breakeven_green_share_pct": 12.4012
+      }
+    },
+    "recalc_polygon_oficial_2022_aea_target_12": {
+      "2022": {
+        "population": 2428708.0,
+        "area_km2": 312.352792,
+        "green_share_pct": 6.7,
+        "target_m2_per_hab": 12.0,
+        "green_area_km2": 20.927637,
+        "iavh_m2_per_hab": 8.616778,
+        "required_area_km2": 29.144496,
+        "deficit_km2": 8.216859,
+        "surplus_km2": 0.0,
+        "deficit_m2_per_hab": 3.383222,
+        "breakeven_green_share_pct": 9.3306
+      },
+      "2026": {
+        "population": 2582360.0,
+        "area_km2": 312.352792,
+        "green_share_pct": 6.7,
+        "target_m2_per_hab": 12.0,
+        "green_area_km2": 20.927637,
+        "iavh_m2_per_hab": 8.104074,
+        "required_area_km2": 30.98832,
+        "deficit_km2": 10.060683,
+        "surplus_km2": 0.0,
+        "deficit_m2_per_hab": 3.895926,
+        "breakeven_green_share_pct": 9.9209
+      }
+    },
+    "delta_per_1pp_green_share": {
+      "area_km2": 3.12353,
+      "iavh_2022_m2_hab": 1.286087,
+      "iavh_2026_m2_hab": 1.209564
+    },
+    "sensitivity_table_target_12": [
+      {
+        "green_share_pct": 4.0,
+        "row_type": "grade",
+        "green_area_km2": 12.4941,
+        "iavh_2022_m2_hab": 5.1443,
+        "deficit_2022_km2": 16.6504,
+        "iavh_2026_m2_hab": 4.8383,
+        "deficit_2026_km2": 18.4942
+      },
+      {
+        "green_share_pct": 5.0,
+        "row_type": "grade",
+        "green_area_km2": 15.6176,
+        "iavh_2022_m2_hab": 6.4304,
+        "deficit_2022_km2": 13.5268,
+        "iavh_2026_m2_hab": 6.0478,
+        "deficit_2026_km2": 15.3707
+      },
+      {
+        "green_share_pct": 6.0,
+        "row_type": "grade",
+        "green_area_km2": 18.7412,
+        "iavh_2022_m2_hab": 7.7165,
+        "deficit_2022_km2": 10.4033,
+        "iavh_2026_m2_hab": 7.2574,
+        "deficit_2026_km2": 12.2471
+      },
+      {
+        "green_share_pct": 6.5,
+        "row_type": "grade",
+        "green_area_km2": 20.3029,
+        "iavh_2022_m2_hab": 8.3596,
+        "deficit_2022_km2": 8.8416,
+        "iavh_2026_m2_hab": 7.8622,
+        "deficit_2026_km2": 10.6854
+      },
+      {
+        "green_share_pct": 6.7,
+        "row_type": "grade",
+        "green_area_km2": 20.9277,
+        "iavh_2022_m2_hab": 8.6168,
+        "deficit_2022_km2": 8.2168,
+        "iavh_2026_m2_hab": 8.1041,
+        "deficit_2026_km2": 10.0607
+      },
+      {
+        "green_share_pct": 7.0,
+        "row_type": "grade",
+        "green_area_km2": 21.8647,
+        "iavh_2022_m2_hab": 9.0026,
+        "deficit_2022_km2": 7.2798,
+        "iavh_2026_m2_hab": 8.4669,
+        "deficit_2026_km2": 9.1236
+      },
+      {
+        "green_share_pct": 8.0,
+        "row_type": "grade",
+        "green_area_km2": 24.9882,
+        "iavh_2022_m2_hab": 10.2887,
+        "deficit_2022_km2": 4.1563,
+        "iavh_2026_m2_hab": 9.6765,
+        "deficit_2026_km2": 6.0001
+      },
+      {
+        "green_share_pct": 9.0,
+        "row_type": "grade",
+        "green_area_km2": 28.1118,
+        "iavh_2022_m2_hab": 11.5748,
+        "deficit_2022_km2": 1.0327,
+        "iavh_2026_m2_hab": 10.8861,
+        "deficit_2026_km2": 2.8765
+      },
+      {
+        "green_share_pct": 9.3306,
+        "row_type": "breakeven_2022",
+        "green_area_km2": 29.1445,
+        "iavh_2022_m2_hab": 12.0,
+        "deficit_2022_km2": 0.0,
+        "iavh_2026_m2_hab": 11.286,
+        "deficit_2026_km2": 1.8438
+      },
+      {
+        "green_share_pct": 9.9209,
+        "row_type": "breakeven_2026",
+        "green_area_km2": 30.9883,
+        "iavh_2022_m2_hab": 12.7592,
+        "deficit_2022_km2": 0.0,
+        "iavh_2026_m2_hab": 12.0,
+        "deficit_2026_km2": 0.0
+      },
+      {
+        "green_share_pct": 10.0,
+        "row_type": "grade",
+        "green_area_km2": 31.2353,
+        "iavh_2022_m2_hab": 12.8609,
+        "deficit_2022_km2": 0.0,
+        "iavh_2026_m2_hab": 12.0956,
+        "deficit_2026_km2": 0.0
+      },
+      {
+        "green_share_pct": 12.0,
+        "row_type": "grade",
+        "green_area_km2": 37.4824,
+        "iavh_2022_m2_hab": 15.433,
+        "deficit_2022_km2": 0.0,
+        "iavh_2026_m2_hab": 14.5148,
+        "deficit_2026_km2": 0.0
+      }
+    ]
+  },
+  "fact_007": {
+    "fact_id": "FACT-007",
+    "reference_values": {
+      "fortaleza_pct": 59.91,
+      "brasil_pct": 66.0,
+      "moradores_sem_arvore_aprox": 974000,
+      "ref_formula_applied": "40,09% * 2.428.708 = 973.669"
+    },
+    "ibge_panorama_10058": {
+      "indicador_60029_arborizacao_2022_fortaleza_pct": 59.91,
+      "indicador_60029_arborizacao_2010_fortaleza_pct": 74.8,
+      "indicador_60029_comparabilidade_2010_2022": "NÃO COMPARÁVEIS diretamente: mudança metodológica na Pesquisa Urbanística do Entorno entre os Censos 2010 e 2022 (M2).",
+      "indicador_60029_nota_oficial": [
+        {
+          "periodo": "2010",
+          "notas": [
+            "[domicílios urbanos em face de quadra com arborização/domicílios urbanos totais] x100"
+          ]
+        },
+        {
+          "periodo": "2022",
+          "notas": [
+            "[domicílios urbanos em face de quadra com arborização/domicílios urbanos totais] x100"
+          ]
+        }
+      ],
+      "indicador_95335_area_urbanizada_2022_km2": 248.86,
+      "indicador_95335_area_urbanizada_2019_km2": 253.69
+    },
+    "sidra_6591_moradores_dppo": {
+      "Brasil": {
+        "total": 174162485,
+        "sem_arvores": 58743840,
+        "com_arvores": 114931627,
+        "de_1_a_2": 35608755,
+        "de_3_a_4": 23478847,
+        "cinco_ou_mais": 55844025,
+        "nao_declarado": 487018,
+        "declarados": 173675467,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 65.991,
+        "pct_sem_arvores_sobre_total": 33.7293,
+        "pct_de_1_a_2_sobre_total": 20.4457,
+        "pct_de_3_a_4_sobre_total": 13.481,
+        "pct_cinco_ou_mais_sobre_total": 32.0643,
+        "pct_nao_declarado_sobre_total": 0.2796,
+        "pct_com_arvores_sobre_declarados": 66.1761,
+        "pct_sem_arvores_sobre_declarados": 33.8239
+      },
+      "Fortaleza (CE)": {
+        "total": 2421758,
+        "sem_arvores": 974085,
+        "com_arvores": 1445371,
+        "de_1_a_2": 546371,
+        "de_3_a_4": 295336,
+        "cinco_ou_mais": 603664,
+        "nao_declarado": 2302,
+        "declarados": 2419456,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 59.6827,
+        "pct_sem_arvores_sobre_total": 40.2222,
+        "pct_de_1_a_2_sobre_total": 22.5609,
+        "pct_de_3_a_4_sobre_total": 12.1951,
+        "pct_cinco_ou_mais_sobre_total": 24.9267,
+        "pct_nao_declarado_sobre_total": 0.0951,
+        "pct_com_arvores_sobre_declarados": 59.7395,
+        "pct_sem_arvores_sobre_declarados": 40.2605
+      }
+    },
+    "sidra_9583_domicilios_dppo": {
+      "Brasil": {
+        "total": 63104296,
+        "sem_arvores": 20932667,
+        "com_arvores": 42000091,
+        "de_1_a_2": 12718904,
+        "de_3_a_4": 8524388,
+        "cinco_ou_mais": 20756799,
+        "nao_declarado": 171538,
+        "declarados": 62932758,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 66.5566,
+        "pct_sem_arvores_sobre_total": 33.1715,
+        "pct_de_1_a_2_sobre_total": 20.1554,
+        "pct_de_3_a_4_sobre_total": 13.5084,
+        "pct_cinco_ou_mais_sobre_total": 32.8928,
+        "pct_nao_declarado_sobre_total": 0.2718,
+        "pct_com_arvores_sobre_declarados": 66.738,
+        "pct_sem_arvores_sobre_declarados": 33.262
+      },
+      "Fortaleza (CE)": {
+        "total": 858933,
+        "sem_arvores": 342063,
+        "com_arvores": 516076,
+        "de_1_a_2": 191895,
+        "de_3_a_4": 105172,
+        "cinco_ou_mais": 219009,
+        "nao_declarado": 794,
+        "declarados": 858139,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 60.0834,
+        "pct_sem_arvores_sobre_total": 39.8242,
+        "pct_de_1_a_2_sobre_total": 22.3411,
+        "pct_de_3_a_4_sobre_total": 12.2445,
+        "pct_cinco_ou_mais_sobre_total": 25.4978,
+        "pct_nao_declarado_sobre_total": 0.0924,
+        "pct_com_arvores_sobre_declarados": 60.139,
+        "pct_sem_arvores_sobre_declarados": 39.861
+      }
+    },
+    "sidra_9584_domicilios_todas_especies": {
+      "Brasil": {
+        "total": 76604366,
+        "sem_arvores": 25577261,
+        "com_arvores": 50803119,
+        "de_1_a_2": 15311179,
+        "de_3_a_4": 10254981,
+        "cinco_ou_mais": 25236959,
+        "nao_declarado": 223986,
+        "declarados": 76380380,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 66.3188,
+        "pct_sem_arvores_sobre_total": 33.3888,
+        "pct_de_1_a_2_sobre_total": 19.9873,
+        "pct_de_3_a_4_sobre_total": 13.3869,
+        "pct_cinco_ou_mais_sobre_total": 32.9445,
+        "pct_nao_declarado_sobre_total": 0.2924,
+        "pct_com_arvores_sobre_declarados": 66.5133,
+        "pct_sem_arvores_sobre_declarados": 33.4867
+      },
+      "Fortaleza (CE)": {
+        "total": 1032334,
+        "sem_arvores": 412746,
+        "com_arvores": 618555,
+        "de_1_a_2": 228317,
+        "de_3_a_4": 127073,
+        "cinco_ou_mais": 263165,
+        "nao_declarado": 1033,
+        "declarados": 1031301,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 59.9181,
+        "pct_sem_arvores_sobre_total": 39.9818,
+        "pct_de_1_a_2_sobre_total": 22.1166,
+        "pct_de_3_a_4_sobre_total": 12.3093,
+        "pct_cinco_ou_mais_sobre_total": 25.4922,
+        "pct_nao_declarado_sobre_total": 0.1001,
+        "pct_com_arvores_sobre_declarados": 59.9781,
+        "pct_sem_arvores_sobre_declarados": 40.0219
+      }
+    },
+    "sidra_9584_domicilios_particulares_permanentes": {
+      "Brasil": {
+        "total": 76476597,
+        "sem_arvores": 25531944,
+        "com_arvores": 50721873,
+        "de_1_a_2": 15289193,
+        "de_3_a_4": 10240129,
+        "cinco_ou_mais": 25192551,
+        "nao_declarado": 222780,
+        "declarados": 76253817,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 66.3234,
+        "pct_sem_arvores_sobre_total": 33.3853,
+        "pct_de_1_a_2_sobre_total": 19.992,
+        "pct_de_3_a_4_sobre_total": 13.3899,
+        "pct_cinco_ou_mais_sobre_total": 32.9415,
+        "pct_nao_declarado_sobre_total": 0.2913,
+        "pct_com_arvores_sobre_declarados": 66.5172,
+        "pct_sem_arvores_sobre_declarados": 33.4828
+      },
+      "Fortaleza (CE)": {
+        "total": 1031262,
+        "sem_arvores": 412379,
+        "com_arvores": 617855,
+        "de_1_a_2": 228083,
+        "de_3_a_4": 126929,
+        "cinco_ou_mais": 262843,
+        "nao_declarado": 1028,
+        "declarados": 1030234,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 59.9125,
+        "pct_sem_arvores_sobre_total": 39.9878,
+        "pct_de_1_a_2_sobre_total": 22.1169,
+        "pct_de_3_a_4_sobre_total": 12.3081,
+        "pct_cinco_ou_mais_sobre_total": 25.4875,
+        "pct_nao_declarado_sobre_total": 0.0997,
+        "pct_com_arvores_sobre_declarados": 59.9723,
+        "pct_sem_arvores_sobre_declarados": 40.0277
+      }
+    },
+    "sidra_9586_faces_de_quadra": {
+      "Brasil": {
+        "total": 11412323,
+        "sem_arvores": 5082452,
+        "com_arvores": 6247188,
+        "de_1_a_2": 2207963,
+        "de_3_a_4": 1315272,
+        "cinco_ou_mais": 2723953,
+        "nao_declarado": 82683,
+        "declarados": 11329640,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 54.7407,
+        "pct_sem_arvores_sobre_total": 44.5348,
+        "pct_de_1_a_2_sobre_total": 19.3472,
+        "pct_de_3_a_4_sobre_total": 11.525,
+        "pct_cinco_ou_mais_sobre_total": 23.8685,
+        "pct_nao_declarado_sobre_total": 0.7245,
+        "pct_com_arvores_sobre_declarados": 55.1402,
+        "pct_sem_arvores_sobre_declarados": 44.8598
+      },
+      "Fortaleza (CE)": {
+        "total": 90153,
+        "sem_arvores": 44190,
+        "com_arvores": 45428,
+        "de_1_a_2": 18254,
+        "de_3_a_4": 8974,
+        "cinco_ou_mais": 18200,
+        "nao_declarado": 535,
+        "declarados": 89618,
+        "check_sum_matches_total": true,
+        "pct_com_arvores_sobre_total": 50.3899,
+        "pct_sem_arvores_sobre_total": 49.0167,
+        "pct_de_1_a_2_sobre_total": 20.2478,
+        "pct_de_3_a_4_sobre_total": 9.9542,
+        "pct_cinco_ou_mais_sobre_total": 20.1879,
+        "pct_nao_declarado_sobre_total": 0.5934,
+        "pct_com_arvores_sobre_declarados": 50.6907,
+        "pct_sem_arvores_sobre_declarados": 49.3093
+      }
+    },
+    "sidra_10055_cobertura_entorno": {
+      "13369": {
+        "Brasil": "62934077",
+        "Fortaleza (CE)": "858140"
+      },
+      "9599": {
+        "Brasil": "63104296",
+        "Fortaleza (CE)": "858933"
+      },
+      "13306": {
+        "Brasil": "99.7",
+        "Fortaleza (CE)": "99.9"
+      }
+    },
+    "reconciliacao_974_mil": {
+      "sidra_6591_fortaleza_moradores_sem_arvores_exato": 974085,
+      "ref_estimativa_40_09_pct_sobre_pop_total": 973669.04,
+      "diferenca_pessoas": 415.96,
+      "diferenca_pct": 0.0427,
+      "populacao_fora_universo_entorno": 6950,
+      "populacao_fora_universo_nota": "Diferença observada entre população total (Tabela 4714) e moradores em DPPO em setores selecionados para o Entorno (Tabela 6591); a decomposição entre domicílios coletivos, improvisados e setores não selecionados é inferência sem tabulação direta neste script (M3).",
+      "moradores_nao_declarado_fortaleza": 2302,
+      "redacao_auditavel_sugerida": "Censo 2022, Entorno: 59,68% dos moradores de Fortaleza no universo da pesquisa vivem em trecho de via com árvore, contra 65,99% no Brasil; 974.085 vivem em trecho sem árvore (SIDRA 6591)."
+    }
+  },
+  "fact_013": {
+    "fact_id": "FACT-013",
+    "audit_date": "2026-12-29",
+    "gemini_source_manifest": {
+      "source_id": "gemini_pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "final_url": "https://aistudio.google.com/docs/pricing?auto_signin=false",
+      "http_status": 200,
+      "bytes": 227741,
+      "sha256": "b86d707fa9e4abddd219a4f74a7b26995fb250796944447b9d22605657d3241c",
+      "fetched_at_utc": "2026-12-29T17:46:15.972777+00:00",
+      "saved_in_repo": null,
+      "omitted_over_5mb": false,
+      "saved_extract_in_repo": "data/sprint1/recalc/raw/gemini_pricing_extract.txt",
+      "saved_extract_bytes": 8087,
+      "saved_extract_sha256": "46a84a47b540b9ae45e60bab22a41c9a62b7527fd9eacbab72569bf83b96eed0"
+    },
+    "gemini_caching_source_manifest": {
+      "source_id": "gemini_caching",
+      "url": "https://ai.google.dev/gemini-api/docs/caching",
+      "final_url": "https://aistudio.google.com/docs/caching?auto_signin=false",
+      "http_status": 200,
+      "bytes": 125838,
+      "sha256": "7215f2644684c966294ad67045eb4e216eb012b675dd70ea2ff9a3ac88a7a861",
+      "fetched_at_utc": "2026-12-29T17:46:19.363997+00:00",
+      "saved_in_repo": null,
+      "omitted_over_5mb": false,
+      "saved_extract_in_repo": "data/sprint1/recalc/raw/gemini_caching_extract.txt",
+      "saved_extract_bytes": 3493,
+      "saved_extract_sha256": "0efea87a37a2186b2bfd517fa30ce9e267310154600179aa24d6bc83b0e7a8b4"
+    },
+    "bigquery_source_manifest": {
+      "source_id": "bigquery_pricing",
+      "url": "https://cloud.google.com/bigquery/pricing?hl=en",
+      "final_url": "https://cloud.google.com/bigquery/pricing?hl=en",
+      "http_status": 200,
+      "bytes": 3198133,
+      "sha256": "9e9e912f8964d5bbc368894d22e0f26eb53d86da8933ea6240229e35bc240953",
+      "fetched_at_utc": "2026-12-29T17:46:20.435332+00:00",
+      "saved_in_repo": null,
+      "omitted_over_5mb": false,
+      "saved_extract_in_repo": "data/sprint1/recalc/raw/bigquery_pricing_extract.txt",
+      "saved_extract_bytes": 1125,
+      "saved_extract_sha256": "eaee885f0e70e75bf05e0e384ec2588f35b7ef1c9026d4aa2742f61c8f9950d3"
+    },
+    "gemini_official_pricing": {
+      "reference_date": "2026-12-29",
+      "jan_12_2027_gemini4_cache_write_warning": "Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prompt caching becomes more predictable with a default minimum 5-minute TTL for the 95% read discount (0.05x). You can opt out of cache writes ahead of time. See [Upcoming Gemini 4 caching and pricing changes](/docs/caching#gemini-4-caching-pricing-changes).",
+      "search_grounding_rate_limit_note": "**Search Grounding rate limits:** On the Gemini Developer API, Grounding with Google Search on Gemini 3 and newer models is subject to a default daily rate limit of 1,500 requests per day (RPD) per project across all paid tiers, resetting daily at midnight Pacific Time. For high-volume production workloads requiring higher daily limits, consider using [Vertex AI](https://cloud.google.com/vertex-ai/generative-ai/docs/grounding/grounding-with-google-search#considerations), which provides a default quota of 1,000,000 search queries per day.",
+      "models_extracted": {
+        "gemini-4-hydrogen": {
+          "found": true,
+          "standard_paid_tier_raw": {
+            "Input price": "$1.50",
+            "Output price (including thinking tokens)": "$7.50",
+            "Context caching price": "$0.075 Implicit caching only (explicit caching is not supported).",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "batch_paid_tier_raw": {
+            "Input price": "$0.75",
+            "Output price (including thinking tokens)": "$3.75",
+            "Context caching price": "$0.0375 Implicit caching only (explicit caching is not supported).",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "parsed_standard": {
+            "input": {
+              "vigente_2026_12_29": 1.5,
+              "anunciado_2027_01_01": null
+            },
+            "output": {
+              "vigente_2026_12_29": 7.5,
+              "anunciado_2027_01_01": null
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.075,
+              "anunciado_2027_01_01": null
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": null,
+              "anunciado_2027_01_01": null
+            }
+          },
+          "parsed_batch": {
+            "input": {
+              "vigente_2026_12_29": 0.75,
+              "anunciado_2027_01_01": null
+            },
+            "output": {
+              "vigente_2026_12_29": 3.75,
+              "anunciado_2027_01_01": null
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.0375,
+              "anunciado_2027_01_01": null
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": null,
+              "anunciado_2027_01_01": null
+            }
+          }
+        },
+        "gemini-3.8-flash": {
+          "found": true,
+          "standard_paid_tier_raw": {
+            "Input price": "$0.75 through December 31, 2026. $1.50 starting January 1, 2027.",
+            "Output price (including thinking tokens)": "$3.75 through December 31, 2026. $7.50 starting January 1, 2027.",
+            "Context caching price": "$0.075 through December 31, 2026. $0.15 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+            "Grounding with Google Search": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "batch_paid_tier_raw": {
+            "Input price": "$0.375 through December 31, 2026. $0.75 starting January 1, 2027.",
+            "Output price (including thinking tokens)": "$1.875 through December 31, 2026. $3.75 starting January 1, 2027.",
+            "Context caching price": "$0.0375 through December 31, 2026. $0.075 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "parsed_standard": {
+            "input": {
+              "vigente_2026_12_29": 0.75,
+              "anunciado_2027_01_01": 1.5
+            },
+            "output": {
+              "vigente_2026_12_29": 3.75,
+              "anunciado_2027_01_01": 7.5
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.075,
+              "anunciado_2027_01_01": 0.15
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 0.5,
+              "anunciado_2027_01_01": 1.0
+            }
+          },
+          "parsed_batch": {
+            "input": {
+              "vigente_2026_12_29": 0.375,
+              "anunciado_2027_01_01": 0.75
+            },
+            "output": {
+              "vigente_2026_12_29": 1.875,
+              "anunciado_2027_01_01": 3.75
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.0375,
+              "anunciado_2027_01_01": 0.075
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 0.5,
+              "anunciado_2027_01_01": 1.0
+            }
+          }
+        },
+        "gemini-3.6-flash": {
+          "found": true,
+          "standard_paid_tier_raw": {
+            "Input price": "$0.75 through December 31, 2026. $1.50 starting January 1, 2027.",
+            "Output price (including thinking tokens)": "$3.75 through December 31, 2026. $7.50 starting January 1, 2027.",
+            "Context caching price": "$0.075 through December 31, 2026. $0.15 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "batch_paid_tier_raw": {
+            "Input price": "$0.375 through December 31, 2026. $0.75 starting January 1, 2027.",
+            "Output price (including thinking tokens)": "$1.875 through December 31, 2026. $3.75 starting January 1, 2027.",
+            "Context caching price": "$0.0375 through December 31, 2026. $0.075 starting January 1, 2027. $0.50 / 1,000,000 tokens per hour (storage price) through December 31, 2026. $1.00 / 1,000,000 tokens per hour (storage price) starting January 1, 2027.",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "parsed_standard": {
+            "input": {
+              "vigente_2026_12_29": 0.75,
+              "anunciado_2027_01_01": 1.5
+            },
+            "output": {
+              "vigente_2026_12_29": 3.75,
+              "anunciado_2027_01_01": 7.5
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.075,
+              "anunciado_2027_01_01": 0.15
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 0.5,
+              "anunciado_2027_01_01": 1.0
+            }
+          },
+          "parsed_batch": {
+            "input": {
+              "vigente_2026_12_29": 0.375,
+              "anunciado_2027_01_01": 0.75
+            },
+            "output": {
+              "vigente_2026_12_29": 1.875,
+              "anunciado_2027_01_01": 3.75
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.0375,
+              "anunciado_2027_01_01": 0.075
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 0.5,
+              "anunciado_2027_01_01": 1.0
+            }
+          }
+        },
+        "gemini-3.5-flash-lite": {
+          "found": true,
+          "standard_paid_tier_raw": {
+            "Input price": "$0.30 (text / image / video / audio)",
+            "Output price (including thinking tokens)": "$2.50",
+            "Context caching price": "$0.03 $1.00 / 1,000,000 tokens per hour (storage price)",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "batch_paid_tier_raw": {
+            "Input price": "$0.15 (text / image / video / audio)",
+            "Output price (including thinking tokens)": "$1.25",
+            "Context caching price": "$0.015 $1.00 / 1,000,000 tokens per hour (storage price)",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "parsed_standard": {
+            "input": {
+              "vigente_2026_12_29": 0.3,
+              "anunciado_2027_01_01": null
+            },
+            "output": {
+              "vigente_2026_12_29": 2.5,
+              "anunciado_2027_01_01": null
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.03,
+              "anunciado_2027_01_01": null
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 1.0,
+              "anunciado_2027_01_01": null
+            }
+          },
+          "parsed_batch": {
+            "input": {
+              "vigente_2026_12_29": 0.15,
+              "anunciado_2027_01_01": null
+            },
+            "output": {
+              "vigente_2026_12_29": 1.25,
+              "anunciado_2027_01_01": null
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.015,
+              "anunciado_2027_01_01": null
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 1.0,
+              "anunciado_2027_01_01": null
+            }
+          }
+        },
+        "gemini-3.1-pro-preview": {
+          "found": true,
+          "standard_paid_tier_raw": {
+            "Input price": "$2.00, prompts <= 200k tokens $4.00, prompts > 200k tokens",
+            "Output price (including thinking tokens)": "$12.00, prompts <= 200k tokens $18.00, prompts > 200k",
+            "Context caching price": "$0.20, prompts <= 200k tokens $0.40, prompts > 200k $4.50 / 1,000,000 tokens per hour (storage price)",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "batch_paid_tier_raw": {
+            "Input price": "$1.00, prompts <= 200k tokens $2.00, prompts > 200k tokens",
+            "Output price (including thinking tokens)": "$6.00, prompts <= 200k tokens $9.00, prompts > 200k",
+            "Context caching price": "*Same as Standard* $0.20, prompts <= 200k tokens $0.40, prompts > 200k $4.50 / 1,000,000 tokens per hour (storage price)",
+            "Grounding with Google Search*": "5,000 free search requests per month (shared across all Gemini 3 and newer models), then $14 per 1,000 requests (subject to a [daily cap](/docs/pricing#pricing-for-tools) of 1,500 requests per day).",
+            "Grounding with Google Maps": "5,000 requests per month (free, shared across all Gemini 3 and newer models), then $14 / 1,000 search queries.",
+            "Used to improve our products": "[No](/docs/terms)"
+          },
+          "parsed_standard": {
+            "input": {
+              "vigente_2026_12_29": 2.0,
+              "anunciado_2027_01_01": null
+            },
+            "output": {
+              "vigente_2026_12_29": 12.0,
+              "anunciado_2027_01_01": null
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.2,
+              "anunciado_2027_01_01": null
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 4.5,
+              "anunciado_2027_01_01": null
+            }
+          },
+          "parsed_batch": {
+            "input": {
+              "vigente_2026_12_29": 1.0,
+              "anunciado_2027_01_01": null
+            },
+            "output": {
+              "vigente_2026_12_29": 6.0,
+              "anunciado_2027_01_01": null
+            },
+            "context_caching": {
+              "vigente_2026_12_29": 0.2,
+              "anunciado_2027_01_01": null
+            },
+            "cache_storage_per_hour": {
+              "vigente_2026_12_29": 4.5,
+              "anunciado_2027_01_01": null
+            }
+          }
+        }
+      }
+    },
+    "gemini_official_caching": {
+      "section_found": true,
+      "effective_date": "2027-01-12",
+      "paid_cache_writes_rule": "Tokens written to the cache are billed at 1.25x your service tier's base input rate. You can turn off cache writes on any request.",
+      "ttl_rule": "Once context is written to the cache, it stays eligible for the 95% read discount for a default minimum window (TTL) of 5 minutes. This improves cache-hit predictability for workloads that repeat prefixes, such as agent loops.",
+      "batch_api_exemption_rule": "Batch jobs are not part of this change and continue to use free implicit caching with no cache-write charges for now. Batch API support for the updated caching model will follow in a future update.",
+      "batch_api_exempt_from_cache_write_charge": true,
+      "opt_out_per_request_rule": "For workloads that do not benefit from caching, disable new cache writes on a request to pay your service tier's base input rate (1.0x) instead of 1.25x. Opting out disables new cache writes for that turn while still allowing cached-read lookups for prefixes already in the cache.",
+      "opt_out_parameter": "cache_control={\"mode\": \"off\"}"
+    },
+    "gemini_structured_comparison": {
+      "gemini-3.8-flash": {
+        "vigente_2026_12_29_standard_usd_per_1m": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075,
+          "cache_storage_per_hour": 0.5
+        },
+        "anunciado_2027_01_01_standard_usd_per_1m": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "cache_storage_per_hour": 1.0
+        },
+        "vigente_2026_12_29_batch_usd_per_1m": {
+          "input": 0.375,
+          "output": 1.875,
+          "cache_read": 0.0375
+        },
+        "anunciado_2027_01_01_batch_usd_per_1m": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075
+        },
+        "pct_change_2027_01_01": 100.0
+      },
+      "gemini-3.6-flash": {
+        "vigente_2026_12_29_standard_usd_per_1m": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075,
+          "cache_storage_per_hour": 0.5
+        },
+        "anunciado_2027_01_01_standard_usd_per_1m": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.15,
+          "cache_storage_per_hour": 1.0
+        },
+        "vigente_2026_12_29_batch_usd_per_1m": {
+          "input": 0.375,
+          "output": 1.875,
+          "cache_read": 0.0375
+        },
+        "anunciado_2027_01_01_batch_usd_per_1m": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.075
+        },
+        "pct_change_2027_01_01": 100.0
+      },
+      "gemini-4-hydrogen": {
+        "official_name_on_page": "Gemini Hydrogen (model id: gemini-4-hydrogen)",
+        "vigente_2026_12_29_standard_usd_per_1m": {
+          "input": 1.5,
+          "output": 7.5,
+          "cache_read": 0.075,
+          "cache_mode": "implicit caching only (explicit caching not supported)"
+        },
+        "vigente_2026_12_29_batch_usd_per_1m": {
+          "input": 0.75,
+          "output": 3.75,
+          "cache_read": 0.0375
+        },
+        "anunciado_2027_01_12_cache_write_change": {
+          "effective_date": "2027-01-12",
+          "applies_to_standard": true,
+          "standard_cache_write_multiplier": 1.25,
+          "standard_cache_write_usd_per_1m": 1.875,
+          "min_ttl_minutes": 5,
+          "opt_out_per_request_supported": true,
+          "opt_out_parameter": "cache_control={\"mode\": \"off\"}",
+          "applies_to_batch": false,
+          "batch_exemption_note": "Batch jobs are not part of this change and continue to use free implicit caching with no cache-write charges for now. Batch API support for the updated caching model will follow in a future update."
+        }
+      },
+      "gemini-3.5-flash-lite": {
+        "vigente_2026_12_29_standard_usd_per_1m": {
+          "input": 0.3,
+          "output": 2.5,
+          "cache_read": 0.03,
+          "cache_storage_per_hour": 1.0
+        },
+        "vigente_2026_12_29_batch_usd_per_1m": {
+          "input": 0.15,
+          "output": 1.25,
+          "cache_read": 0.015
+        },
+        "anunciado_2027_01_01_change": null
+      },
+      "gemini-3.1-pro-preview": {
+        "vigente_2026_12_29_standard_le_200k_usd_per_1m": {
+          "input": 2.0,
+          "output": 12.0,
+          "cache_read": 0.2
+        }
+      },
+      "grounding_tools": {
+        "google_search_free_per_month": 5000,
+        "google_search_usd_per_1000": 14.0,
+        "google_search_daily_cap_rpd": 1500,
+        "google_search_daily_cap_scope": "Limite padrão (default) por projeto, aplicável apenas na Gemini Developer API (no Vertex AI a cota padrão é 1.000.000/dia).",
+        "google_maps_free_per_month": 5000,
+        "google_maps_usd_per_1000": 14.0
+      }
+    },
+    "bigquery_official_pricing": {
+      "us-central1": {
+        "region_label": "Iowa (us-central1)",
+        "on_demand_usd_per_tib": 6.25,
+        "free_tier_tib_per_month": 1.0,
+        "evidence_snippet": "Queries (on-demand)\\u003c/p\\u003e\"]]],[1,1,null,null,1,null,[[[[null,[null,\"0 tebibyte to 1 tebibyte\"]],[null,[null,\"Free per 1 month / account\"]]],[[null,[null,\"1 tebibyte and above\"]],[null,[null,\"$6.25 / 1 tebibyte, per 1 month / account\"]]]]]],[1,1,null,[null,[null,\"\\u003cp\\u003eThe first 1 TiB per month is free.\\u003c/p\\u003e\"]]]]]],"
+      },
+      "southamerica-east1": {
+        "region_label": "Sao Paulo (southamerica-east1)",
+        "on_demand_usd_per_tib": 11.25,
+        "free_tier_tib_per_month": 1.0,
+        "evidence_snippet": "Queries (on-demand)\\u003c/p\\u003e\"]]],[1,1,null,null,1,null,[[[[null,[null,\"0 tebibyte to 1 tebibyte\"]],[null,[null,\"Free per 1 month / account\"]]],[[null,[null,\"1 tebibyte and above\"]],[null,[null,\"$11.25 / 1 tebibyte, per 1 month / account\"]]]]]],[1,1,null,[null,[null,\"\\u003cp\\u003eThe first 1 TiB per month is free.\\u003c/p\\u003e\"]]]]]],"
+      }
+    },
+    "bigquery_arbitrage_recalc": {
+      "us_central1_usd_per_tib": 6.25,
+      "southamerica_east1_usd_per_tib": 11.25,
+      "sp_vs_us_surcharge_pct": 80.0,
+      "us_vs_sp_savings_pct": 44.4444,
+      "monthly_tib_scanned": 2.0,
+      "free_tier_tib": 1.0,
+      "billable_tib": 1.0,
+      "monthly_cost_us_central1_usd": 6.25,
+      "monthly_cost_southamerica_east1_usd": 11.25,
+      "monthly_absolute_savings_usd": 5.0
+    },
+    "gemini_routing_recalc": {
+      "baseline_usd": 2100.0,
+      "optimized_usd": 346.02,
+      "savings_usd": 1753.98,
+      "savings_pct": 83.5229,
+      "cache_price_diff_usd_per_1m": 0.075,
+      "implied_cached_millions_tokens_in_20pct_route": 96.0
+    },
+    "inference_reconstruction_r1": {
+      "classification": "INFERENCIA_RECONSTRUIDA",
+      "disclaimer": "Premissas de tokens/sessão, taxa de cache hit e modelo de linha de base não estão declaradas no plano de referência; esta é uma reconstrução inferida que fecha exatamente nos valores reportados.",
+      "inferred_premises": {
+        "sessions_per_month": 50000,
+        "total_input_tokens_per_session": 12000,
+        "cached_input_tokens_per_session": 9600,
+        "uncached_input_tokens_per_session": 2400,
+        "cache_hit_rate_pct": 80.0,
+        "output_tokens_per_session": 1500,
+        "routing_flash_lite_pct": 80.0,
+        "routing_hydrogen_pct": 20.0,
+        "baseline_model_inferred": "gemini-3.1-pro-preview (prompts <= 200k tokens)"
+      },
+      "reconstructed_costs_usd": {
+        "route_80pct_flash_lite_usd": 190.32,
+        "route_20pct_hydrogen_usd": 155.7,
+        "optimized_total_usd": 346.02,
+        "delta_if_20pct_uses_38flash_cache_2027_usd": 7.2,
+        "baseline_pro31_nocache_usd": 2100.0,
+        "savings_vs_pro31_pct": 83.52,
+        "baseline_hydrogen_nocache_usd": 1462.5,
+        "savings_vs_hydrogen_nocache_pct": 76.34
+      }
+    },
+    "tco_reproducibility_audit": {
+      "claimed_mvp_tier2_usd": 210.8,
+      "claimed_scale_tier2_usd": 530.73,
+      "claimed_mvp_tier1_usd": 123.8,
+      "claimed_fixed_infra_tier1_usd": 85.0,
+      "claimed_interactive_inference_baseline_usd": 2100.0,
+      "claimed_interactive_inference_optimized_usd": 346.02,
+      "interactive_inference_status": "Premissas não declaradas no plano, mas reconstruíveis por inferência (50k sessões x 12k input [9,6k cached / 2,4k uncached] + 1,5k output, com baseline Gemini 3.1 Pro Preview <= 200k = US$ 2.100,00 e rota 80/20 Flash-Lite + Hydrogen = US$ 346,02).",
+      "tco_totals_reproducible_from_text": false,
+      "arithmetic_consistency_of_percentages": {
+        "bq_surcharge_80_pct": true,
+        "bq_savings_44_pct": "44,44% exato (referência arredondou para 44%)",
+        "inference_savings_83_5_pct": "83,52% exato a partir de US$ 2.100,00 -> US$ 346,02 (mistura cache com troca de modelo; contra Hydrogen sem cache de US$ 1.462,50, economia seria 76,34%)"
+      },
+      "missing_premises_for_tco_totals_210_80_and_530_73": [
+        "Especificação e SKUs da infraestrutura do Tier 2 (Cloud Run vCPU/RAM/duração/instâncias mínimas; PostgreSQL gerenciado tier/vCPU/RAM/HA/IOPS para 100 GiB; Redis/Memorystore; classe e egress do GCS para 500 GiB; rede/NAT/observabilidade) — principal lacuna.",
+        "Volumes de armazenamento (Lakehouse e PostgreSQL) e de varredura mensal no BigQuery para o cenário MVP (o plano só informa esses volumes para o cenário Escala).",
+        "Tokens médios por página PDF e divisão entre PDFs nativos (Flash-Lite Batch) e escaneados (3.8 Flash / Hydrogen Batch) nos 5.000 (MVP) e 15.000 (Escala) PDFs/mês.",
+        "Modelo de linha de base não declarado explicitamente no texto para os US$ 2.100,00 (reconstruído por inferência como Gemini 3.1 Pro Preview <= 200k).",
+        "Parâmetros de inferência interativa não declarados no texto (reconstruíveis por inferência em Escala: 12.000 input com 80% cache hit e 1.500 output por sessão; no MVP, sem confirmação de se os mesmos parâmetros foram aplicados)."
+      ],
+      "additional_scope_notes": [
+        "A mudança de cache write 1,25x em 12/01/2027 (Standard) serve para ATUALIZAR o TCO em 2027, não para reproduzir o modelo de 2026; Batch API está expressamente fora dessa mudança por ora (B1).",
+        "Armazenamento de cache por hora aplica-se apenas a cache explícito; a referência menciona cache implícito.",
+        "Volume de Grounding só afeta o TCO se o modelo incluir chamadas acima da cota gratuita de 5.000/mês (não listado entre os volumes modelados).",
+        "Composição dos US$ 85,00/mês do Tier 1 é lacuna apenas para o TCO do Tier 1 (US$ 123,80), não para os totais do Tier 2 (US$ 210,80 e US$ 530,73)."
+      ]
+    }
+  }
+}

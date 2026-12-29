@@ -1,0 +1,17 @@
+{
+  "fact_id": "FACT-001",
+  "municipio_ibge": "2304400",
+  "municipio_nome": "Fortaleza (CE)",
+  "censo_2022_pop": 2428708,
+  "censo_2022_area_oficial_km2": 312.353,
+  "censo_2022_densidade_hab_km2": 7775.52,
+  "estimativa_pop_2024": 2574412,
+  "estimativa_pop_2025": 2578483,
+  "estimativa_pop_2026": 2582360,
+  "ref_censo_2022_pop": 2428708,
+  "ref_estimativa_2026_pop": 2582360,
+  "matches_reference_2022": true,
+  "matches_reference_2026": true,
+  "crescimento_abs_2022_2026": 153652,
+  "crescimento_pct_2022_2026": 6.3265
+}

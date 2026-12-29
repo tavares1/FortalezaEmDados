@@ -1,0 +1,335 @@
+{
+  "fact_id": "FACT-004",
+  "h3_version": "4.5.1",
+  "malha_municipal_ano": 2022,
+  "reference_values": {
+    "res_9_municipal": 2965,
+    "res_9_urbano": 2363,
+    "res_10_municipal": 20758,
+    "res_10_urbano": 16538,
+    "source_in_ref": "8. unknown_url"
+  },
+  "municipal_malha_oficial_2022_2304400": {
+    "source_zip_manifest": {
+      "source_id": "ibge_malha_municipal_2022_ce_zip",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/UFs/CE/CE_Municipios_2022.zip",
+      "final_url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/UFs/CE/CE_Municipios_2022.zip",
+      "http_status": 200,
+      "bytes": 3431440,
+      "sha256": "ce18ef19e7d993b65a6b00ea7a4442e78ac53c827dadd71e81c208accb1dcf30",
+      "downloaded_at_utc": "2026-12-29T17:44:06.315114+00:00",
+      "verified_at_utc": "2026-12-29T17:45:52.927624+00:00",
+      "fetched_at_utc": "2026-12-29T17:45:52.927624+00:00",
+      "saved_in_repo": null,
+      "omitted_over_5mb": false,
+      "cache_reused": true,
+      "note": "ZIP bruto mantido em cache temporário fora do repositório; validado via HEAD Content-Length e SHA-256."
+    },
+    "shapefile_metadata": {
+      "record": {
+        "CD_MUN": "2304400",
+        "NM_MUN": "Fortaleza",
+        "SIGLA_UF": "CE",
+        "AREA_KM2": 312.353
+      },
+      "ano_referencia": 2022,
+      "geom_type": "Polygon",
+      "vertex_count": 2594,
+      "shapefile_member": "CE_Municipios_2022.shp"
+    },
+    "clipped_geojson_in_repo": "data/sprint1/recalc/fortaleza_malha_municipal_2022.geojson",
+    "clipped_geojson_bytes": 97712,
+    "clipped_geojson_sha256": "daddd4daf57deac07a81d013f62e37e9d09af9a3af8592c21dd2c0bbae191ca0",
+    "h3": {
+      "h3_version": "4.5.1",
+      "shapely_version": "2.2.0",
+      "pyproj_version": "3.8.0",
+      "polygon_areas": {
+        "sirgas2000_utm24s_epsg31984_km2": 312.124439,
+        "albers_equal_area_ibge_grs80_km2": 312.352792,
+        "geodesic_grs80_km2": 312.35279
+      },
+      "resolutions": {
+        "res_8": {
+          "resolution": 8,
+          "count_center": 356,
+          "count_overlap": 419,
+          "count_full": 301,
+          "global_avg_hex_area_km2": 0.7373276,
+          "fortaleza_mean_hex_area_grs80_km2": 0.88058061,
+          "local_vs_global_area_ratio_grs80": 1.194287,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.88448275,
+          "local_vs_global_area_ratio_h3_sphere": 1.199579,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 313.4867,
+          "naive_area_div_global_avg": 423.63,
+          "independent_grid_disk_validation": {
+            "center_grid_disk": 356,
+            "center_diff_vs_h3": 0,
+            "overlap_grid_disk": 419,
+            "overlap_diff_vs_h3": 0,
+            "full_grid_disk": 301,
+            "full_diff_vs_h3": 0
+          }
+        },
+        "res_9": {
+          "resolution": 9,
+          "count_center": 2479,
+          "count_overlap": 2661,
+          "count_full": 2325,
+          "global_avg_hex_area_km2": 0.10533251,
+          "fortaleza_mean_hex_area_grs80_km2": 0.12579716,
+          "local_vs_global_area_ratio_grs80": 1.194286,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.12635461,
+          "local_vs_global_area_ratio_h3_sphere": 1.199578,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 311.8512,
+          "naive_area_div_global_avg": 2965.4,
+          "reference_count": 2965,
+          "ref_vs_center_pct": 19.6,
+          "ref_vs_overlap_pct": 11.42,
+          "independent_grid_disk_validation": {
+            "center_grid_disk": 2479,
+            "center_diff_vs_h3": 0,
+            "overlap_grid_disk": 2661,
+            "overlap_diff_vs_h3": 0,
+            "full_grid_disk": 2325,
+            "full_diff_vs_h3": 0
+          }
+        },
+        "res_10": {
+          "resolution": 10,
+          "count_center": 17376,
+          "count_overlap": 17868,
+          "count_full": 16947,
+          "global_avg_hex_area_km2": 0.0150475,
+          "fortaleza_mean_hex_area_grs80_km2": 0.01797103,
+          "local_vs_global_area_ratio_grs80": 1.194286,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.01805066,
+          "local_vs_global_area_ratio_h3_sphere": 1.199579,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 312.2645,
+          "naive_area_div_global_avg": 20757.78,
+          "reference_count": 20758,
+          "ref_vs_center_pct": 19.46,
+          "ref_vs_overlap_pct": 16.17
+        }
+      }
+    }
+  },
+  "urbano_ibge_2022_tipo_area_urbanizada": {
+    "source_zip_manifest": {
+      "source_id": "ibge_areas_urbanizadas_2022_zip",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/tipologias_do_territorio/areas_urbanizadas_do_brasil/2022/Shapefile/AreasUrbanizadas2022_Brasil.zip",
+      "final_url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/tipologias_do_territorio/areas_urbanizadas_do_brasil/2022/Shapefile/AreasUrbanizadas2022_Brasil.zip",
+      "http_status": 200,
+      "bytes": 54451323,
+      "sha256": "5e41d6c72c4d733f43f95cbe87a7a50861bf8d8032b3d158b703c5198cbdb434",
+      "downloaded_at_utc": "2026-12-29T17:44:32.942151+00:00",
+      "verified_at_utc": "2026-12-29T17:45:54.152946+00:00",
+      "fetched_at_utc": "2026-12-29T17:45:54.152946+00:00",
+      "saved_in_repo": null,
+      "omitted_over_5mb": true,
+      "cache_reused": true,
+      "note": "ZIP bruto mantido em cache temporário fora do repositório; validado via HEAD Content-Length e SHA-256."
+    },
+    "clipped_geojson_in_repo": "data/sprint1/recalc/fortaleza_areas_urbanizadas_2022.geojson",
+    "clipped_geojson_bytes": 124089,
+    "clipped_geojson_sha256": "4817773d3bb5783feae784fb2e134bdc1358e424960c07beaa076d8e3832929f",
+    "class_breakdown": [
+      {
+        "tipo": "Loteamento vazio",
+        "densidade": "Loteamento vazio",
+        "feature_count": 5,
+        "area_albers_km2": 0.5738
+      },
+      {
+        "tipo": "Outros equipamentos urbanos",
+        "densidade": "Densa",
+        "feature_count": 5,
+        "area_albers_km2": 0.1128
+      },
+      {
+        "tipo": "Vazio intraurbano",
+        "densidade": "Densa",
+        "feature_count": 17,
+        "area_albers_km2": 5.9357
+      },
+      {
+        "tipo": "Área urbanizada",
+        "densidade": "Densa",
+        "feature_count": 65,
+        "area_albers_km2": 247.4711
+      },
+      {
+        "tipo": "Área urbanizada",
+        "densidade": "Pouco densa",
+        "feature_count": 21,
+        "area_albers_km2": 1.3876
+      }
+    ],
+    "h3_area_urbanizada_only": {
+      "h3_version": "4.5.1",
+      "shapely_version": "2.2.0",
+      "pyproj_version": "3.8.0",
+      "polygon_areas": {
+        "sirgas2000_utm24s_epsg31984_km2": 248.676127,
+        "albers_equal_area_ibge_grs80_km2": 248.858695,
+        "geodesic_grs80_km2": 248.858685
+      },
+      "resolutions": {
+        "res_8": {
+          "resolution": 8,
+          "count_center": 283,
+          "count_overlap": 393,
+          "count_full": 152,
+          "global_avg_hex_area_km2": 0.7373276,
+          "fortaleza_mean_hex_area_grs80_km2": 0.88060326,
+          "local_vs_global_area_ratio_grs80": 1.194318,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.88450565,
+          "local_vs_global_area_ratio_h3_sphere": 1.19961,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 249.2107,
+          "naive_area_div_global_avg": 337.51,
+          "independent_grid_disk_validation": {
+            "center_grid_disk": 283,
+            "center_diff_vs_h3": 0,
+            "overlap_grid_disk": 393,
+            "overlap_diff_vs_h3": 0,
+            "full_grid_disk": 152,
+            "full_diff_vs_h3": 0
+          }
+        },
+        "res_9": {
+          "resolution": 9,
+          "count_center": 1972,
+          "count_overlap": 2388,
+          "count_full": 1554,
+          "global_avg_hex_area_km2": 0.10533251,
+          "fortaleza_mean_hex_area_grs80_km2": 0.12580023,
+          "local_vs_global_area_ratio_grs80": 1.194315,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.12635771,
+          "local_vs_global_area_ratio_h3_sphere": 1.199608,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 248.0781,
+          "naive_area_div_global_avg": 2362.6,
+          "reference_count": 2363,
+          "ref_vs_center_pct": 19.83,
+          "ref_vs_overlap_pct": -1.05,
+          "independent_grid_disk_validation": {
+            "center_grid_disk": 1972,
+            "center_diff_vs_h3": 0,
+            "overlap_grid_disk": 2388,
+            "overlap_diff_vs_h3": 0,
+            "full_grid_disk": 1554,
+            "full_diff_vs_h3": 0
+          }
+        },
+        "res_10": {
+          "resolution": 10,
+          "count_center": 13846,
+          "count_overlap": 15199,
+          "count_full": 12533,
+          "global_avg_hex_area_km2": 0.0150475,
+          "fortaleza_mean_hex_area_grs80_km2": 0.01797145,
+          "local_vs_global_area_ratio_grs80": 1.194315,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.01805109,
+          "local_vs_global_area_ratio_h3_sphere": 1.199607,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 248.8327,
+          "naive_area_div_global_avg": 16538.21,
+          "reference_count": 16538,
+          "ref_vs_center_pct": 19.44,
+          "ref_vs_overlap_pct": 8.81
+        }
+      }
+    },
+    "h3_all_mapped_classes_clipped": {
+      "h3_version": "4.5.1",
+      "shapely_version": "2.2.0",
+      "pyproj_version": "3.8.0",
+      "polygon_areas": {
+        "sirgas2000_utm24s_epsg31984_km2": 255.293547,
+        "albers_equal_area_ibge_grs80_km2": 255.48098,
+        "geodesic_grs80_km2": 255.480971
+      },
+      "resolutions": {
+        "res_8": {
+          "resolution": 8,
+          "count_center": 289,
+          "count_overlap": 394,
+          "count_full": 196,
+          "global_avg_hex_area_km2": 0.7373276,
+          "fortaleza_mean_hex_area_grs80_km2": 0.88060371,
+          "local_vs_global_area_ratio_grs80": 1.194318,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.88450609,
+          "local_vs_global_area_ratio_h3_sphere": 1.199611,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 254.4945,
+          "naive_area_div_global_avg": 346.5,
+          "independent_grid_disk_validation": {
+            "center_grid_disk": 289,
+            "center_diff_vs_h3": 0,
+            "overlap_grid_disk": 394,
+            "overlap_diff_vs_h3": 0,
+            "full_grid_disk": 196,
+            "full_diff_vs_h3": 0
+          }
+        },
+        "res_9": {
+          "resolution": 9,
+          "count_center": 2020,
+          "count_overlap": 2402,
+          "count_full": 1699,
+          "global_avg_hex_area_km2": 0.10533251,
+          "fortaleza_mean_hex_area_grs80_km2": 0.12580034,
+          "local_vs_global_area_ratio_grs80": 1.194316,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.12635782,
+          "local_vs_global_area_ratio_h3_sphere": 1.199609,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 254.1167,
+          "naive_area_div_global_avg": 2425.47,
+          "independent_grid_disk_validation": {
+            "center_grid_disk": 2020,
+            "center_diff_vs_h3": 0,
+            "overlap_grid_disk": 2402,
+            "overlap_diff_vs_h3": 0,
+            "full_grid_disk": 1699,
+            "full_diff_vs_h3": 0
+          }
+        },
+        "res_10": {
+          "resolution": 10,
+          "count_center": 14213,
+          "count_overlap": 15392,
+          "count_full": 13137,
+          "global_avg_hex_area_km2": 0.0150475,
+          "fortaleza_mean_hex_area_grs80_km2": 0.01797147,
+          "local_vs_global_area_ratio_grs80": 1.194316,
+          "local_vs_global_area_pct_grs80": 19.43,
+          "fortaleza_mean_hex_area_h3_sphere_km2": 0.01805111,
+          "local_vs_global_area_ratio_h3_sphere": 1.199608,
+          "local_vs_global_area_pct_h3_sphere": 19.96,
+          "sum_center_cells_area_grs80_km2": 255.4285,
+          "naive_area_div_global_avg": 16978.3
+        }
+      }
+    }
+  },
+  "diagnostic_ref_error_origin": {
+    "classification": "INFERENCIA_HIPOTESE",
+    "explanation": "A divergência muito provavelmente decorre de a referência ter dividido a área territorial (312,353 km² e 248,86 km²) pela área média GLOBAL do hexágono H3 (0,1053325 km² na Res 9; 0,0150475 km² na Res 10) sem gerar a grade sobre o polígono real de Fortaleza. No elipsoide GRS80, cada hexágono H3 em Fortaleza é 19.43% maior que a média global (19.96% na área esférica de h3.cell_area). A refutação não depende desta hipótese: os 2.965 hexágonos municipais da referência superam até a contagem por interseção (2.661).",
+    "ref_check_res9_mun": 2965.4,
+    "ref_check_res9_urb": 2362.61,
+    "ref_check_res10_mun": 20757.8,
+    "ref_check_res10_urb": 16538.29
+  }
+}

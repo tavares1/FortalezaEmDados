@@ -1,0 +1,228 @@
+{
+  "status": "PROVISORIO - aguarda Audit Gate e Legal Gate",
+  "contagens": {
+    "bairros": {
+      "referencia": 121,
+      "encontrado": 121
+    },
+    "territorios": {
+      "referencia": 39,
+      "encontrado": 39
+    },
+    "regionais_atuais": {
+      "referencia": 12,
+      "encontrado": 12
+    },
+    "regionais_antigas": {
+      "referencia": 7,
+      "encontrado": 7
+    },
+    "setores": {
+      "referencia": 4408,
+      "encontrado": 4408
+    }
+  },
+  "geometrias_corrigidas": [
+    {
+      "camada": "regional_antiga",
+      "registro": "SER VI",
+      "correcao": "shapely.make_valid",
+      "area_antes_m2": 119745677.758,
+      "area_depois_m2": 119745677.758
+    }
+  ],
+  "topologia_contra_limite_ipece": {
+    "bairro": {
+      "registros": 121,
+      "invalidas": 0,
+      "soma_areas_km2": 312.212788,
+      "area_uniao_km2": 312.212788,
+      "sobreposicao_total_m2": 0.0,
+      "pares_sobrepostos_acima_1m2": [],
+      "buracos": 0,
+      "area_buracos_m2": 0,
+      "fora_do_limite_m2": 0.0,
+      "limite_nao_coberto_m2": 0.0
+    },
+    "territorio": {
+      "registros": 39,
+      "invalidas": 0,
+      "soma_areas_km2": 312.212788,
+      "area_uniao_km2": 312.212788,
+      "sobreposicao_total_m2": 0.0,
+      "pares_sobrepostos_acima_1m2": [],
+      "buracos": 0,
+      "area_buracos_m2": 0,
+      "fora_do_limite_m2": 0.0,
+      "limite_nao_coberto_m2": 0.0
+    },
+    "regional_atual": {
+      "registros": 12,
+      "invalidas": 0,
+      "soma_areas_km2": 312.212788,
+      "area_uniao_km2": 312.212788,
+      "sobreposicao_total_m2": 0.0,
+      "pares_sobrepostos_acima_1m2": [],
+      "buracos": 0,
+      "area_buracos_m2": 0,
+      "fora_do_limite_m2": 0.0,
+      "limite_nao_coberto_m2": 0.0
+    },
+    "regional_antiga": {
+      "registros": 7,
+      "invalidas": 0,
+      "soma_areas_km2": 312.21031,
+      "area_uniao_km2": 312.21031,
+      "sobreposicao_total_m2": 0.001433,
+      "pares_sobrepostos_acima_1m2": [],
+      "buracos": 1,
+      "area_buracos_m2": 0.000137,
+      "fora_do_limite_m2": 7634.85,
+      "limite_nao_coberto_m2": 10112.85
+    }
+  },
+  "topologia_contra_limite_ibge": {
+    "setor": {
+      "registros": 4408,
+      "invalidas": 0,
+      "soma_areas_km2": 312.124429,
+      "area_uniao_km2": 312.124429,
+      "sobreposicao_total_m2": 0.0,
+      "pares_sobrepostos_acima_1m2": [],
+      "buracos": 0,
+      "area_buracos_m2": 0,
+      "fora_do_limite_m2": 112.86,
+      "limite_nao_coberto_m2": 122.87
+    }
+  },
+  "areas_km2": {
+    "oficial_ibge_2025": 312.353,
+    "soma_AREA_KM2_setores_ibge": 312.352783,
+    "limite_ibge_epsg31984": 312.124439,
+    "limite_ibge_geodesica_grs80": 312.35279,
+    "limite_ipece_epsg31984": 312.212788,
+    "limite_ipece_geodesica_grs80": 312.441202,
+    "limite_ipece_atributo_area_km2": 312.441,
+    "ibge_fora_do_ipece": 0.039562,
+    "ipece_fora_do_ibge": 0.127911,
+    "malha_bairros": {
+      "geodesica_grs80": 312.441202,
+      "epsg31984": 312.212788
+    },
+    "malha_bairros_menos_limite_ibge_mesmo_metodo": {
+      "geodesica_grs80": 0.088412,
+      "epsg31984": 0.088349
+    }
+  },
+  "ckan": {
+    "bairros_2025_sabiaguaba_nomes": {
+      "novas_regionais": "VII",
+      "territorios": "26",
+      "contradicao": "o territorio 26 pertence a RA-VIII, nao a RA-VII"
+    },
+    "bairros_2025_poligonais": {
+      "registros": 121,
+      "soma_km2_epsg31984": 313.433949,
+      "fora_do_limite_ipece_km2": 1.554185,
+      "limite_ipece_nao_coberto_km2": 0.333024
+    },
+    "regionais_antigas": {
+      "soma_km2_epsg31984": 316.081411,
+      "bairros_com_5pct_ou_mais_fora_da_regional_do_atributo": [
+        {
+          "bairro": "José Bonifácio",
+          "regional_poligono": "SR-CENTRO",
+          "proporcao": 0.23062
+        },
+        {
+          "bairro": "Moura Brasil",
+          "regional_poligono": "SR-CENTRO",
+          "proporcao": 0.509182
+        },
+        {
+          "bairro": "Benfica",
+          "regional_poligono": "SR-CENTRO",
+          "proporcao": 0.069716
+        },
+        {
+          "bairro": "Farias Brito",
+          "regional_poligono": "SR-CENTRO",
+          "proporcao": 0.110137
+        },
+        {
+          "bairro": "Joaquim Távora",
+          "regional_poligono": "SR-CENTRO",
+          "proporcao": 0.066773
+        },
+        {
+          "bairro": "Praia de Iracema",
+          "regional_poligono": "SR-CENTRO",
+          "proporcao": 0.549633
+        },
+        {
+          "bairro": "Conjunto Palmeiras",
+          "regional_poligono": "SR-V",
+          "proporcao": 0.2063
+        }
+      ]
+    }
+  },
+  "consistencia": {
+    "nomes_do_mapa_fora_do_decreto_14498": [],
+    "nomes_do_decreto_14498_fora_do_mapa": [],
+    "relacao_ato_x_mapa_divergentes": [],
+    "relacao_ato_x_ibge_divergentes": [],
+    "relacao_ato_x_ckan_kmz_divergentes": [
+      "Sabiaguaba"
+    ],
+    "nomes_ibge_diferentes_do_vigente": [
+      "Tauape / IBGE: São João do Tauape",
+      "Rachel de Queiroz / IBGE: Dendê"
+    ],
+    "max_dif_territorio_x_uniao_bairros_m2": 0.0,
+    "max_dif_regional_x_uniao_bairros_m2": 0.0,
+    "max_dif_regional_antiga_fm_x_ckan_m2": 8585346.95,
+    "setores_por_proporcao_dentro_do_bairro_municipal": {
+      "abaixo_de_0.99": 192,
+      "abaixo_de_0.95": 33,
+      "abaixo_de_0.5": 1
+    }
+  },
+  "bairros_com_5pct_ou_mais_fora_da_regional_antiga_do_atributo": [
+    {
+      "bairro": "Moura Brasil",
+      "regional_poligono": "SR-CENTRO",
+      "proporcao": 0.512346
+    },
+    {
+      "bairro": "Benfica",
+      "regional_poligono": "SR-CENTRO",
+      "proporcao": 0.070398
+    },
+    {
+      "bairro": "Farias Brito",
+      "regional_poligono": "SR-CENTRO",
+      "proporcao": 0.110356
+    },
+    {
+      "bairro": "Joaquim Távora",
+      "regional_poligono": "SR-CENTRO",
+      "proporcao": 0.06685
+    },
+    {
+      "bairro": "José Bonifácio",
+      "regional_poligono": "SR-CENTRO",
+      "proporcao": 0.230019
+    },
+    {
+      "bairro": "Praia de Iracema",
+      "regional_poligono": "SR-CENTRO",
+      "proporcao": 0.551197
+    },
+    {
+      "bairro": "Conjunto Palmeiras",
+      "regional_poligono": "SR-V",
+      "proporcao": 0.232506
+    }
+  ]
+}
