@@ -1,0 +1,15 @@
+# Nao publicar ate o Legal Gate (AUDIT_S3C, B5). Sao regenerados por 04, 05 e 06 em scripts/sprint3/c_superficie/.
+# Derivam do Copernicus DEM (anexo da ESA nao lido), do Planetary Computer (termos nao lidos) e da malha do IBGE.
+raw/
+lst_h3_r9.*
+camadas_h3_r9.*
+observacoes_*.parquet
+*.png
+
+# Derivados numéricos e catálogos do Planetary Computer: aguardam o Legal Gate (decisão do coordenador)
+resultados.json
+cenas.csv
+cenas_usadas.csv
+cenas_por_mes_ano.csv
+catalogo_cenas.csv
+resumo_processamento.json

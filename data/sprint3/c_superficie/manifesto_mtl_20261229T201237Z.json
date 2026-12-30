@@ -1,0 +1,11 @@
+[
+ {
+  "id": "LC09_L2SP_217062_20261017_02_T1",
+  "url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2026/217/062/LC09_L2SP_217062_20261017_20261021_02_T1/LC09_L2SP_217062_20261017_20261021_02_T1_MTL.json",
+  "coletado_em_utc": "2026-12-29T20:12:42Z",
+  "licenca": "USGS, sem restricao de uso; ver docs/legal/FONTES_SPRINT3.md",
+  "arquivo": "raw/mtl_20261229T201237Z/LC09_L2SP_217062_20261017_20261021_02_T1_MTL.json",
+  "bytes": 14421,
+  "sha256": "ea918b42f63b19bf4dc387657b27b6552ec268b66e8362f435f3e405336ac09e"
+ }
+]

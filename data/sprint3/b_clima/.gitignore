@@ -1,0 +1,24 @@
+# Arquivos brutos de terceiros
+raw/
+
+# Séries de estações com restrição de redistribuição ou licença pendente (AUDIT_S3B, B6)
+series/gsod_*
+series/iem_*
+series/inmet_*
+series/ghcnd_*
+
+# Derivados com dados municipais (UTCI sem licença) ou misturando fontes pendentes
+analise/pmf_utci_*
+analise/sazonalidade_utci_vs_clima.csv
+analise/extremos_anuais_iem_sbfz.csv
+analise/anomalias_mensais_2026.csv
+analise/resultados_principais.json
+
+# Tabelas de auditoria derivadas de GSOD/IEM/INMET e relatórios locais
+auditoria/completude_anual.csv
+auditoria/vies_*.csv
+auditoria/homogeneidade_sbfz_era5.csv
+auditoria/mudancas_metadados.csv
+auditoria/resumo_series.json
+auditoria/relatorio_entrega_s3b.md
+auditoria/resultado_mutacoes.json

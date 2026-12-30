@@ -1,0 +1,42 @@
+{
+  "r8": {
+    "municipio_centro": 356,
+    "municipio_intersecao": 419,
+    "urbanizada_centro": 283,
+    "urbanizada_intersecao": 393,
+    "confere_fact_004": true,
+    "area_municipio_somada_km2": 312.3528,
+    "area_media_hexagono_m2": 880576.3,
+    "hexagonos_sem_bairro": 1,
+    "hexagonos_em_um_so_bairro": 113,
+    "hexagonos_com_bairro_predominante_abaixo_de_80pct": 208,
+    "hexagonos_em_mais_de_uma_ser": 137
+  },
+  "r9": {
+    "municipio_centro": 2479,
+    "municipio_intersecao": 2661,
+    "urbanizada_centro": 1972,
+    "urbanizada_intersecao": 2388,
+    "confere_fact_004": true,
+    "area_municipio_somada_km2": 312.3528,
+    "area_media_hexagono_m2": 125797.0,
+    "hexagonos_sem_bairro": 0,
+    "hexagonos_em_um_so_bairro": 1560,
+    "hexagonos_com_bairro_predominante_abaixo_de_80pct": 566,
+    "hexagonos_em_mais_de_uma_ser": 391
+  },
+  "r10": {
+    "municipio_centro": 17376,
+    "municipio_intersecao": 17868,
+    "urbanizada_centro": 13846,
+    "urbanizada_intersecao": 15199,
+    "confere_fact_004": true,
+    "area_municipio_somada_km2": 312.3528,
+    "area_media_hexagono_m2": 17971.0,
+    "hexagonos_sem_bairro": 6,
+    "hexagonos_em_um_so_bairro": 14684,
+    "hexagonos_com_bairro_predominante_abaixo_de_80pct": 1544,
+    "hexagonos_em_mais_de_uma_ser": 1053
+  },
+  "area_urbanizada_conferida": true
+}

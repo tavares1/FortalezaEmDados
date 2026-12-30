@@ -1,0 +1,1725 @@
+{
+ "fontes": [
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_dengue.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=dengue&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:10+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 202727,
+   "sha256": "9a5256d06019f1b4bd4227a66f93267e2360f4c9829f9bbfe3fec0ad0040d291"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_chikungunya.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=chikungunya&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:13+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 193253,
+   "sha256": "4fe6ee6242f355d47adf29f0f5148676f205a687d085d8356c0013fb9ec3cde8"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_zika.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=zika&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:16+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 153036,
+   "sha256": "6383ea01b8c6177b819d43ec3675994146d231cbd1f20493efcfed09807ea8a5"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_relatorio_2026-01.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-01/",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:19+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 1927658,
+   "sha256": "0a437d402c04ebd12b44520fdb2f713e2f8ad966744b85a759113880b8e7a561"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_relatorio_2026-02.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-02/",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:23+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 2450694,
+   "sha256": "c6aae296f5ee2d07a39ba86cc6424cfa0213851bb3a619f8bda17b6a1c40663f"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_relatorio_2026-03.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-03/",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:27+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7410757,
+   "sha256": "533b7fa7c4090599d80a1ebfed3869d4b4b68529ff54a2048b98a74dac06b7f1"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_relatorio_2026-04.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-04/",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:31+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7601846,
+   "sha256": "06967e786295c1fc78047309a9c96e1c42e35591a9c562b072463cb636cf2c97"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_relatorio_2026-05.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-05/",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:35+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7650659,
+   "sha256": "aeb5da9d52ab4217c4934d2ac8d770684c7c706b83ef747ba1950836b15d51f9"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "infodengue_relatorio_2026-06.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-06/",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:39+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 9441154,
+   "sha256": "4744e983b495bdcb7c966c581edfe76a0455afabcb4d3e961a03a85e72069980"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2007.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2007",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:10+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101181,
+   "sha256": "d035f0f82e5df4fb5cc991f501c79f76b7c0085e8e41be650f479cd7db25b240"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2008.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2008",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:12+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101265,
+   "sha256": "20d1b99e2c7e7b4c887acac6a84a2a5b43f235fe7dae2ba57eabc3ba12c0c647"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2009.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2009",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:14+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100944,
+   "sha256": "2b2b550f20079e15025686674371a4c8fcc2c62598b53bccd93ad48675ba18b1"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2010.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2010",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:16+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101091,
+   "sha256": "f0511426f419872e860f5ff12730a12ba9b2798063ee808e6768d5f5ad9b377d"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2011.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2011",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:18+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101409,
+   "sha256": "9c8ec26411475437ac636b379b8b7df3ba4ac17e4dc2d76450d2c4224de87e02"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2012.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2012",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:20+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101274,
+   "sha256": "46dafe83bd5cd9d71013646663e948658efacf2fa1c377c50586b624a15096bd"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2013.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2013",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:22+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101199,
+   "sha256": "38d6cb02ce2405ac79278324ee611773689415a5581a4ddf530656c613ba10e2"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2014.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2014",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:25+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101178,
+   "sha256": "be6287b921733f5548bac4c78852bd01ef111991088c28d084e0e46c052765d5"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2015",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:27+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101325,
+   "sha256": "73c877e6df51deb418139d4ba2361b737758a4205f4020729a5eed0b9cd3a063"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2016",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:29+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101316,
+   "sha256": "dae2b92a8e22afb263da3cd1a1f9c62e6874a3ea54bbfc4b19f6965b0766cb2f"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2017",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:31+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101151,
+   "sha256": "8443c66d94738d897c6cb3e140f0729979d526d235ee8296b47d930957cc7d33"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2018",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:33+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100920,
+   "sha256": "08183b40d32d6e1a4712e5cbc2b6c8dfc3e0149ae70cedb182c9c26a6cdb0d62"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2019",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:35+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101112,
+   "sha256": "b490e4ff78d47e707cd2adf6f1892e6e370df878e5cf64eca6b1db3f017eaa6e"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2020",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:37+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101214,
+   "sha256": "5f18bc6b09251ddc28294ca895dbe2498bd5fea9617dc2c720d0d8555058a410"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2021",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:39+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101325,
+   "sha256": "e3a12fcb138190eb3cdb1ace5260ae805a03a08c711678f65042c342b333588c"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2022",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:42+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101334,
+   "sha256": "46764c10026b508f7e026203fdbb874ba04a9500ba78cac992c565c0d44e91af"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2023",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:44+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101166,
+   "sha256": "16c9939a63ed472d8b5720ca7ea5af57393b39826ae23d73370716a806cd4a73"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2024",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:46+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101100,
+   "sha256": "59e0afcbf9fad9e50507b1b181d2379c536ea36cab4f566769ed6d3ef7c6d895"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2025",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:47+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100839,
+   "sha256": "781ead9fdf191de48bcfd74a8e2d39c1c67cae3a5d3e55ad3890c3d1a2695c29"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_semana_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:49+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100005,
+   "sha256": "b4fe8b808ec1d4aab8cd92ad0aeb1ef5fd27a51715b66d7d403b236e09fc9c70"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2016",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:52+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99126,
+   "sha256": "599f7c305f03768085501620d3ac65502363cb410fbdb390409944a29d96391c"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2017",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:54+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99195,
+   "sha256": "b1a083aa5ff982009234cb7ac1474725ee7a086dc4b3ef3fc8bc1b6fa16ea201"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2018",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:56+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98640,
+   "sha256": "2eeb5e134a5fe9b072111cd8303c6ac1e6ec5891d6e88c1daccea029adca9551"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2019",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:58+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98595,
+   "sha256": "b5292f14e61ffd505a0f6ba8d6175ee22637d7d015ae3e04653e8e5153e3e972"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2020",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:00+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98565,
+   "sha256": "42d974676ba2bc39f7165094132ea4b3aaac0704d346106ecbc6e9fb7cbff692"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2021",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:01+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98547,
+   "sha256": "4a6b2c74e103eb7103549e85a77ea14d06a6e36404ad607d2b241228db8e1946"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2022",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:03+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99069,
+   "sha256": "5aae74e101bc85e3c454c2dd5bdc3152262fba8731b7b9e95203af478c6f41c8"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2023",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:05+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98628,
+   "sha256": "1d797141fb149052a3cd02f4e990ffc6694c8f2ea2702f894f29cf24e1b0118c"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2024",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:07+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98553,
+   "sha256": "d0156d64acd6c35c901780eaf3b6fda7e61ca8a79e09837eb670cd7b5595750d"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2025",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:09+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98502,
+   "sha256": "697ee95388e52eaf6c9003de9d6397b39858ac59018eb6f5c39b4a83afad66f6"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_chikungunya_semana_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:11+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 97566,
+   "sha256": "8d67369f5a1a55fb713bea60fd816992bb222d42ea28915894b8051e4ec709c8"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_circulacao.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-circulacao",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:13+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 154953,
+   "sha256": "0606cd8bb1b0955268eced44b18d3db027db2e6c3c40c224250d0a9872227894"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_sorotipo_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-dados-laboratoriais",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:15+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 133372,
+   "sha256": "42047951e3b68dcaa69abd52378ece9cc431bcf29a1dabae926dda7dc8e8043d"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_diagrama.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-diagrama-de-controle",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:17+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 105706,
+   "sha256": "d60462bbf96fd5a5c238801ccd22409ca076b5e22a06cf02d9732a675613f53c"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_dengue_obitos.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-serie-obito",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:19+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 73037,
+   "sha256": "78db5d126a041eb9c8889bea03a4efed4acd5ae607b66772de3ea0f203e66cf1"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "simda_consolidado.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-comparativo-de-casos-de-dengue-chinkungunha-zika",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:58:21+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 82875,
+   "sha256": "85f05a1c84ca8574034fb957f3bcf7a44be9f6636444b1f53229a0389630693d"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "sms_plano_contingencia_2026.pdf",
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/PlanodeContingenciaArboviroses2026.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:11+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 4506033,
+   "sha256": "3fc1c0c9c4c7c97b10fd3a93806ee7d8fcecc3ff48fe32cd85c780c8bc1f3115"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "funceme_postos.zip",
+   "url": "https://cdn.funceme.br/calendario/postos/postos.zip",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:11+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 3821716,
+   "sha256": "c1541783f8d47ba20716e1edc788aecbc3bb7058babaad0e873ad6ce425ecc34"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "ms_ni_10_2026.pdf",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-10-2026-cgarb-dedt-svsa-ms.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:09+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 1475980,
+   "sha256": "e0039942ca5f723bad3a4e276f361cc904b2e8c548cfd8e440b0be8dbd3f376a"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "ms_ni_15_2026.pdf",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-15-2026-cgarb-dedt-svsa-ms.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:11+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 654869,
+   "sha256": "e212c752dd17b20b3371547c274b41148e45ac0506bd78ab70adb97f8b0f8516"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "fiocruz_projecoes_2027.html",
+   "url": "https://agencia.fiocruz.br/projecoes-de-dengue-para-2027-apontam-cenario-parecido-com-o-de-anos-anteriores",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:09+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 48350,
+   "sha256": "7d1a70b45453a7fd8a039850704a8f8efe27890a72de999e93fb645e363700a8"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "agenciagov_butantan.html",
+   "url": "https://agenciagov.ebc.com.br/noticias/202606/ministerio-da-saude-descontinua-temporariamente-estrategia-atual-de-vacinacao-do-butantan-contra-dengue",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:09+00:00",
+   "licenca_ou_termo": "\"A reprodução é gratuita desde que citada a fonte\" (rodapé da página)",
+   "bytes": 59878,
+   "sha256": "a6af7eedafbccae3388a087aabb9b798c8b8f160a462055b081004ac7adc5140"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "openmeteo_era5_fortaleza.json",
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.73&longitude=-38.52&start_date=1979-01-01&end_date=2026-12-26&daily=precipitation_sum,temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean&timezone=America/Fortaleza",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:35+00:00",
+   "licenca_ou_termo": "Open-Meteo CC BY 4.0; contém dados Copernicus/ECMWF ERA5",
+   "bytes": 632850,
+   "sha256": "74feaa5b35939042ce964cb9fa2da3e78d8cea61162deeb4a7f009813e10b0dc"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "noaa_oni.txt",
+   "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:10+00:00",
+   "licenca_ou_termo": "domínio público (NOAA/NWS)",
+   "bytes": 23075,
+   "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "noaa_enso_discussion.html",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:12+00:00",
+   "licenca_ou_termo": "domínio público (NOAA/NWS)",
+   "bytes": 13457,
+   "sha256": "f8973fb712b9abda5afbc9726e67881933d3f81cfbc91949652af508173dcf91"
+  },
+  {
+   "coleta": "20261229T185709Z",
+   "arquivo": "ghcn_BR028724960.csv.gz",
+   "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/BR028724960.csv.gz",
+   "http": 200,
+   "coletado_em": "2026-12-29T18:57:10+00:00",
+   "licenca_ou_termo": "GHCN-Daily, NOAA; sem restrição declarada para uso, citar a fonte",
+   "bytes": 78867,
+   "sha256": "8e4b88a140265c876bcfc1e31b6544dedfe0fca47ad9c50b32586dca4bcef1c0"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_dengue.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=dengue&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:17+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 202727,
+   "sha256": "9a5256d06019f1b4bd4227a66f93267e2360f4c9829f9bbfe3fec0ad0040d291"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_chikungunya.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=chikungunya&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:20+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 193253,
+   "sha256": "4fe6ee6242f355d47adf29f0f5148676f205a687d085d8356c0013fb9ec3cde8"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_zika.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=zika&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:22+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 153036,
+   "sha256": "6383ea01b8c6177b819d43ec3675994146d231cbd1f20493efcfed09807ea8a5"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_relatorio_2026-01.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-01/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:26+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 1927658,
+   "sha256": "0a437d402c04ebd12b44520fdb2f713e2f8ad966744b85a759113880b8e7a561"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_relatorio_2026-02.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-02/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:30+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 2450694,
+   "sha256": "c6aae296f5ee2d07a39ba86cc6424cfa0213851bb3a619f8bda17b6a1c40663f"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_relatorio_2026-03.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-03/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:34+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7410757,
+   "sha256": "533b7fa7c4090599d80a1ebfed3869d4b4b68529ff54a2048b98a74dac06b7f1"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_relatorio_2026-04.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-04/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:38+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7601846,
+   "sha256": "06967e786295c1fc78047309a9c96e1c42e35591a9c562b072463cb636cf2c97"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_relatorio_2026-05.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-05/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:42+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7650659,
+   "sha256": "aeb5da9d52ab4217c4934d2ac8d770684c7c706b83ef747ba1950836b15d51f9"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "infodengue_relatorio_2026-06.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-06/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:46+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 9441154,
+   "sha256": "4744e983b495bdcb7c966c581edfe76a0455afabcb4d3e961a03a85e72069980"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2007.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2007",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:16+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101181,
+   "sha256": "d035f0f82e5df4fb5cc991f501c79f76b7c0085e8e41be650f479cd7db25b240"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2008.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2008",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:19+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101265,
+   "sha256": "20d1b99e2c7e7b4c887acac6a84a2a5b43f235fe7dae2ba57eabc3ba12c0c647"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2009.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2009",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:21+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100944,
+   "sha256": "2b2b550f20079e15025686674371a4c8fcc2c62598b53bccd93ad48675ba18b1"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2010.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2010",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:22+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101091,
+   "sha256": "f0511426f419872e860f5ff12730a12ba9b2798063ee808e6768d5f5ad9b377d"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2011.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2011",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:24+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101409,
+   "sha256": "9c8ec26411475437ac636b379b8b7df3ba4ac17e4dc2d76450d2c4224de87e02"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2012.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2012",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:27+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101274,
+   "sha256": "46dafe83bd5cd9d71013646663e948658efacf2fa1c377c50586b624a15096bd"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2013.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2013",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:29+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101199,
+   "sha256": "38d6cb02ce2405ac79278324ee611773689415a5581a4ddf530656c613ba10e2"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2014.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2014",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:31+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101178,
+   "sha256": "be6287b921733f5548bac4c78852bd01ef111991088c28d084e0e46c052765d5"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2015",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:33+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101325,
+   "sha256": "73c877e6df51deb418139d4ba2361b737758a4205f4020729a5eed0b9cd3a063"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2016",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:36+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101316,
+   "sha256": "dae2b92a8e22afb263da3cd1a1f9c62e6874a3ea54bbfc4b19f6965b0766cb2f"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2017",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:38+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101151,
+   "sha256": "8443c66d94738d897c6cb3e140f0729979d526d235ee8296b47d930957cc7d33"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2018",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:40+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100920,
+   "sha256": "08183b40d32d6e1a4712e5cbc2b6c8dfc3e0149ae70cedb182c9c26a6cdb0d62"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2019",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:43+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101112,
+   "sha256": "b490e4ff78d47e707cd2adf6f1892e6e370df878e5cf64eca6b1db3f017eaa6e"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2020",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:45+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101214,
+   "sha256": "5f18bc6b09251ddc28294ca895dbe2498bd5fea9617dc2c720d0d8555058a410"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2021",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:48+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101325,
+   "sha256": "e3a12fcb138190eb3cdb1ace5260ae805a03a08c711678f65042c342b333588c"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2022",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:50+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101334,
+   "sha256": "46764c10026b508f7e026203fdbb874ba04a9500ba78cac992c565c0d44e91af"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2023",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:52+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101166,
+   "sha256": "16c9939a63ed472d8b5720ca7ea5af57393b39826ae23d73370716a806cd4a73"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2024",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:54+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101100,
+   "sha256": "59e0afcbf9fad9e50507b1b181d2379c536ea36cab4f566769ed6d3ef7c6d895"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2025",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:56+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100839,
+   "sha256": "781ead9fdf191de48bcfd74a8e2d39c1c67cae3a5d3e55ad3890c3d1a2695c29"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_semana_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:57+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100005,
+   "sha256": "b4fe8b808ec1d4aab8cd92ad0aeb1ef5fd27a51715b66d7d403b236e09fc9c70"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2016",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:59+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99126,
+   "sha256": "599f7c305f03768085501620d3ac65502363cb410fbdb390409944a29d96391c"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2017",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:02+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99195,
+   "sha256": "b1a083aa5ff982009234cb7ac1474725ee7a086dc4b3ef3fc8bc1b6fa16ea201"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2018",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:04+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98640,
+   "sha256": "2eeb5e134a5fe9b072111cd8303c6ac1e6ec5891d6e88c1daccea029adca9551"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2019",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:06+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98595,
+   "sha256": "b5292f14e61ffd505a0f6ba8d6175ee22637d7d015ae3e04653e8e5153e3e972"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2020",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:07+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98565,
+   "sha256": "42d974676ba2bc39f7165094132ea4b3aaac0704d346106ecbc6e9fb7cbff692"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2021",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:09+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98547,
+   "sha256": "4a6b2c74e103eb7103549e85a77ea14d06a6e36404ad607d2b241228db8e1946"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2022",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:11+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99069,
+   "sha256": "5aae74e101bc85e3c454c2dd5bdc3152262fba8731b7b9e95203af478c6f41c8"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2023",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:13+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98628,
+   "sha256": "1d797141fb149052a3cd02f4e990ffc6694c8f2ea2702f894f29cf24e1b0118c"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2024",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:15+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98553,
+   "sha256": "d0156d64acd6c35c901780eaf3b6fda7e61ca8a79e09837eb670cd7b5595750d"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2025",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:17+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98502,
+   "sha256": "697ee95388e52eaf6c9003de9d6397b39858ac59018eb6f5c39b4a83afad66f6"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_chikungunya_semana_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:19+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 97566,
+   "sha256": "8d67369f5a1a55fb713bea60fd816992bb222d42ea28915894b8051e4ec709c8"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_circulacao.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-circulacao",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:21+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 154953,
+   "sha256": "0606cd8bb1b0955268eced44b18d3db027db2e6c3c40c224250d0a9872227894"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_sorotipo_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-dados-laboratoriais",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:23+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 133372,
+   "sha256": "42047951e3b68dcaa69abd52378ece9cc431bcf29a1dabae926dda7dc8e8043d"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_diagrama.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-diagrama-de-controle",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:25+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 105706,
+   "sha256": "d60462bbf96fd5a5c238801ccd22409ca076b5e22a06cf02d9732a675613f53c"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_dengue_obitos.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-serie-obito",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:27+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 73037,
+   "sha256": "78db5d126a041eb9c8889bea03a4efed4acd5ae607b66772de3ea0f203e66cf1"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "simda_consolidado.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-comparativo-de-casos-de-dengue-chinkungunha-zika",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:02:29+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 82875,
+   "sha256": "85f05a1c84ca8574034fb957f3bcf7a44be9f6636444b1f53229a0389630693d"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "imdc_relatorio_2026.pdf",
+   "url": "https://zenodo.org/api/records/24008622/files/Infodengue_Report_2026.pdf/content",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:43+00:00",
+   "licenca_ou_termo": "CC BY 4.0 (registro Zenodo 24008622)",
+   "bytes": 26638629,
+   "sha256": "49fee51022dd46280e38d9248285f8937c3a274ab1fb3ab79471887dc556d9fd"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "sms_plano_contingencia_2026.pdf",
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/PlanodeContingenciaArboviroses2026.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:18+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 4506033,
+   "sha256": "3fc1c0c9c4c7c97b10fd3a93806ee7d8fcecc3ff48fe32cd85c780c8bc1f3115"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "funceme_postos.zip",
+   "url": "https://cdn.funceme.br/calendario/postos/postos.zip",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:17+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 3821716,
+   "sha256": "c1541783f8d47ba20716e1edc788aecbc3bb7058babaad0e873ad6ce425ecc34"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "ms_ni_10_2026.pdf",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-10-2026-cgarb-dedt-svsa-ms.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:16+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 1475980,
+   "sha256": "e0039942ca5f723bad3a4e276f361cc904b2e8c548cfd8e440b0be8dbd3f376a"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "ms_ni_15_2026.pdf",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-15-2026-cgarb-dedt-svsa-ms.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:18+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 654869,
+   "sha256": "e212c752dd17b20b3371547c274b41148e45ac0506bd78ab70adb97f8b0f8516"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "fiocruz_projecoes_2027.html",
+   "url": "https://agencia.fiocruz.br/projecoes-de-dengue-para-2027-apontam-cenario-parecido-com-o-de-anos-anteriores",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:16+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 48350,
+   "sha256": "7d1a70b45453a7fd8a039850704a8f8efe27890a72de999e93fb645e363700a8"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "agenciagov_butantan.html",
+   "url": "https://agenciagov.ebc.com.br/noticias/202606/ministerio-da-saude-descontinua-temporariamente-estrategia-atual-de-vacinacao-do-butantan-contra-dengue",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:16+00:00",
+   "licenca_ou_termo": "\"A reprodução é gratuita desde que citada a fonte\" (rodapé da página)",
+   "bytes": 59878,
+   "sha256": "c4fec19749bdd62b7b051ef68ddd6916ce0d3baed9b33c6c4789cefb05dbe1ac"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "openmeteo_era5_fortaleza.json",
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.73&longitude=-38.52&start_date=1979-01-01&end_date=2026-12-26&daily=precipitation_sum,temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean&timezone=America/Fortaleza",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:39+00:00",
+   "licenca_ou_termo": "Open-Meteo CC BY 4.0; contém dados Copernicus/ECMWF ERA5",
+   "bytes": 632849,
+   "sha256": "906cb0b5830d24f0c7e4f55d9b77f31bff2320ca2ef542ba0b6cc11f410dea18"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "noaa_oni.txt",
+   "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:17+00:00",
+   "licenca_ou_termo": "domínio público (NOAA/NWS)",
+   "bytes": 23075,
+   "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "noaa_enso_discussion.html",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:19+00:00",
+   "licenca_ou_termo": "domínio público (NOAA/NWS)",
+   "bytes": 13457,
+   "sha256": "f8973fb712b9abda5afbc9726e67881933d3f81cfbc91949652af508173dcf91"
+  },
+  {
+   "coleta": "20261229T190116Z",
+   "arquivo": "ghcn_BR028724960.csv.gz",
+   "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/BR028724960.csv.gz",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:01:17+00:00",
+   "licenca_ou_termo": "GHCN-Daily, NOAA; sem restrição declarada para uso, citar a fonte",
+   "bytes": 78867,
+   "sha256": "8e4b88a140265c876bcfc1e31b6544dedfe0fca47ad9c50b32586dca4bcef1c0"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_dengue.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=dengue&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:23+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 202727,
+   "sha256": "9a5256d06019f1b4bd4227a66f93267e2360f4c9829f9bbfe3fec0ad0040d291"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_chikungunya.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=chikungunya&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:26+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 193253,
+   "sha256": "4fe6ee6242f355d47adf29f0f5148676f205a687d085d8356c0013fb9ec3cde8"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_zika.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=zika&format=csv&ew_start=1&ew_end=53&ey_start=2010&ey_end=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:29+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 153036,
+   "sha256": "6383ea01b8c6177b819d43ec3675994146d231cbd1f20493efcfed09807ea8a5"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_relatorio_2026-01.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-01/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:32+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 1927658,
+   "sha256": "0a437d402c04ebd12b44520fdb2f713e2f8ad966744b85a759113880b8e7a561"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_relatorio_2026-02.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-02/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:36+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 2450694,
+   "sha256": "c6aae296f5ee2d07a39ba86cc6424cfa0213851bb3a619f8bda17b6a1c40663f"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_relatorio_2026-03.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-03/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:40+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7410757,
+   "sha256": "533b7fa7c4090599d80a1ebfed3869d4b4b68529ff54a2048b98a74dac06b7f1"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_relatorio_2026-04.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-04/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:44+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7601846,
+   "sha256": "06967e786295c1fc78047309a9c96e1c42e35591a9c562b072463cb636cf2c97"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_relatorio_2026-05.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-05/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:48+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 7650659,
+   "sha256": "aeb5da9d52ab4217c4934d2ac8d770684c7c706b83ef747ba1950836b15d51f9"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "infodengue_relatorio_2026-06.pdf",
+   "url": "https://info.dengue.mat.br/download_technical_report_pdf/epidemiological-situation-analysis-2026-06/",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:52+00:00",
+   "licenca_ou_termo": "sem licença localizada para os dados da API; citar InfoDengue (Fiocruz/FGV); não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 9441154,
+   "sha256": "4744e983b495bdcb7c966c581edfe76a0455afabcb4d3e961a03a85e72069980"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2007.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2007",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:23+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101181,
+   "sha256": "d035f0f82e5df4fb5cc991f501c79f76b7c0085e8e41be650f479cd7db25b240"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2008.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2008",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:25+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101265,
+   "sha256": "20d1b99e2c7e7b4c887acac6a84a2a5b43f235fe7dae2ba57eabc3ba12c0c647"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2009.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2009",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:27+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100944,
+   "sha256": "2b2b550f20079e15025686674371a4c8fcc2c62598b53bccd93ad48675ba18b1"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2010.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2010",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:29+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101091,
+   "sha256": "f0511426f419872e860f5ff12730a12ba9b2798063ee808e6768d5f5ad9b377d"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2011.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2011",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:31+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101409,
+   "sha256": "9c8ec26411475437ac636b379b8b7df3ba4ac17e4dc2d76450d2c4224de87e02"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2012.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2012",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:33+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101274,
+   "sha256": "46dafe83bd5cd9d71013646663e948658efacf2fa1c377c50586b624a15096bd"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2013.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2013",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:35+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101199,
+   "sha256": "38d6cb02ce2405ac79278324ee611773689415a5581a4ddf530656c613ba10e2"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2014.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2014",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:37+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101178,
+   "sha256": "be6287b921733f5548bac4c78852bd01ef111991088c28d084e0e46c052765d5"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2015",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:40+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101325,
+   "sha256": "73c877e6df51deb418139d4ba2361b737758a4205f4020729a5eed0b9cd3a063"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2016",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:42+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101316,
+   "sha256": "dae2b92a8e22afb263da3cd1a1f9c62e6874a3ea54bbfc4b19f6965b0766cb2f"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2017",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:44+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101151,
+   "sha256": "8443c66d94738d897c6cb3e140f0729979d526d235ee8296b47d930957cc7d33"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2018",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:46+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100920,
+   "sha256": "08183b40d32d6e1a4712e5cbc2b6c8dfc3e0149ae70cedb182c9c26a6cdb0d62"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2019",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:48+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101112,
+   "sha256": "b490e4ff78d47e707cd2adf6f1892e6e370df878e5cf64eca6b1db3f017eaa6e"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2020",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:51+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101214,
+   "sha256": "5f18bc6b09251ddc28294ca895dbe2498bd5fea9617dc2c720d0d8555058a410"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2021",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:53+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101325,
+   "sha256": "e3a12fcb138190eb3cdb1ace5260ae805a03a08c711678f65042c342b333588c"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2022",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:55+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101334,
+   "sha256": "46764c10026b508f7e026203fdbb874ba04a9500ba78cac992c565c0d44e91af"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2023",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:57+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101166,
+   "sha256": "16c9939a63ed472d8b5720ca7ea5af57393b39826ae23d73370716a806cd4a73"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2024",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:59+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 101100,
+   "sha256": "59e0afcbf9fad9e50507b1b181d2379c536ea36cab4f566769ed6d3ef7c6d895"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2025",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:01+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100839,
+   "sha256": "781ead9fdf191de48bcfd74a8e2d39c1c67cae3a5d3e55ad3890c3d1a2695c29"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_semana_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-semana?ano=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:03+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 100005,
+   "sha256": "b4fe8b808ec1d4aab8cd92ad0aeb1ef5fd27a51715b66d7d403b236e09fc9c70"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2016",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:04+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99126,
+   "sha256": "599f7c305f03768085501620d3ac65502363cb410fbdb390409944a29d96391c"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2017",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:07+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99195,
+   "sha256": "b1a083aa5ff982009234cb7ac1474725ee7a086dc4b3ef3fc8bc1b6fa16ea201"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2018",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:09+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98640,
+   "sha256": "2eeb5e134a5fe9b072111cd8303c6ac1e6ec5891d6e88c1daccea029adca9551"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2019",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:11+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98595,
+   "sha256": "b5292f14e61ffd505a0f6ba8d6175ee22637d7d015ae3e04653e8e5153e3e972"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2020",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:13+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98565,
+   "sha256": "42d974676ba2bc39f7165094132ea4b3aaac0704d346106ecbc6e9fb7cbff692"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2021",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:14+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98547,
+   "sha256": "4a6b2c74e103eb7103549e85a77ea14d06a6e36404ad607d2b241228db8e1946"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2022",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:16+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 99069,
+   "sha256": "5aae74e101bc85e3c454c2dd5bdc3152262fba8731b7b9e95203af478c6f41c8"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2023",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:18+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98628,
+   "sha256": "1d797141fb149052a3cd02f4e990ffc6694c8f2ea2702f894f29cf24e1b0118c"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2024",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:20+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98553,
+   "sha256": "d0156d64acd6c35c901780eaf3b6fda7e61ca8a79e09837eb670cd7b5595750d"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2025",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:22+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 98502,
+   "sha256": "697ee95388e52eaf6c9003de9d6397b39858ac59018eb6f5c39b4a83afad66f6"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_chikungunya_semana_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/grafico-semana?ano=2026",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:24+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 97566,
+   "sha256": "8d67369f5a1a55fb713bea60fd816992bb222d42ea28915894b8051e4ec709c8"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_circulacao.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-circulacao",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:26+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 154953,
+   "sha256": "0606cd8bb1b0955268eced44b18d3db027db2e6c3c40c224250d0a9872227894"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_sorotipo_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-dados-laboratoriais",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:28+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 133372,
+   "sha256": "42047951e3b68dcaa69abd52378ece9cc431bcf29a1dabae926dda7dc8e8043d"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_diagrama.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-diagrama-de-controle",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:30+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 105706,
+   "sha256": "d60462bbf96fd5a5c238801ccd22409ca076b5e22a06cf02d9732a675613f53c"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_dengue_obitos.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/grafico-serie-obito",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:32+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 73037,
+   "sha256": "78db5d126a041eb9c8889bea03a4efed4acd5ae607b66772de3ea0f203e66cf1"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "simda_consolidado.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-comparativo-de-casos-de-dengue-chinkungunha-zika",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:06:34+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 82875,
+   "sha256": "85f05a1c84ca8574034fb957f3bcf7a44be9f6636444b1f53229a0389630693d"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "imdc_relatorio_2026.pdf",
+   "url": "https://zenodo.org/api/records/24008622/files/Infodengue_Report_2026.pdf/content",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:58+00:00",
+   "licenca_ou_termo": "CC BY 4.0 (registro Zenodo 24008622)",
+   "bytes": 26638629,
+   "sha256": "49fee51022dd46280e38d9248285f8937c3a274ab1fb3ab79471887dc556d9fd"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "sms_plano_contingencia_2026.pdf",
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/PlanodeContingenciaArboviroses2026.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:24+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 4506033,
+   "sha256": "3fc1c0c9c4c7c97b10fd3a93806ee7d8fcecc3ff48fe32cd85c780c8bc1f3115"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "funceme_postos.zip",
+   "url": "https://cdn.funceme.br/calendario/postos/postos.zip",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:24+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 3821716,
+   "sha256": "c1541783f8d47ba20716e1edc788aecbc3bb7058babaad0e873ad6ce425ecc34"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "ms_ni_10_2026.pdf",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-10-2026-cgarb-dedt-svsa-ms.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:22+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 1475980,
+   "sha256": "e0039942ca5f723bad3a4e276f361cc904b2e8c548cfd8e440b0be8dbd3f376a"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "ms_ni_15_2026.pdf",
+   "url": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/estudos-e-notas-informativas/2026/nota-informativa-no-15-2026-cgarb-dedt-svsa-ms.pdf",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:24+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 654869,
+   "sha256": "e212c752dd17b20b3371547c274b41148e45ac0506bd78ab70adb97f8b0f8516"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "ms_dengue_prevencao.html",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:25+00:00",
+   "licenca_ou_termo": "CC BY-ND 3.0 declarada no rodapé geral do gov.br (conferir por documento)",
+   "bytes": 224359,
+   "sha256": "f778d259e0a99e837fdbcc4a67ec6b512d4248349cd1613c697d368657f6647b"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "fiocruz_projecoes_2027.html",
+   "url": "https://agencia.fiocruz.br/projecoes-de-dengue-para-2027-apontam-cenario-parecido-com-o-de-anos-anteriores",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:22+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 48350,
+   "sha256": "7d1a70b45453a7fd8a039850704a8f8efe27890a72de999e93fb645e363700a8"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "agenciagov_butantan.html",
+   "url": "https://agenciagov.ebc.com.br/noticias/202606/ministerio-da-saude-descontinua-temporariamente-estrategia-atual-de-vacinacao-do-butantan-contra-dengue",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:22+00:00",
+   "licenca_ou_termo": "\"A reprodução é gratuita desde que citada a fonte\" (rodapé da página)",
+   "bytes": 59878,
+   "sha256": "e5d6e56d41d95e4a7b6c5db1277ee54a1b7d96fb0b22e0e1f22ab74dd7c15af4"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "openmeteo_era5_fortaleza.json",
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=-3.73&longitude=-38.52&start_date=1979-01-01&end_date=2026-12-26&daily=precipitation_sum,temperature_2m_mean,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean&timezone=America/Fortaleza",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:53+00:00",
+   "licenca_ou_termo": "Open-Meteo CC BY 4.0; contém dados Copernicus/ECMWF ERA5",
+   "bytes": 632849,
+   "sha256": "f51b654101ce50cd8b71e767033cc2c0021e52c1eed771d4bfb8a4c25e6e9340"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "noaa_oni.txt",
+   "url": "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:23+00:00",
+   "licenca_ou_termo": "domínio público (NOAA/NWS)",
+   "bytes": 23075,
+   "sha256": "437ecb9a1775e8954a4cb88abbf52d6f436077b0e3799c637228d364768c14e8"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "noaa_enso_discussion.html",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:25+00:00",
+   "licenca_ou_termo": "domínio público (NOAA/NWS)",
+   "bytes": 13457,
+   "sha256": "f8973fb712b9abda5afbc9726e67881933d3f81cfbc91949652af508173dcf91"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "funceme_quadra_2024.html",
+   "url": "http://www.funceme.br/?p=13039",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:22+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 94780,
+   "sha256": "e28d8f643a9d5677e1dde2a39709e7bc4851b6394457dba45f0ffd3d1804c018"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "funceme_el_nino_2026.html",
+   "url": "http://www.funceme.br/?p=15023",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:24+00:00",
+   "licenca_ou_termo": "não encontrada na página ou no arquivo; uso só interno até confirmação",
+   "bytes": 92823,
+   "sha256": "6ee50b5ab423d9299f67083dc7221961c1f0b10ea9de4b14dfb08031bd6c6790"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "lowe_2021_resumo.json",
+   "url": "https://doaj.org/api/articles/d2ea395f9ec648febde65cdd1d984491",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:22+00:00",
+   "licenca_ou_termo": "metadados do DOAJ; só o resumo, citado com DOI",
+   "bytes": 7940,
+   "sha256": "7fb0e8c3ef3946a883d0988b8a21c99917851ea4dcf8c135b74505b010cb5fb8"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "santos_2024_plosone.xml",
+   "url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0295766&type=manuscript",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:23+00:00",
+   "licenca_ou_termo": "CC BY 4.0",
+   "bytes": 321951,
+   "sha256": "d9f3b4fba745ea268d693ad8720a23de3733605a0de931d54122debcc423ff7b"
+  },
+  {
+   "coleta": "20261229T190522Z",
+   "arquivo": "ghcn_BR028724960.csv.gz",
+   "url": "https://www.ncei.noaa.gov/pub/data/ghcn/daily/by_station/BR028724960.csv.gz",
+   "http": 200,
+   "coletado_em": "2026-12-29T19:05:23+00:00",
+   "licenca_ou_termo": "GHCN-Daily, NOAA; sem restrição declarada para uso, citar a fonte",
+   "bytes": 78867,
+   "sha256": "8e4b88a140265c876bcfc1e31b6544dedfe0fca47ad9c50b32586dca4bcef1c0"
+  }
+ ],
+ "coleta_atual": "20261229T190522Z"
+}

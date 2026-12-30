@@ -1,0 +1,275 @@
+{
+  "coletas": [
+    {
+      "id": "malha_municipal_ce",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_municipais/municipio_2022/UFs/CE/CE_Municipios_2022.zip",
+      "coletado_em_utc": "2026-12-29T18:53:11+00:00",
+      "last_modified": "Tue, 28 Mar 2023 12:51:19 GMT",
+      "http_status": 200,
+      "bytes": 3431440,
+      "sha256": "ce18ef19e7d993b65a6b00ea7a4442e78ac53c827dadd71e81c208accb1dcf30",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/CE_Municipios_2022.zip"
+    },
+    {
+      "id": "setores_ce",
+      "url": "https://geoftp.ibge.gov.br/organizacao_do_territorio/malhas_territoriais/malhas_de_setores_censitarios__divisoes_intramunicipais/censo_2022/setores/gpkg/UF/CE/CE_setores_CD2022.gpkg",
+      "coletado_em_utc": "2026-12-29T18:53:13+00:00",
+      "last_modified": "Tue, 12 Nov 2024 20:08:24 GMT",
+      "http_status": 200,
+      "bytes": 35737600,
+      "sha256": "879ed9b7640906793c16ab1c02a24f5f24843f00b6330af9a7f882872d169aba",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/CE_setores_CD2022.gpkg"
+    },
+    {
+      "id": "coordenadas_enderecos",
+      "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Coordenadas_enderecos/Municipio/23_CE/2304400.zip",
+      "coletado_em_utc": "2026-12-29T18:53:14+00:00",
+      "last_modified": "Wed, 31 Jan 2024 19:30:07 GMT",
+      "http_status": 200,
+      "bytes": 5765992,
+      "sha256": "293b7170573861b92ee64b3dd350f6c553a05639dbcd91ddbe382067fdcb255c",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/2304400.zip"
+    },
+    {
+      "id": "coordenadas_dicionario",
+      "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Coordenadas_enderecos/Dicionario_Coordenadas_Censo2022.xls",
+      "coletado_em_utc": "2026-12-29T18:53:15+00:00",
+      "last_modified": "Wed, 31 Jan 2024 19:29:53 GMT",
+      "http_status": 200,
+      "bytes": 9216,
+      "sha256": "65fdf7835ba9a0776500d97eb75a9905a5e0d2fe503cc5c6946ab090c8bd5371",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Dicionario_Coordenadas_Censo2022.xls"
+    },
+    {
+      "id": "dicionario_agregados",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx",
+      "coletado_em_utc": "2026-12-29T18:53:17+00:00",
+      "last_modified": "Mon, 09 Nov 2026 14:00:30 GMT",
+      "http_status": 200,
+      "bytes": 124013,
+      "sha256": "c2630e685e1156e4bd3a62c79c62b93a83d8a41bfa0da75f6e21b9404619c3f0",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/dicionario_de_dados_agregados_por_setores_censitarios_20261113.xlsx"
+    },
+    {
+      "id": "dicionario_renda",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/dicionario_de_dados_renda_responsavel_20260508.xlsx",
+      "coletado_em_utc": "2026-12-29T18:53:18+00:00",
+      "last_modified": "Fri, 08 May 2026 20:31:03 GMT",
+      "http_status": 200,
+      "bytes": 10197,
+      "sha256": "fea6e2b2439eeb167c6fa9c136ed7cb13ebcb06f4c875d634e3e2578c668a48d",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/dicionario_de_dados_renda_responsavel_20260508.xlsx"
+    },
+    {
+      "id": "dicionario_entorno",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/dicionarios_de_dados_entorno.zip",
+      "coletado_em_utc": "2026-12-29T18:53:20+00:00",
+      "last_modified": "Wed, 07 May 2025 20:06:34 GMT",
+      "http_status": 200,
+      "bytes": 27093,
+      "sha256": "eda4e2c9968e753fa2c158380ae537c284ccbddde5b74a6d5fec0b3c2250d1b4",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/dicionarios_de_dados_entorno.zip"
+    },
+    {
+      "id": "setor_basico",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_basico_BR_20260520.zip",
+      "coletado_em_utc": "2026-12-29T18:53:22+00:00",
+      "last_modified": "Wed, 20 May 2026 13:37:23 GMT",
+      "http_status": 200,
+      "bytes": 15418417,
+      "sha256": "ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_setores_basico_BR_20260520.zip"
+    },
+    {
+      "id": "setor_demografia",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_demografia_BR.zip",
+      "coletado_em_utc": "2026-12-29T18:53:23+00:00",
+      "last_modified": "Tue, 12 Nov 2024 18:50:40 GMT",
+      "http_status": 200,
+      "bytes": 22554090,
+      "sha256": "f8486233ce2f6559de76299390577c58d05f35cad07c46098e6e565949c8b269",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_setores_demografia_BR.zip"
+    },
+    {
+      "id": "setor_domicilio1",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_caracteristicas_domicilio1_BR_20261021.zip",
+      "coletado_em_utc": "2026-12-29T18:53:25+00:00",
+      "last_modified": "Wed, 21 Oct 2026 13:49:11 GMT",
+      "http_status": 200,
+      "bytes": 24197389,
+      "sha256": "29db91e0a65776a317addbb1a2a1367c5ca2e1d72f5ffd223f80304800657810",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_setores_caracteristicas_domicilio1_BR_20261021.zip"
+    },
+    {
+      "id": "setor_renda",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/Agregados_por_setores_renda_responsavel_BR_20260508_csv.zip",
+      "coletado_em_utc": "2026-12-29T18:53:27+00:00",
+      "last_modified": "Fri, 08 May 2026 20:30:50 GMT",
+      "http_status": 200,
+      "bytes": 9370011,
+      "sha256": "141c83e7635674e7e2c941e55f98811e538fcbf2e1e1125b0aa7892c260f4a23",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_setores_renda_responsavel_BR_20260508_csv.zip"
+    },
+    {
+      "id": "setor_entorno_moradores",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/Agregados_por_Setor_csv/Agregados_por_setores_entorno_moradores_BR.zip",
+      "coletado_em_utc": "2026-12-29T18:53:35+00:00",
+      "last_modified": "Thu, 17 Apr 2025 13:02:39 GMT",
+      "http_status": 200,
+      "bytes": 13000482,
+      "sha256": "76979c0b020f4913d46336a53591cfaa219372b0076f4282e768da7d8abb774a",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_setores_entorno_moradores_BR.zip"
+    },
+    {
+      "id": "bairro_basico",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_csv/Agregados_por_bairros_basico_BR_20260520.zip",
+      "coletado_em_utc": "2026-12-29T18:53:36+00:00",
+      "last_modified": "Wed, 20 May 2026 13:36:44 GMT",
+      "http_status": 200,
+      "bytes": 724481,
+      "sha256": "c84bea0184477b8eb750948e50f87a7a57d2af4cfb71b1b061729e2f0a6b9a52",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_bairros_basico_BR_20260520.zip"
+    },
+    {
+      "id": "bairro_demografia",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_csv/Agregados_por_bairros_demografia_BR.zip",
+      "coletado_em_utc": "2026-12-29T18:53:38+00:00",
+      "last_modified": "Tue, 12 Nov 2024 18:50:25 GMT",
+      "http_status": 200,
+      "bytes": 1315108,
+      "sha256": "b2b405df497ee73edff15db569dc077861e4a46e9cee1e49acb70e23d03d81e1",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_bairros_demografia_BR.zip"
+    },
+    {
+      "id": "bairro_domicilio2",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_csv/Agregados_por_bairros_caracteristicas_domicilio2_BR_20250417.zip",
+      "coletado_em_utc": "2026-12-29T18:53:39+00:00",
+      "last_modified": "Thu, 17 Apr 2025 19:59:23 GMT",
+      "http_status": 200,
+      "bytes": 4756303,
+      "sha256": "4a4f570003df6e9b549ca3c122713372b420cae251b5f7f0dfe8dacb5a7c186d",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_bairros_caracteristicas_domicilio2_BR_20250417.zip"
+    },
+    {
+      "id": "bairro_alfabetizacao",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Bairro_csv/Agregados_por_bairros_alfabetizacao_BR.zip",
+      "coletado_em_utc": "2026-12-29T18:53:41+00:00",
+      "last_modified": "Tue, 12 Nov 2024 18:50:25 GMT",
+      "http_status": 200,
+      "bytes": 7903938,
+      "sha256": "0bbdffdb0011182c4845173952548c29993a0832bac18fd1db7a559e0affcf2c",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/Agregados_por_bairros_alfabetizacao_BR.zip"
+    },
+    {
+      "id": "sidra_idade",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9514/periodos/2022/variaveis/93?localidades=N6%5B2304400%5D&classificacao=2%5B6794%5D%7C287%5Ball%5D%7C286%5B113635%5D",
+      "coletado_em_utc": "2026-12-29T18:53:42+00:00",
+      "last_modified": null,
+      "http_status": 200,
+      "bytes": 47095,
+      "sha256": "9b064a5c1d2e4c45e646261a7acd1ef93f9e094e64f3895fe944ff7d740ad5e8",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/sidra_idade.json"
+    },
+    {
+      "id": "sidra_populacao",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N6%5B2304400%5D",
+      "coletado_em_utc": "2026-12-29T18:53:43+00:00",
+      "last_modified": null,
+      "http_status": 200,
+      "bytes": 239,
+      "sha256": "84b1b8f30f8e687bd4d75ba4da229fd35b12793d5a3feb6675203080c881c7da",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/sidra_populacao.json"
+    },
+    {
+      "id": "sidra_entorno_moradores_meta",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6591/metadados",
+      "coletado_em_utc": "2026-12-29T18:53:45+00:00",
+      "last_modified": null,
+      "http_status": 200,
+      "bytes": 5163,
+      "sha256": "443e3bc74171861fbda06aa5f67f960032d7f252322a5b4617bb3b38cea17688",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/sidra_entorno_moradores_meta.json"
+    },
+    {
+      "id": "setor_domicilio2",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_caracteristicas_domicilio2_BR_20250417.zip",
+      "coletado_em_utc": "2026-12-29T18:53:46+00:00",
+      "last_modified": "Thu, 17 Apr 2025 12:52:59 GMT",
+      "http_status": 200,
+      "bytes": 83971374,
+      "sha256": "513f8a0d9c84b1325487f651f6d5d90bbc6f5ad7af60460b53598555ac008759",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/extrato_fortaleza_setor_domicilio2.csv",
+      "bruto_guardado": false,
+      "extrato_linhas": 4306,
+      "extrato_colunas": [
+        "V00111",
+        "V00199",
+        "V00200",
+        "V00201"
+      ],
+      "extrato_sha256": "39123a7ae07c4bbba44f657c418ac2810ca69f9786e93bd12ca2ead77b5f2497"
+    },
+    {
+      "id": "setor_alfabetizacao",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_alfabetizacao_BR.zip",
+      "coletado_em_utc": "2026-12-29T18:53:55+00:00",
+      "last_modified": "Tue, 12 Nov 2024 18:50:37 GMT",
+      "http_status": 200,
+      "bytes": 142133036,
+      "sha256": "3b2de94e0099d9b6aa32bf967b1e96321a0f6ee7df674bbac984c3b751c8a17b",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185311Z/extrato_fortaleza_setor_alfabetizacao.csv",
+      "bruto_guardado": false,
+      "extrato_linhas": 4306,
+      "extrato_colunas": [
+        "V00652",
+        "V00653",
+        "V00654",
+        "V00655",
+        "V00656"
+      ],
+      "extrato_sha256": "5a6b338918f0027470628f71bd68326faa5d8aa03bd339e9dcd8f5e2a0f9b9a6"
+    },
+    {
+      "id": "municipio_renda",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/Agregados_por_municipios_renda_responsavel_BR_20260508_csv.zip",
+      "coletado_em_utc": "2026-12-29T18:56:28+00:00",
+      "last_modified": "Fri, 08 May 2026 20:30:50 GMT",
+      "http_status": 200,
+      "bytes": 168582,
+      "sha256": "ad52b9e9fe7bf67d45250799d6926e4f13752cfddc5f0f96a7147f9b5fb909fe",
+      "licenca": "Pagina de termos do IBGE respondeu HTTP 403 (nao lida). Termo do produto nao localizado no diretorio. PENDENTE_VERIFICACAO.",
+      "arquivo": "raw/20261229T185627Z/Agregados_por_municipios_renda_responsavel_BR_20260508_csv.zip"
+    }
+  ],
+  "dependencias": [
+    {
+      "id": "area_urbanizada_sprint1",
+      "arquivo": "data/sprint1/recalc/fortaleza_areas_urbanizadas_2022.geojson",
+      "sha256": "4817773d3bb5783feae784fb2e134bdc1358e424960c07beaa076d8e3832929f",
+      "no_git": false,
+      "gerar_com": "uv run scripts/sprint1/recalc_facts.py",
+      "uso": "so a conferencia da area urbanizada do FACT-004 em grade.py; sem ele a grade sai igual"
+    }
+  ]
+}

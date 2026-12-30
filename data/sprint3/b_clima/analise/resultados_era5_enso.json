@@ -1,0 +1,1066 @@
+{
+  "ytd_2026_era5": {
+    "fonte": "era5_sbfz",
+    "janela_comparavel": "01/01 a 22/12 (sem 29/02)",
+    "n_anos_validos_serie": 87,
+    "ano_inicio_serie": 1940,
+    "ano_fim_serie": 2026,
+    "n_anos_base_1991_2020": 30,
+    "tmean": {
+      "valor_2026": 27.164,
+      "base_1991_2020": 26.858,
+      "anomalia_2026": 0.306,
+      "pct_normal": null,
+      "rank_provisorio_mais_quente": 9,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1998,
+          "valor": 27.528
+        },
+        {
+          "ano": 2010,
+          "valor": 27.404
+        },
+        {
+          "ano": 2016,
+          "valor": 27.372
+        },
+        {
+          "ano": 2021,
+          "valor": 27.352
+        },
+        {
+          "ano": 2024,
+          "valor": 27.204
+        }
+      ]
+    },
+    "tmax": {
+      "valor_2026": 29.465,
+      "base_1991_2020": 29.306,
+      "anomalia_2026": 0.159,
+      "pct_normal": null,
+      "rank_provisorio_mais_quente": 14,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1998,
+          "valor": 30.15
+        },
+        {
+          "ano": 2010,
+          "valor": 30.093
+        },
+        {
+          "ano": 2021,
+          "valor": 29.987
+        },
+        {
+          "ano": 2016,
+          "valor": 29.829
+        },
+        {
+          "ano": 2019,
+          "valor": 29.683
+        }
+      ]
+    },
+    "tmin": {
+      "valor_2026": 25.303,
+      "base_1991_2020": 24.878,
+      "anomalia_2026": 0.426,
+      "pct_normal": null,
+      "rank_provisorio_mais_quente": 4,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1998,
+          "valor": 25.466
+        },
+        {
+          "ano": 2021,
+          "valor": 25.347
+        },
+        {
+          "ano": 2016,
+          "valor": 25.347
+        },
+        {
+          "ano": 2026,
+          "valor": 25.303
+        },
+        {
+          "ano": 2005,
+          "valor": 25.254
+        }
+      ]
+    },
+    "rh": {
+      "valor_2026": 79.183,
+      "base_1991_2020": 78.665,
+      "anomalia_2026": 0.517,
+      "pct_normal": null,
+      "rank_provisorio_mais_quente": 32,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1977,
+          "valor": 81.596
+        },
+        {
+          "ano": 1985,
+          "valor": 81.573
+        },
+        {
+          "ano": 1973,
+          "valor": 81.517
+        },
+        {
+          "ano": 1986,
+          "valor": 81.278
+        },
+        {
+          "ano": 1974,
+          "valor": 81.247
+        }
+      ]
+    },
+    "prcp": {
+      "valor_2026": 1119.5,
+      "base_1991_2020": 944.283,
+      "anomalia_2026": 175.217,
+      "pct_normal": 118.6,
+      "rank_provisorio_mais_quente": 33,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 2009,
+          "valor": 2083.8
+        },
+        {
+          "ano": 1974,
+          "valor": 1945.3
+        },
+        {
+          "ano": 1944,
+          "valor": 1780.1
+        },
+        {
+          "ano": 1985,
+          "valor": 1691.4
+        },
+        {
+          "ano": 1973,
+          "valor": 1679.9
+        }
+      ]
+    },
+    "tendencia_serie_completa": {
+      "tmean": {
+        "ols_c_por_decada": 0.1248,
+        "ols_ic95_decada": [
+          0.1034,
+          0.1461
+        ],
+        "ols_p": 6.78e-19,
+        "theil_sen_c_por_decada": 0.124,
+        "theil_sen_ic95_decada": [
+          0.1037,
+          0.1438
+        ],
+        "n_anos": 87
+      },
+      "tmax": {
+        "ols_c_por_decada": 0.1376,
+        "ols_ic95_decada": [
+          0.11,
+          0.1653
+        ],
+        "ols_p": 1.66e-15,
+        "theil_sen_c_por_decada": 0.1373,
+        "theil_sen_ic95_decada": [
+          0.1088,
+          0.1627
+        ],
+        "n_anos": 87
+      },
+      "tmin": {
+        "ols_c_por_decada": 0.0903,
+        "ols_ic95_decada": [
+          0.0678,
+          0.1128
+        ],
+        "ols_p": 1.04e-11,
+        "theil_sen_c_por_decada": 0.0895,
+        "theil_sen_ic95_decada": [
+          0.0659,
+          0.1134
+        ],
+        "n_anos": 87
+      }
+    },
+    "tendencia_1940_1978": {
+      "tmean": {
+        "ols_c_por_decada": 0.0117,
+        "ols_ic95_decada": [
+          -0.0493,
+          0.0727
+        ],
+        "ols_p": 0.71,
+        "theil_sen_c_por_decada": 0.014,
+        "theil_sen_ic95_decada": [
+          -0.0579,
+          0.0824
+        ],
+        "n_anos": 39
+      },
+      "tmax": {
+        "ols_c_por_decada": -0.0334,
+        "ols_ic95_decada": [
+          -0.1071,
+          0.0402
+        ],
+        "ols_p": 0.38,
+        "theil_sen_c_por_decada": -0.0137,
+        "theil_sen_ic95_decada": [
+          -0.096,
+          0.0632
+        ],
+        "n_anos": 39
+      },
+      "tmin": {
+        "ols_c_por_decada": -0.0588,
+        "ols_ic95_decada": [
+          -0.1223,
+          0.0048
+        ],
+        "ols_p": 0.0781,
+        "theil_sen_c_por_decada": -0.0571,
+        "theil_sen_ic95_decada": [
+          -0.1275,
+          0.0247
+        ],
+        "n_anos": 39
+      }
+    },
+    "tendencia_1979_2026": {
+      "tmean": {
+        "ols_c_por_decada": 0.1457,
+        "ols_ic95_decada": [
+          0.093,
+          0.1985
+        ],
+        "ols_p": 2.15e-06,
+        "theil_sen_c_por_decada": 0.1464,
+        "theil_sen_ic95_decada": [
+          0.0943,
+          0.21
+        ],
+        "n_anos": 48
+      },
+      "tmax": {
+        "ols_c_por_decada": 0.1754,
+        "ols_ic95_decada": [
+          0.1075,
+          0.2432
+        ],
+        "ols_p": 7.05e-06,
+        "theil_sen_c_por_decada": 0.1679,
+        "theil_sen_ic95_decada": [
+          0.1034,
+          0.2458
+        ],
+        "n_anos": 48
+      },
+      "tmin": {
+        "ols_c_por_decada": 0.1371,
+        "ols_ic95_decada": [
+          0.0859,
+          0.1883
+        ],
+        "ols_p": 3.82e-06,
+        "theil_sen_c_por_decada": 0.1391,
+        "theil_sen_ic95_decada": [
+          0.0887,
+          0.199
+        ],
+        "n_anos": 48
+      }
+    },
+    "simulacao_9_dias_finais_2026": {
+      "restante_27.4C": {
+        "tmean_ano_cheio": 27.17,
+        "posicao_em_87": 9
+      },
+      "restante_28.4C": {
+        "tmean_ano_cheio": 27.194,
+        "posicao_em_87": 8
+      },
+      "restante_29.0C": {
+        "tmean_ano_cheio": 27.209,
+        "posicao_em_87": 7
+      }
+    }
+  },
+  "extremos_era5": {
+    "detalhe_2026": {
+      "maiores_seq_noites_p90": [
+        {
+          "inicio": "2026-11-22",
+          "fim": "2026-12-07",
+          "dias": 16
+        },
+        {
+          "inicio": "2026-09-22",
+          "fim": "2026-10-04",
+          "dias": 13
+        },
+        {
+          "inicio": "2026-09-07",
+          "fim": "2026-09-17",
+          "dias": 11
+        },
+        {
+          "inicio": "2026-11-01",
+          "fim": "2026-11-10",
+          "dias": 10
+        },
+        {
+          "inicio": "2026-12-13",
+          "fim": "2026-12-22",
+          "dias": 10
+        },
+        {
+          "inicio": "2026-08-28",
+          "fim": "2026-09-02",
+          "dias": 6
+        }
+      ],
+      "maiores_seq_dias_p90": [
+        {
+          "inicio": "2026-12-02",
+          "fim": "2026-12-09",
+          "dias": 8
+        }
+      ],
+      "maiores_seq_compostas_p90": [
+        {
+          "inicio": "2026-12-02",
+          "fim": "2026-12-07",
+          "dias": 6
+        },
+        {
+          "inicio": "2026-12-13",
+          "fim": "2026-12-17",
+          "dias": 5
+        },
+        {
+          "inicio": "2026-11-06",
+          "fim": "2026-11-09",
+          "dias": 4
+        },
+        {
+          "inicio": "2026-11-17",
+          "fim": "2026-11-20",
+          "dias": 4
+        },
+        {
+          "inicio": "2026-11-22",
+          "fim": "2026-11-25",
+          "dias": 4
+        },
+        {
+          "inicio": "2026-11-27",
+          "fim": "2026-11-30",
+          "dias": 4
+        }
+      ],
+      "tx90_por_mes_2026": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 0,
+        "6": 1,
+        "7": 0,
+        "8": 3,
+        "9": 3,
+        "10": 5,
+        "11": 17,
+        "12": 16
+      },
+      "tn90_por_mes_2026": {
+        "1": 3,
+        "2": 1,
+        "3": 4,
+        "4": 0,
+        "5": 1,
+        "6": 5,
+        "7": 14,
+        "8": 12,
+        "9": 23,
+        "10": 17,
+        "11": 27,
+        "12": 19
+      },
+      "tn90_regra_maior_ou_igual_2026": 135
+    },
+    "tx90_dias": {
+      "valor_2026": 47,
+      "media_base_1991_2020": 36.0,
+      "rank_2026": 11,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1998,
+          "valor": 129
+        },
+        {
+          "ano": 2010,
+          "valor": 125
+        },
+        {
+          "ano": 2021,
+          "valor": 100
+        },
+        {
+          "ano": 2016,
+          "valor": 91
+        },
+        {
+          "ano": 2019,
+          "valor": 86
+        }
+      ]
+    },
+    "tx95_dias": {
+      "valor_2026": 27,
+      "media_base_1991_2020": 19.8,
+      "rank_2026": 11,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1998,
+          "valor": 97
+        },
+        {
+          "ano": 2010,
+          "valor": 82
+        },
+        {
+          "ano": 2021,
+          "valor": 65
+        },
+        {
+          "ano": 2019,
+          "valor": 58
+        },
+        {
+          "ano": 2013,
+          "valor": 48
+        }
+      ]
+    },
+    "tn90_dias": {
+      "valor_2026": 126,
+      "media_base_1991_2020": 34.6,
+      "rank_2026": 2,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 2021,
+          "valor": 133
+        },
+        {
+          "ano": 2026,
+          "valor": 126
+        },
+        {
+          "ano": 1998,
+          "valor": 112
+        },
+        {
+          "ano": 2016,
+          "valor": 106
+        },
+        {
+          "ano": 2023,
+          "valor": 106
+        }
+      ]
+    },
+    "tn95_dias": {
+      "valor_2026": 94,
+      "media_base_1991_2020": 19.1,
+      "rank_2026": 2,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 2021,
+          "valor": 99
+        },
+        {
+          "ano": 2026,
+          "valor": 94
+        },
+        {
+          "ano": 2023,
+          "valor": 85
+        },
+        {
+          "ano": 1998,
+          "valor": 81
+        },
+        {
+          "ano": 2016,
+          "valor": 64
+        }
+      ]
+    },
+    "comp90_dias": {
+      "valor_2026": 37,
+      "media_base_1991_2020": 10.8,
+      "rank_2026": 6,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 1998,
+          "valor": 66
+        },
+        {
+          "ano": 2021,
+          "valor": 63
+        },
+        {
+          "ano": 2010,
+          "valor": 43
+        },
+        {
+          "ano": 2013,
+          "valor": 42
+        },
+        {
+          "ano": 2016,
+          "valor": 38
+        }
+      ]
+    },
+    "max_seq_tx90": {
+      "valor_2026": 8,
+      "media_base_1991_2020": 3.9,
+      "rank_2026": 5,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 2021,
+          "valor": 12
+        },
+        {
+          "ano": 2010,
+          "valor": 12
+        },
+        {
+          "ano": 1998,
+          "valor": 11
+        },
+        {
+          "ano": 2013,
+          "valor": 10
+        },
+        {
+          "ano": 2026,
+          "valor": 8
+        }
+      ]
+    },
+    "max_seq_tn90": {
+      "valor_2026": 16,
+      "media_base_1991_2020": 4.6,
+      "rank_2026": 3,
+      "total_anos": 87,
+      "top5": [
+        {
+          "ano": 2021,
+          "valor": 24
+        },
+        {
+          "ano": 2024,
+          "valor": 18
+        },
+        {
+          "ano": 2026,
+          "valor": 16
+        },
+        {
+          "ano": 2013,
+          "valor": 12
+        },
+        {
+          "ano": 2016,
+          "valor": 11
+        }
+      ]
+    },
+    "sensibilidade_percentil_mensal_2026": {
+      "tx90_5d_vs_mensal": [
+        47,
+        43
+      ],
+      "tn90_5d_vs_mensal": [
+        126,
+        114
+      ]
+    }
+  },
+  "el_nino": {
+    "ultimo_oni": {
+      "seas": "SON",
+      "year": 2026,
+      "oni": 2.73,
+      "roni": 2.15
+    },
+    "trajetoria_2026_oni_roni": [
+      {
+        "seas": "DJF",
+        "mes_central": 1,
+        "oni": -0.39,
+        "roni": -0.91
+      },
+      {
+        "seas": "JFM",
+        "mes_central": 2,
+        "oni": -0.21,
+        "roni": -0.76
+      },
+      {
+        "seas": "FMA",
+        "mes_central": 3,
+        "oni": 0.11,
+        "roni": -0.44
+      },
+      {
+        "seas": "MAM",
+        "mes_central": 4,
+        "oni": 0.46,
+        "roni": -0.04
+      },
+      {
+        "seas": "AMJ",
+        "mes_central": 5,
+        "oni": 0.95,
+        "roni": 0.49
+      },
+      {
+        "seas": "MJJ",
+        "mes_central": 6,
+        "oni": 1.39,
+        "roni": 0.97
+      },
+      {
+        "seas": "JJA",
+        "mes_central": 7,
+        "oni": 1.8,
+        "roni": 1.36
+      },
+      {
+        "seas": "JAS",
+        "mes_central": 8,
+        "oni": 2.16,
+        "roni": 1.69
+      },
+      {
+        "seas": "ASO",
+        "mes_central": 9,
+        "oni": 2.51,
+        "roni": 2.01
+      },
+      {
+        "seas": "SON",
+        "mes_central": 10,
+        "oni": 2.73,
+        "roni": 2.15
+      }
+    ],
+    "melhor_defasagem_detrended_meses": {
+      "tmean_roni": 4,
+      "tmean_oni": 4,
+      "tmin_oni": 4
+    },
+    "correlacao_quadra_76_anos_era5": {
+      "n_anos": 76,
+      "r_quadra_vs_roni_djf": -0.2357,
+      "p_quadra_vs_roni_djf": 0.0404,
+      "r_quadra_vs_oni_djf": -0.1963,
+      "p_quadra_vs_oni_djf": 0.0892
+    },
+    "diagnostico_modelo_agregado_1950_2025": {
+      "r2_so_tendencia": 0.3789,
+      "r2_tendencia_e_roni_lag4": 0.4459,
+      "autocorrelacao_lag1_residuo": 0.6527
+    },
+    "regra_selecao_eventos_fortes": "Todos os episódios de El Niño (1950–2025) cujo pico trimestral do ONI atingiu >= +1,5 °C",
+    "n_eventos_fortes_1950_2025": 9,
+    "n_eventos_padrao_3a5m_e_5a7m": 5,
+    "eventos_9_fortes_e_2026": [
+      {
+        "evento": "1957/58",
+        "pico_oni": 1.69,
+        "pico_oni_trimestre": "DJF 1958",
+        "pico_oni_mes": "1958-01",
+        "pico_roni": 1.89,
+        "pico_anom_detr_c": 0.96,
+        "pico_anom_detr_mes": "1958-06",
+        "pico_anom_vs_91_20_c": 0.298,
+        "atraso_pico_meses": 5,
+        "meses_detr_ge_05": 7,
+        "meses_vs_91_20_ge_05": 0,
+        "ultimo_mes_detr_ge_05": "1958-07",
+        "anom_detr_janjun_ano1": 0.716,
+        "anom_vs_91_20_ond_ano0": -0.29,
+        "segue_padrao_3a5m_e_5a7m": true,
+        "quadra_era5_pct_normal": 51.6
+      },
+      {
+        "evento": "1965/66",
+        "pico_oni": 1.82,
+        "pico_oni_trimestre": "OND 1965",
+        "pico_oni_mes": "1965-11",
+        "pico_roni": 1.99,
+        "pico_anom_detr_c": 0.669,
+        "pico_anom_detr_mes": "1966-08",
+        "pico_anom_vs_91_20_c": 0.119,
+        "atraso_pico_meses": 9,
+        "meses_detr_ge_05": 1,
+        "meses_vs_91_20_ge_05": 0,
+        "ultimo_mes_detr_ge_05": "1966-08",
+        "anom_detr_janjun_ano1": -0.188,
+        "anom_vs_91_20_ond_ano0": -0.446,
+        "segue_padrao_3a5m_e_5a7m": false,
+        "quadra_era5_pct_normal": 93.7
+      },
+      {
+        "evento": "1972/73",
+        "pico_oni": 1.84,
+        "pico_oni_trimestre": "OND 1972",
+        "pico_oni_mes": "1972-11",
+        "pico_roni": 1.97,
+        "pico_anom_detr_c": 0.586,
+        "pico_anom_detr_mes": "1973-10",
+        "pico_anom_vs_91_20_c": 0.135,
+        "atraso_pico_meses": 11,
+        "meses_detr_ge_05": 2,
+        "meses_vs_91_20_ge_05": 0,
+        "ultimo_mes_detr_ge_05": "1973-10",
+        "anom_detr_janjun_ano1": -0.115,
+        "anom_vs_91_20_ond_ano0": -0.242,
+        "segue_padrao_3a5m_e_5a7m": false,
+        "quadra_era5_pct_normal": 171.6
+      },
+      {
+        "evento": "1982/83",
+        "pico_oni": 2.14,
+        "pico_oni_trimestre": "DJF 1983",
+        "pico_oni_mes": "1983-01",
+        "pico_roni": 2.4,
+        "pico_anom_detr_c": 0.962,
+        "pico_anom_detr_mes": "1983-04",
+        "pico_anom_vs_91_20_c": 0.642,
+        "atraso_pico_meses": 3,
+        "meses_detr_ge_05": 5,
+        "meses_vs_91_20_ge_05": 1,
+        "ultimo_mes_detr_ge_05": "1983-06",
+        "anom_detr_janjun_ano1": 0.644,
+        "anom_vs_91_20_ond_ano0": -0.545,
+        "segue_padrao_3a5m_e_5a7m": true,
+        "quadra_era5_pct_normal": 46.7
+      },
+      {
+        "evento": "1991/92",
+        "pico_oni": 1.54,
+        "pico_oni_trimestre": "DJF 1992",
+        "pico_oni_mes": "1992-01",
+        "pico_roni": 2.12,
+        "pico_anom_detr_c": 0.108,
+        "pico_anom_detr_mes": "1992-04",
+        "pico_anom_vs_91_20_c": -0.088,
+        "atraso_pico_meses": null,
+        "meses_detr_ge_05": 0,
+        "meses_vs_91_20_ge_05": 0,
+        "ultimo_mes_detr_ge_05": null,
+        "anom_detr_janjun_ano1": -0.219,
+        "anom_vs_91_20_ond_ano0": -0.666,
+        "segue_padrao_3a5m_e_5a7m": false,
+        "quadra_era5_pct_normal": 69.2
+      },
+      {
+        "evento": "1997/98",
+        "pico_oni": 2.37,
+        "pico_oni_trimestre": "NDJ 1997",
+        "pico_oni_mes": "1997-12",
+        "pico_roni": 2.28,
+        "pico_anom_detr_c": 1.468,
+        "pico_anom_detr_mes": "1998-04",
+        "pico_anom_vs_91_20_c": 1.355,
+        "atraso_pico_meses": 4,
+        "meses_detr_ge_05": 7,
+        "meses_vs_91_20_ge_05": 6,
+        "ultimo_mes_detr_ge_05": "1998-09",
+        "anom_detr_janjun_ano1": 1.119,
+        "anom_vs_91_20_ond_ano0": 0.166,
+        "segue_padrao_3a5m_e_5a7m": true,
+        "quadra_era5_pct_normal": 44.7
+      },
+      {
+        "evento": "2009/10",
+        "pico_oni": 1.5,
+        "pico_oni_trimestre": "NDJ 2009",
+        "pico_oni_mes": "2009-12",
+        "pico_roni": 1.5,
+        "pico_anom_detr_c": 1.133,
+        "pico_anom_detr_mes": "2010-03",
+        "pico_anom_vs_91_20_c": 1.184,
+        "atraso_pico_meses": 3,
+        "meses_detr_ge_05": 6,
+        "meses_vs_91_20_ge_05": 6,
+        "ultimo_mes_detr_ge_05": "2010-07",
+        "anom_detr_janjun_ano1": 0.789,
+        "anom_vs_91_20_ond_ano0": -0.127,
+        "segue_padrao_3a5m_e_5a7m": true,
+        "quadra_era5_pct_normal": 56.7
+      },
+      {
+        "evento": "2015/16",
+        "pico_oni": 2.59,
+        "pico_oni_trimestre": "NDJ 2015",
+        "pico_oni_mes": "2015-12",
+        "pico_roni": 2.25,
+        "pico_anom_detr_c": 0.85,
+        "pico_anom_detr_mes": "2016-03",
+        "pico_anom_vs_91_20_c": 0.984,
+        "atraso_pico_meses": 3,
+        "meses_detr_ge_05": 5,
+        "meses_vs_91_20_ge_05": 5,
+        "ultimo_mes_detr_ge_05": "2016-07",
+        "anom_detr_janjun_ano1": 0.43,
+        "anom_vs_91_20_ond_ano0": 0.185,
+        "segue_padrao_3a5m_e_5a7m": true,
+        "quadra_era5_pct_normal": 74.5
+      },
+      {
+        "evento": "2023/24",
+        "pico_oni": 1.99,
+        "pico_oni_trimestre": "NDJ 2023",
+        "pico_oni_mes": "2023-12",
+        "pico_roni": 1.42,
+        "pico_anom_detr_c": 1.025,
+        "pico_anom_detr_mes": "2024-01",
+        "pico_anom_vs_91_20_c": 1.267,
+        "atraso_pico_meses": 1,
+        "meses_detr_ge_05": 1,
+        "meses_vs_91_20_ge_05": 8,
+        "ultimo_mes_detr_ge_05": "2024-01",
+        "anom_detr_janjun_ano1": 0.385,
+        "anom_vs_91_20_ond_ano0": 0.54,
+        "segue_padrao_3a5m_e_5a7m": false,
+        "quadra_era5_pct_normal": 195.4
+      },
+      {
+        "evento": "2026/27 (parcial até dez/2026)",
+        "pico_oni": 2.73,
+        "pico_oni_trimestre": "SON 2026",
+        "pico_oni_mes": "2026-10",
+        "pico_roni": 2.15,
+        "pico_anom_detr_c": 0.729,
+        "pico_anom_detr_mes": "2026-12",
+        "pico_anom_vs_91_20_c": 1.012,
+        "atraso_pico_meses": 2,
+        "meses_detr_ge_05": 2,
+        "meses_vs_91_20_ge_05": 2,
+        "ultimo_mes_detr_ge_05": "2026-12",
+        "anom_detr_janjun_ano1": null,
+        "anom_vs_91_20_ond_ano0": 0.792,
+        "segue_padrao_3a5m_e_5a7m": null,
+        "quadra_era5_pct_normal": null
+      }
+    ],
+    "decomposicao_por_trimestre": [
+      {
+        "trimestre": "Jan-Mar",
+        "indice_enso": "roni",
+        "lag_meses": 4,
+        "n_anos_treino": 75,
+        "r2_so_tendencia": 0.4874,
+        "r2_tendencia_e_enso": 0.5715,
+        "efeito_por_1c_enso": 0.171,
+        "efeito_por_1c_ic95_lo": 0.073,
+        "efeito_por_1c_ic95_hi": 0.272,
+        "tendencia_c_decada": 0.1826,
+        "anom_obs_2026_c": 0.112,
+        "enso_lag4_2026": -0.897,
+        "intercepto_c": -0.018,
+        "parcela_tendencia_2026_c": 0.377,
+        "parcela_tendencia_ic95_lo": 0.299,
+        "parcela_tendencia_ic95_hi": 0.457,
+        "parcela_enso_2026_c": -0.153,
+        "parcela_enso_ic95_lo": -0.244,
+        "parcela_enso_ic95_hi": -0.066,
+        "residuo_nao_explicado_c": -0.093
+      },
+      {
+        "trimestre": "Jan-Mar",
+        "indice_enso": "oni",
+        "lag_meses": 4,
+        "n_anos_treino": 75,
+        "r2_so_tendencia": 0.4874,
+        "r2_tendencia_e_enso": 0.5801,
+        "efeito_por_1c_enso": 0.18,
+        "efeito_por_1c_ic95_lo": 0.083,
+        "efeito_por_1c_ic95_hi": 0.274,
+        "tendencia_c_decada": 0.1733,
+        "anom_obs_2026_c": 0.112,
+        "enso_lag4_2026": -0.537,
+        "intercepto_c": -0.031,
+        "parcela_tendencia_2026_c": 0.357,
+        "parcela_tendencia_ic95_lo": 0.281,
+        "parcela_tendencia_ic95_hi": 0.439,
+        "parcela_enso_2026_c": -0.097,
+        "parcela_enso_ic95_lo": -0.147,
+        "parcela_enso_ic95_hi": -0.044,
+        "residuo_nao_explicado_c": -0.117
+      },
+      {
+        "trimestre": "Abr-Jun",
+        "indice_enso": "roni",
+        "lag_meses": 4,
+        "n_anos_treino": 76,
+        "r2_so_tendencia": 0.4267,
+        "r2_tendencia_e_enso": 0.603,
+        "efeito_por_1c_enso": 0.23,
+        "efeito_por_1c_ic95_lo": 0.134,
+        "efeito_por_1c_ic95_hi": 0.323,
+        "tendencia_c_decada": 0.1724,
+        "anom_obs_2026_c": 0.027,
+        "enso_lag4_2026": -0.903,
+        "intercepto_c": -0.0,
+        "parcela_tendencia_2026_c": 0.36,
+        "parcela_tendencia_ic95_lo": 0.29,
+        "parcela_tendencia_ic95_hi": 0.435,
+        "parcela_enso_2026_c": -0.208,
+        "parcela_enso_ic95_lo": -0.292,
+        "parcela_enso_ic95_hi": -0.121,
+        "residuo_nao_explicado_c": -0.125
+      },
+      {
+        "trimestre": "Abr-Jun",
+        "indice_enso": "oni",
+        "lag_meses": 4,
+        "n_anos_treino": 76,
+        "r2_so_tendencia": 0.4267,
+        "r2_tendencia_e_enso": 0.6207,
+        "efeito_por_1c_enso": 0.241,
+        "efeito_por_1c_ic95_lo": 0.15,
+        "efeito_por_1c_ic95_hi": 0.322,
+        "tendencia_c_decada": 0.1529,
+        "anom_obs_2026_c": 0.027,
+        "enso_lag4_2026": -0.4,
+        "intercepto_c": -0.025,
+        "parcela_tendencia_2026_c": 0.319,
+        "parcela_tendencia_ic95_lo": 0.248,
+        "parcela_tendencia_ic95_hi": 0.393,
+        "parcela_enso_2026_c": -0.096,
+        "parcela_enso_ic95_lo": -0.129,
+        "parcela_enso_ic95_hi": -0.06,
+        "residuo_nao_explicado_c": -0.171
+      },
+      {
+        "trimestre": "Jul-Set",
+        "indice_enso": "roni",
+        "lag_meses": 4,
+        "n_anos_treino": 76,
+        "r2_so_tendencia": 0.3929,
+        "r2_tendencia_e_enso": 0.4293,
+        "efeito_por_1c_enso": 0.109,
+        "efeito_por_1c_ic95_lo": 0.0,
+        "efeito_por_1c_ic95_hi": 0.233,
+        "tendencia_c_decada": 0.0999,
+        "anom_obs_2026_c": 0.346,
+        "enso_lag4_2026": 0.003,
+        "intercepto_c": 0.011,
+        "parcela_tendencia_2026_c": 0.211,
+        "parcela_tendencia_ic95_lo": 0.155,
+        "parcela_tendencia_ic95_hi": 0.27,
+        "parcela_enso_2026_c": 0.0,
+        "parcela_enso_ic95_lo": 0.0,
+        "parcela_enso_ic95_hi": 0.001,
+        "residuo_nao_explicado_c": 0.124
+      },
+      {
+        "trimestre": "Jul-Set",
+        "indice_enso": "oni",
+        "lag_meses": 4,
+        "n_anos_treino": 76,
+        "r2_so_tendencia": 0.3929,
+        "r2_tendencia_e_enso": 0.4653,
+        "efeito_por_1c_enso": 0.155,
+        "efeito_por_1c_ic95_lo": 0.048,
+        "efeito_por_1c_ic95_hi": 0.264,
+        "tendencia_c_decada": 0.0906,
+        "anom_obs_2026_c": 0.346,
+        "enso_lag4_2026": 0.507,
+        "intercepto_c": -0.008,
+        "parcela_tendencia_2026_c": 0.191,
+        "parcela_tendencia_ic95_lo": 0.139,
+        "parcela_tendencia_ic95_hi": 0.247,
+        "parcela_enso_2026_c": 0.079,
+        "parcela_enso_ic95_lo": 0.024,
+        "parcela_enso_ic95_hi": 0.134,
+        "residuo_nao_explicado_c": 0.084
+      },
+      {
+        "trimestre": "Out-Dez",
+        "indice_enso": "roni",
+        "lag_meses": 4,
+        "n_anos_treino": 76,
+        "r2_so_tendencia": 0.6386,
+        "r2_tendencia_e_enso": 0.6395,
+        "efeito_por_1c_enso": 0.017,
+        "efeito_por_1c_ic95_lo": -0.074,
+        "efeito_por_1c_ic95_hi": 0.098,
+        "tendencia_c_decada": 0.1287,
+        "anom_obs_2026_c": 0.792,
+        "enso_lag4_2026": 1.34,
+        "intercepto_c": -0.005,
+        "parcela_tendencia_2026_c": 0.275,
+        "parcela_tendencia_ic95_lo": 0.229,
+        "parcela_tendencia_ic95_hi": 0.322,
+        "parcela_enso_2026_c": 0.023,
+        "parcela_enso_ic95_lo": -0.1,
+        "parcela_enso_ic95_hi": 0.132,
+        "residuo_nao_explicado_c": 0.498
+      },
+      {
+        "trimestre": "Out-Dez",
+        "indice_enso": "oni",
+        "lag_meses": 4,
+        "n_anos_treino": 76,
+        "r2_so_tendencia": 0.6386,
+        "r2_tendencia_e_enso": 0.6471,
+        "efeito_por_1c_enso": 0.055,
+        "efeito_por_1c_ic95_lo": -0.036,
+        "efeito_por_1c_ic95_hi": 0.132,
+        "tendencia_c_decada": 0.1275,
+        "anom_obs_2026_c": 0.792,
+        "enso_lag4_2026": 1.783,
+        "intercepto_c": -0.007,
+        "parcela_tendencia_2026_c": 0.273,
+        "parcela_tendencia_ic95_lo": 0.229,
+        "parcela_tendencia_ic95_hi": 0.32,
+        "parcela_enso_2026_c": 0.098,
+        "parcela_enso_ic95_lo": -0.064,
+        "parcela_enso_ic95_hi": 0.236,
+        "residuo_nao_explicado_c": 0.429
+      }
+    ]
+  }
+}

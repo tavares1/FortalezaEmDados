@@ -1,0 +1,240 @@
+{
+ "copia_sem_erro_passou": true,
+ "plantados": 20,
+ "detectados": 20,
+ "casos": [
+  {
+   "erro": "arquivo: superficie deslocada um hexagono",
+   "detectado": true,
+   "conferencias_que_acusaram": 623,
+   "exemplos": [
+    "S3-C, dif_cidade_C igual no CSV e no Parquet",
+    "/faixas/mais de 2 abaixo/hexagonos",
+    "/faixas/mais de 2 abaixo/hexagonos_com_moradores"
+   ],
+   "antes_do_teste": [
+    "escrever.py parou"
+   ],
+   "todas_as_falhas": 633
+  },
+  {
+   "erro": "arquivo: 40 hexagonos da superficie sumiram",
+   "detectado": true,
+   "conferencias_que_acusaram": 397,
+   "exemplos": [
+    "hexagonos da S3-C",
+    "S3-C, dif_cidade_C igual no CSV e no Parquet",
+    "S3-C, dif_3_cenas_C igual no CSV e no Parquet"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 397
+  },
+  {
+   "erro": "coluna: 60+ no lugar de 0 a 4 anos",
+   "detectado": true,
+   "conferencias_que_acusaram": 105,
+   "exemplos": [
+    "S3-A, criancas_0_4 igual no CSV e no Parquet",
+    "/cobertura/com_superficie/criancas_0_4",
+    "/cobertura/com_superficie/pct_criancas_0_4"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 105
+  },
+  {
+   "erro": "coluna: com arvore no lugar de sem arvore",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "S3-A, pct_moradores_sem_arvore igual no CSV e no Parquet"
+   ],
+   "antes_do_teste": [
+    "cruzar.py parou"
+   ],
+   "todas_as_falhas": 2
+  },
+  {
+   "erro": "unidade: superficie em Fahrenheit",
+   "detectado": true,
+   "conferencias_que_acusaram": 491,
+   "exemplos": [
+    "S3-C, dif_cidade_C igual no CSV e no Parquet",
+    "/faixas/mais de 2 abaixo/hexagonos",
+    "/faixas/mais de 2 abaixo/hexagonos_com_moradores"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 491
+  },
+  {
+   "erro": "periodo: superficie de janeiro a junho",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "S3-C, dif_cidade_C igual no CSV e no Parquet"
+   ],
+   "antes_do_teste": [
+    "cruzar.py parou"
+   ],
+   "todas_as_falhas": 2
+  },
+  {
+   "erro": "codigo: menor renda virou maior renda",
+   "detectado": true,
+   "conferencias_que_acusaram": 394,
+   "exemplos": [
+    "/condicoes/central/lugar/hexagonos",
+    "/condicoes/central/lugar/hexagonos_com_moradores",
+    "/condicoes/central/lugar/area_km2"
+   ],
+   "antes_do_teste": [
+    "escrever.py parou"
+   ],
+   "todas_as_falhas": 399
+  },
+  {
+   "erro": "codigo: medias sem o peso dos moradores",
+   "detectado": true,
+   "conferencias_que_acusaram": 549,
+   "exemplos": [
+    "intervalo /associacao/principal/renda_1",
+    "valor /associacao/principal/renda_1",
+    "intervalo /associacao/principal/renda_2"
+   ],
+   "antes_do_teste": [
+    "escrever.py parou"
+   ],
+   "todas_as_falhas": 556
+  },
+  {
+   "erro": "codigo: intervalo sem blocos",
+   "detectado": true,
+   "conferencias_que_acusaram": 256,
+   "exemplos": [
+    "/associacao/principal/blocos",
+    "intervalo /associacao/principal/renda_2",
+    "intervalo /associacao/principal/renda_3"
+   ],
+   "antes_do_teste": [
+    "escrever.py parou"
+   ],
+   "todas_as_falhas": 262
+  },
+  {
+   "erro": "codigo: somas exatas, sem arredondar",
+   "detectado": true,
+   "conferencias_que_acusaram": 94,
+   "exemplos": [
+    "/cobertura/com_superficie/moradores",
+    "/cobertura/com_superficie/idosos_60",
+    "/cobertura/com_superficie/criancas_0_4"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 94
+  },
+  {
+   "erro": "resultado: idosos e criancas trocados em uma faixa",
+   "detectado": true,
+   "conferencias_que_acusaram": 2,
+   "exemplos": [
+    "/faixas/1 a 1,5 acima/idosos_60",
+    "/faixas/1 a 1,5 acima/criancas_0_4"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 6
+  },
+  {
+   "erro": "texto: numero adulterado nas notas",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "frase presente"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 3
+  },
+  {
+   "erro": "origem: emissividade oficial e unica trocadas",
+   "detectado": true,
+   "conferencias_que_acusaram": 2,
+   "exemplos": [
+    "S3-C, dif_3_cenas_C no hexagono mais quente",
+    "S3-C, dif_3_cenas_emissividade_unica_C no hexagono mais quente"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 2
+  },
+  {
+   "erro": "modelo: 0,039 vira 0,39",
+   "detectado": true,
+   "conferencias_que_acusaram": 2,
+   "exemplos": [
+    "frase presente",
+    "numeros fixos de S3F_NOTAS.md"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 3
+  },
+  {
+   "erro": "modelo: maior renda mais fresca vira mais quente",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "frase presente"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 2
+  },
+  {
+   "erro": "modelo: fato 06 vira LIBERADO",
+   "detectado": true,
+   "conferencias_que_acusaram": 2,
+   "exemplos": [
+    "status de `NOVO-S3F-06`",
+    "nada liberado em S3F.md"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 3
+  },
+  {
+   "erro": "modelo: redacao 4 vira piores lugares",
+   "detectado": true,
+   "conferencias_que_acusaram": 2,
+   "exemplos": [
+    "linguagem de S3F_NOTAS.md",
+    "redacao 4 com o sentido do 008"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 3
+  },
+  {
+   "erro": "modelo: redacao 13 troca menor por maior renda",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "redacao 13 sem inverter menor, maior, sem"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 2
+  },
+  {
+   "erro": "modelo: some a ressalva de que nao ha prova",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "frase presente"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 2
+  },
+  {
+   "erro": "modelo: valor de outra conta na frase de renda",
+   "detectado": true,
+   "conferencias_que_acusaram": 1,
+   "exemplos": [
+    "frase presente"
+   ],
+   "antes_do_teste": [],
+   "todas_as_falhas": 2
+  }
+ ]
+}

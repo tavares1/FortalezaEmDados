@@ -25,3 +25,6 @@ data/sprint1/recalc/fortaleza_*.geojson
 # Ainda não publicados
 ref/
 docs/legal/lai/
+
+# Laudos integrais com valores de celulas suprimidas (so locais)
+reports/auditoria/integral/

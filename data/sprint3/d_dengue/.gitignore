@@ -1,0 +1,10 @@
+# Brutos de terceiros e séries completas
+raw/
+
+# Derivados de fontes sem licença localizada (SIMDA/SMS, InfoDengue e Funceme).
+# Uso só interno até a revisão jurídica. Para refazer, na raiz do projeto:
+#   uv run scripts/sprint3/d_dengue/01_coletar.py
+#   uv run scripts/sprint3/d_dengue/02_processar.py
+#   uv run scripts/sprint3/d_dengue/03_analisar.py
+*.csv
+resultados.json

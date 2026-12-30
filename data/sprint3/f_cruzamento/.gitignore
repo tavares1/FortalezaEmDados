@@ -1,0 +1,5 @@
+# Tabela por hexagono: junta celulas pequenas (S3-A) e temperatura de superficie (S3-C). Nao publicar.
+juncao_h3_r9.*
+# Derivado numerico do Landsat via Planetary Computer: aguarda o Legal Gate, como os da S3-C.
+resultados.json
+# Refazer tudo: uv run scripts/sprint3/f_cruzamento/refazer.py

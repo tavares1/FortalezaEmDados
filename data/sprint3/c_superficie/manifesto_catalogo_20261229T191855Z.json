@@ -1,0 +1,10 @@
+{
+ "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+ "coletado_em_utc": "2026-12-29T19:18:55Z",
+ "paginas": 5,
+ "itens": 1222,
+ "arquivo": "raw/20261229T191855Z/stac_itens.json",
+ "bytes": 29223525,
+ "sha256": "196f37eb4a482b7b48965c8b5c5c588c61d854e78135807c8491d6887f5421d6",
+ "licenca": "USGS: sem restricao de uso, com credito; Planetary Computer: campo license = proprietary, termos nao lidos. Ver docs/legal/FONTES_SPRINT3.md"
+}

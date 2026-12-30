@@ -1,0 +1,51 @@
+{
+  "regional": "SER 7 (RA-VII)",
+  "criterios": {
+    "residuo_max_pessoas": 0.5,
+    "r_min_enderecos_x_domicilios": 0.95,
+    "razao_max_erro_endereco_sobre_area": 0.7,
+    "pop_max_sem_endereco": 0.01,
+    "realocacao_max_ruido_20m": 0.05
+  },
+  "resultado": {
+    "populacao": 147128,
+    "setores": 262,
+    "hexagonos_com_populacao": 301,
+    "residuo_dasimetrico": 0.0,
+    "residuo_area": 0.0,
+    "enderecos_usados": 62913,
+    "domicilios_censo_V0003": 63241,
+    "r_enderecos_x_domicilios": 0.9813,
+    "enderecos_em_setor_vizinho_pct": 4.36,
+    "setores_habitados_sem_endereco": 0,
+    "populacao_sem_endereco": 0,
+    "populacao_em_setor_todo_dentro_de_um_hexagono_pct": 9.51,
+    "teste_cego_bairro_para_setor": {
+      "zonas": 11,
+      "setores": 262,
+      "erro_area": 0.4402,
+      "erro_endereco": 0.0899,
+      "razao": 0.2043
+    },
+    "teste_cego_h3r8_para_setor": {
+      "zonas": 59,
+      "setores": 262,
+      "erro_area": 0.3223,
+      "erro_endereco": 0.075,
+      "razao": 0.2328
+    },
+    "realocacao_area_x_dasimetrico_pct": 16.03,
+    "realocacao_ruido_20m_pct": 2.25,
+    "realocacao_nv1_a_2_pct": 0.43,
+    "realocacao_so_nv1_pct": 4.35
+  },
+  "aprovado_por_criterio": {
+    "conserva_o_total": true,
+    "endereco_acompanha_o_censo": true,
+    "teste_cego_bairro": true,
+    "teste_cego_h3r8": true,
+    "pouca_populacao_sem_endereco": true,
+    "estavel_com_ruido_20m": true
+  },
+  "aprovado": true
+}

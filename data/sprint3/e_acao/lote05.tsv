@@ -1,0 +1,9 @@
+ev_pubmed2	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=18031221,27885969,36958741	
+ms_calor	https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/calor	
+ms_nt270	https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-270-2026.pdf	
+ms_aedes	https://www.gov.br/saude/pt-br/campanhas-da-saude/2022/combate-ao-mosquito-aedes-aegypti/acesse-as-pecas/cartilha-combate-ao-mosquito.pdf	
+dn_onibus	https://diariodonordeste.verdesmares.com.br/ceara/empresas-sao-notificadas-apos-fiscalizacao-do-ar-condicionado-nos-onibus-em-fortaleza-1.3814456	
+gc_onibus	https://gcmais.com.br/noticias/2026/11/23/passageiros-reclamam-de-calor-em-onibus-e-trens-de-fortaleza-etufor-diz-que-75-da-frota-tem-ar-condicionado	
+op_onibus	https://www.opovo.com.br/noticias/fortaleza/2026/03/12/fortaleza-deve-ter-todos-os-onibus-com-ar-condicionado-ate-fim-de-2027-afirma-secretario.html	
+opq_emerg	https://www.opovo.com.br/noticias/fortaleza/2026/12/26/sensacao-termica-em-fortaleza-chega-a-419-c.html	
+orc_canais	https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/recursos-hidricos	

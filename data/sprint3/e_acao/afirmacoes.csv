@@ -1,0 +1,112 @@
+id,frase,fonte_id,trecho,modo
+T-01,"Entre as semanas 27 e 49, os casos prováveis no estado subiram",ms_ni15,SE 27,leitura
+T-02,de 1.835 para 10.984,ms_ni15,"CE 19.962 215,4 5.310 57,3 10.984 118,5 1.835 19,8 498,6%",numeros
+T-03,passou por epidemia de dengue em 2026,ms_ni15,Ceará e Pernambuco também passaram por epidemia de dengue ao longo de 2026,numeros
+T-04,362 dias válidos,for_protocolo,Entre 362 dias municipais válidos,numeros
+T-05,"38 °C ou mais, por 4 h ou mais no dia, em 1 ou 2 dias válidos seguidos",for_utci_rel,por ≥4 h/dia em 1 ou 2 dias válidos consecutivos […] UTCI ≥38 °C,numeros
+T-06,"O mesmo, em 3 dias válidos seguidos ou mais",for_utci_rel,UTCI ≥38 °C por ≥4 h/dia em ≥3 dias válidos consecutivos,numeros
+T-07,"40 °C ou mais por 4 h, depois de 2 dias em 38 °C",for_protocolo,"UTCI ≥ 40 °C por pelo menos 4 horas no dia, associado aos 2 dias válidos anteriores com UTCI ≥ 38 °C por pelo menos 4 horas por dia",numeros
+T-08,"Mais de 46 °C por 2 h, depois de 2 dias em 38 °C",for_protocolo,"UTCI > 46 °C por pelo menos 2 horas no dia, associado aos 2 dias válidos anteriores com UTCI ≥ 38 °C",numeros
+T-09,pelo menos 18 h de dado no dia,for_protocolo,pelo menos 18 horas válidas,numeros
+T-10,o PDF pede 2 dias anteriores com 38 °C ou mais por 4 h,for_protocolo,"UTCI > 46 °C por pelo menos 2 horas no dia, associado aos 2 dias válidos anteriores com UTCI ≥ 38 °C por pelo menos 4 horas por dia",numeros
+T-11,O painel pede 1 dia anterior com 40 °C ou mais por 4 h,for_painel,um dia válido anterior com UTCI ≥40 °C por ≥4 h/dia ou validação ou COE,numeros
+T-12,"Na página 3, o texto pede 2 dias anteriores no NC4 e no NC5",for_utci_rel,dois dias válidos anteriores com o primeiro gatilho […] a mesma persistência anterior,leitura
+T-13,a tabela logo abaixo traz a regra do painel,for_utci_rel,três dias válidos anteriores com UTCI ≥38 °C por ≥4 h/dia. NC5 Resposta Ampliada UTCI >46 °C por ≥2 h no dia atual + um dia válido anterior com UTCI ≥40 °C,leitura
+T-14,"Na página 12, outra tabela volta à regra do PDF",for_utci_rel,2 dias anteriores com UTCI ≥ 38 °C por ≥ 4 h/dia ou ativação pela coordenação Sustentar resposta,leitura
+T-15,com 38 °C por 4 h,for_protocolo,"38 °C por 4 h 181 dias (50,0%)",numeros
+T-16,"com 38,5 °C",for_protocolo,"38,5 °C por 4 h 132 dias (36,5%)",numeros
+T-17,A linha do tempo do mesmo site fala em 20,orc_linha,Rede ampliada para 20 estações,numeros
+T-18,"18 dias de calor forte em março, 15 em fevereiro",for_protocolo,"alcança 18 dias por estação; em fevereiro, 15 dias",numeros
+T-19,"25 em janeiro, 24 em março, 24 em dezembro, 21 em maio e 20 em fevereiro",for_utci_rel,"março (24 dias), janeiro (25), dezembro (24), maio (21) e fevereiro (20)",numeros
+T-20,coleta das 15h47,for_painel,Agora 15:47,numeros
+T-21,em 2027; revisão anual,for_protocolo,prevista para ser publicada em 2027 […] a revisão anual,numeros
+T-22,Decreto 16.752,dn_pai,Decreto nº 16.752,numeros
+T-23,16 locais em andamento,orc_canais,Em andamento 16,numeros
+T-24,com conclusão registrada em 2026,orc_canais,135 limpezas concluídas em 2026,numeros
+T-25,até 5 mudas por CPF,for_arboriz26,até cinco (05) mudas por CPF,numeros
+T-26,de fevereiro a maio de 2027,dn_arvores,de fevereiro a maio de 2027,numeros
+T-27,Aula uma hora menor desde 3/12/2026,gc_aulas,redução de uma hora […] A medida começou a valer nesta quinta-feira (3),leitura
+T-28,fim de 2027 ou 2028,gc_onibus,100% da frota climatizada até 2028,leitura
+T-29,248 veículos vistoriados,dn_onibus,fiscalizou 248 veículos,numeros
+T-30,aprovada na Câmara em 15/12/2026,op_bebed,Publicado em 15 de dezembro de 2026,leitura
+T-31,Plano de 2020,for_plac_seuma,Dezembro 2020,numeros
+T-32,alerta de risco climático até 2024,for_plac_seuma,Implantar sistema de alerta de risco climático até 2024,numeros
+T-33,Plano de Adaptação aprovado até 2022 e planos por setor até 2024,for_plac_seuma,Obter a aprovação do Plano de Adaptação à Mudanças do Clima até 2022. XII.B. Desenvolver Planos Setoriais de Adaptação à Mudança do Clima até 2024,numeros
+T-34,mapa de calor público,for_plac_seuma,O mapa de calor da cidade deve estar disponível em plataforma digital,leitura
+T-35,por 180 dias,dn_emerg,O decreto é válido por 180 dias,numeros
+T-36,Atualizar os planos de contingência dos órgãos estaduais,dn_emerg,Atualização dos planos de contingência e dos protocolos de atuação dos órgãos estaduais competentes,leitura
+T-37,Fortaleza **não aparece** na lista,dn_emerg,Farias Brito Guaramiranga,leitura
+T-38,"A queda no registro é de 49,6%",orc_canais,"-49,6% em relação ao mesmo período de 2025",numeros
+T-39,"Outubro, novembro e dezembro de 2026 aparecem com zero, contra 35 em 2025",orc_canais,Out 0 6 Nov 0 15 Dez 0 14,leitura
+T-40,entre 235,orc_canais,125 de 235 recursos em 2026,numeros
+T-41,"no NC4, ela acompanha falhas e intermitência de água e aciona o responsável pelo abastecimento",for_protocolo,"Dar prioridade ao seguimento de não conformidades de água, intermitências ou outras ocorrências com possível risco à saúde, acionando o responsável pelo abastecimento",leitura
+T-42,com dados até 23/06/2026,ms_ni10,Dados atualizados em 23/06/2026,numeros
+T-43,pode ser mais intensa que a de 2025 no Ceará,ms_ni10,"a temporada pode ser mais intensa que em 2025 para os estados da Paraíba, Ceará e Bahia",numeros
+T-44,de 14/12/2026,ms_ni15,"Brasília, 14 de dezembro de 2026",leitura
+T-45,Registra epidemia no Ceará em 2026,ms_ni15,Ceará e Pernambuco também passaram por epidemia de dengue ao longo de 2026,numeros
+T-46,o Ceará teve epidemia em 2026,ms_ni15,Ceará e Pernambuco também passaram por epidemia de dengue ao longo de 2026,numeros
+T-47,Temporada 2026/2027,ms_ni10,para a temporada 2026/2027,numeros
+T-48,"de outubro de 2026, citado na Nota 15",ms_ni15,"A primeira em outubro/2026, conforme Relatório IMDC",leitura
+T-49,"entre 569 mil e 1,6 milhão",ms_ni15,"podendo variar entre 569 mil e 1,6 milhão de casos",numeros
+T-50,Não inclui o El Niño,ms_ni15,o modelo IMDC não incorpora os impacto do fenômeno El Niño,leitura
+T-51,"No ano até a semana 49, foram 19.962 casos prováveis, contra 5.310",ms_ni15,"CE 19.962 215,4 5.310 57,3 […] SE 01–49/2026",numeros
+T-52,"Entre as semanas 27 e 49 de 2026, contra 2025",ms_ni15,mesmo período de 2025. Na análise por região e UF,leitura
+T-53,parte de 1.835 casos no mesmo período do ano anterior,ms_ni15,"CE 19.962 215,4 5.310 57,3 10.984 118,5 1.835 19,8 498,6%",numeros
+T-54,não foi atingido em 2026,,"Referência cruzada ao rascunho 007, que está em auditoria",calculado
+T-55,Isso não é garantia para 2027,,"Ressalva, não é dado",calculado
+T-56,não diz quantos casos haverá em 2027,ms_ni15,O relatório atual não trouxe números novos,leitura
+T-57,"por 2 h, mais 2 dias registrados ou previstos acima de 36 °C por 4 h",rio_niteroi_livro,"pelo menos, 2 (duas) horas por dia. Além disso, há previsão ou registros de mais 2 (dois) dias com IC maior que 36°C por 4 (quatro) horas por dia",numeros
+T-58,"41,1, 43,1 e 45 °C",ahm_hap,≥ 45°C […] 43.1°C […] 41.1°C,numeros
+T-59,intervalo de 162 a 2.218,ahm_hess,"1,190 (95%CI 162–2,218)",numeros
+T-60,"30, 32 e 34",hk_labour,30 to <32 […] 32 to <34 […] ≥34,numeros
+T-61,o empregador tem dever legal de avaliar e prevenir o risco de calor (Cap. 509),hk_labour,Occupational Safety and Health Ordinance (Cap. 509) […] employers are required to conduct risk assessments on the heat stress of employees at work,numeros
+T-62,"31, 32 e 33 °C",sg_mom,WBGT (°C) below 31 […] when WBGT reaches 32°C and above […] when WBGT reaches 33°C,numeros
+T-63,No WBGT de 33 °C,sg_mom,when WBGT reaches 33°C,numeros
+T-64,revisão de 15 artigos,ev_toloo,Fifteen articles were retrieved,numeros
+T-65,aumento de 50% na mortalidade de idosos por algumas doenças com 4 h de calor no nível 4,rio_tcle,quatro horas de calor de nível 4 estão associadas a um aumento de 50% na mortalidade,leitura
+T-66,Encontrou menos mortes nos dias quentes depois do plano,ev_pubmed,the HAP contributed to reducing mortality on hot days,leitura
+T-67,SAMU 192,for_painel,acione o SAMU pelo 192,numeros
+T-68,das 9h às 14h,for_protocolo,supera 38 °C entre 9h e 14h,numeros
+T-69,para 1% em quatro safras,ev_pubmed,"(21% in H1 to 1% in H4, p<0.01)",numeros
+T-70,"o programa se pagou ao longo de cinco anos, segundo estudo econômico de 2025",ev_pubmed,The average return on investment over the five-year period was 0.02 […] 2025 Nov 8,numeros
+T-71,publicado em 25/11,dn_pai,(DOM) de quarta-feira (25),leitura
+T-72,seria 15/12 (CALCULADO),,25/11 mais 20 dias corridos,calculado
+T-73,R$ 14 milhões já investidos,gc_aulas,investiu aproximadamente R$ 14 milhões,numeros
+T-74,"de 248, ou 11,7% dos vistoriados",,"29 dividido por 248, conta refeita no teste",calculado
+T-75,publicar o plano de 2027,,"Proposta, não é dado",calculado
+T-76,Plano de 2027: não encontrado,,Busca sem resultado em 29/12/2026,calculado
+T-77,Plano de contingência 2026 publicado,for_contarbo26,A partir de 2026,numeros
+T-78,"com intervalo de 0,02 a 3,35 °C",ev_pubmed,(95% CI: -3.35°C to -0.02°C),numeros
+T-79,mais de 10 °C,who_heat,Shade can reduce how hot you feel by more than 10 °C,numeros
+T-80,a menos com 30% de cobertura,ev_trees,increasing tree coverage to 30%,numeros
+T-81,contra 25% no grupo de comparação,ev_covers,71% compared with 25% in the control group,numeros
+T-82,Usar só com temperatura abaixo de 40 °C,who_calor_dicas,Use electric fans only when temperatures are below 40 ˚C. In temperatures above 40 ˚C fans will heat the body,numeros
+T-83,"Acima de 35 °C, pode aliviar, mas talvez não evite que a pessoa adoeça pelo calor",who_calor_dicas,"Electric fans may provide relief, but when the temperature is above 35 °C, may not prevent heat-related illness. It is important to drink fluids",numeros
+T-84,menos de 32 °C de dia e 24 °C à noite,who_calor_dicas,the room temperature should be kept below 32 °C during the day and 24 °C during the night,numeros
+T-85,pessoas com mais de 60 anos,who_calor_dicas,"infants, adults over the age of 60 years or those who have chronic health conditions",numeros
+T-86,passar de 2 a 3 horas por dia em lugar fresco,who_calor_dicas,spend 2–3 hours of the day in a cool place,numeros
+T-87,Molhar a pele também ajuda a refrescar,who_calor_dicas,Wet your skin using a damp cloth,leitura
+T-88,mas 77 das 109 são de 2020,for_protocolo,"somam 109 horas com UTCI ≥ 38 °C, das quais 77 ocorreram em 2020",numeros
+T-89,mais de 75% em funcionamento em novembro,gc_onibus,mais de 75% possuem ar-condicionado em funcionamento,numeros
+T-90,a Lei 11.595/2025,orc_linha,Lei Municipal nº 11.595/2025,numeros
+T-91,"Secretaria da Conservação e Serviços Públicos (SCSP), que registra as limpezas",orc_metodologia,As limpezas vêm da Secretaria Municipal da Conservação e Serviços Públicos (SCSP),leitura
+T-92,não se aplica a trabalho a céu aberto sem fonte artificial de calor,mte_nr15,Este Anexo não se aplica a atividades ocupacionais realizadas a céu aberto sem fonte artificial de calor,leitura
+T-93,a NR-9 obriga o empregador a agir,mte_nr09,"devem ser adotadas pela organização, uma ou mais das seguintes medidas […] disponibilizar água fresca potável",leitura
+T-94,a árvore ajudou muito pouco,ev_bus,lesser decrease (1.6%) in ridership compared to if there were no trees (1.7%),leitura
+T-95,com oito verões de dado,ev_pubmed,summers of 2000-2007,leitura
+T-96,lançado em novembro de 2026,orc_linha,Protocolo de Calor,leitura
+T-97,em relação a 2025: ,ms_ni15,mesmo período de 2025,numeros
+T-98,de setembro de 2025 a agosto de 2026,for_utci_rel,entre setembro de 2025 e agosto de 2026,numeros
+T-99,em 2026 | Inspeção,for_contarbo26,A partir de 2026,numeros
+T-100,contingência 2026/2027: não encontrado,,Busca sem resultado em 29/12/2026,calculado
+T-101,"Em 2025, no mesmo período",orc_canais,conclusões entre 01/01 e 29/12/2025,numeros
+T-102,pessoas de 60 anos ou mais e de 80 ou mais,,"Faixas de idade do report 004, não é valor",calculado
+T-103,entre 9h e 14h,for_protocolo,supera 38 °C entre 9h e 14h,numeros
+T-104,As 800 armadilhas de ovos,for_contarbo26,dispositivos instalados para 800 unidades,numeros
+T-105,escala e plano de 2027,,"Pedido de dado, não é fato",calculado
+T-106,Coleta em 29/12/2026,,Data registrada no manifesto,calculado
+T-109,"O plano parte de 17,33 m² por habitante em 2017",for_plac_seuma,"de 17,33 m2/hab em 2017 para 20 m2/hab até 2030",numeros
+T-110,"a versão pública, usada no report 007, traz a data de 6 de novembro de 2026",,"Capa do relatório IMDC no Zenodo (24008622), coletado pela S3-D; data conferida em AUDIT_S3E_R2",calculado
+T-107,de 05/07/2026,ms_ni10,"em 05/07/2026, às 16:13",numeros
+T-108,e 14 em dezembro,for_protocolo,"Dezembro também apresenta frequência elevada, com mediana de 14",numeros
+T-111,mostra alta da média desde 1979,,"Report 005 (S3-B), tendência do ERA5 de 1979 em diante; conferida em AUDIT_S3B_R2",calculado

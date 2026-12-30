@@ -1,0 +1,4 @@
+# Tabela interna: permite ler celulas pequenas. Nao publicar (AUDIT_S3A, achado A2).
+# Refazer com scripts/sprint3/a_grade/estimar.py. A versao publica e exposicao_h3_r9_publica.
+/exposicao_h3_r9.parquet
+/exposicao_h3_r9.csv

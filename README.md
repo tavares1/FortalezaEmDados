@@ -8,6 +8,21 @@ Este projeto junta essas peças, confere cada número na fonte e explica em port
 
 > 🚧 **Estamos no começo.** Já conferimos as primeiras fontes e montamos a base de bairros. Ainda não existe site nem aplicativo para consultar.
 
+## 🌡️ Especial: o calor, a chuva e a dengue em 2027
+
+**O calorão é culpa do El Niño? Vem epidemia de dengue por aí?** Fomos conferir. A resposta honesta: ninguém consegue garantir, mas já dá para saber quem precisa de cuidado e o que fazer agora.
+
+- **2026 não foi o ano mais quente da história.** Até 22 de dezembro, foi o 9º desde 1940. O que chamou atenção foram as **noites quentes**: só 2021 teve mais.
+- **Não dá para pôr a culpa no El Niño.** A maior parte do calor de outubro a dezembro segue sem explicação segura.
+- **O histórico aponta mais para pouca chuva do que para muita.** Das 9 estações chuvosas depois de um El Niño forte, 7 foram secas. Mas em 2024 choveu 65% acima da média.
+- **Dengue: não dá para dizer que vai estourar, nem que não vai.** Os casos costumam subir na virada do ano. A hora de tampar a água e preparar os postos é agora.
+- **Onde a renda é menor, falta mais árvore.** Ali, 51% vivem em quadra sem árvore. Onde a renda é maior, são 26%.
+- **O plano da Prefeitura contra a dengue se contradiz.** O texto diz que o limite de epidemia não foi superado em 2022. O gráfico, na página seguinte, mostra três semanas acima.
+
+**[Leia o texto completo, com o que fazer e as perguntas para cobrar →](reports/009-calor-chuva-e-dengue-o-que-sabemos.md)**
+
+<sub>Rascunho auditado por agentes de IA; falta a revisão jurídica. Não é orientação médica. Fontes: Copernicus/ECMWF (ERA5, via Open-Meteo, CC BY 4.0, dados adaptados), NOAA, IBGE (Censo 2022), Funceme, InfoDengue e Secretaria Municipal da Saúde.</sub>
+
 ## O que já descobrimos
 
 ### 🌳 4 em cada 10 moradores vivem em trecho de rua sem árvore
@@ -40,7 +55,7 @@ O portal de dados abertos da Prefeitura lista 640 conjuntos de dados. Em **279 d
 
 O plano inicial do projeto tinha números errados. Conferimos, corrigimos e deixamos tudo registrado. O que não conseguimos confirmar aparece como **pendente**, não como verdade.
 
-**[Veja os 43 fatos e a situação de cada um →](reports/facts/FACTS_LOG.md)**
+**[Veja os 153 fatos e a situação de cada um →](reports/facts/FACTS_LOG.md)**
 
 ## Para quem é
 
@@ -61,7 +76,7 @@ Próximos passos:
 ## Por que confiar
 
 - **Tudo tem fonte.** Sem fonte, não vira fato.
-- **Quem faz não aprova.** Agentes de IA diferentes, Claude e Gemini, fazem e auditam o trabalho um do outro. Três das quatro primeiras entregas foram reprovadas na primeira auditoria e tiveram de ser corrigidas.
+- **Quem faz não aprova.** Agentes de IA diferentes, Claude e Gemini, fazem e auditam o trabalho um do outro. Das 11 entregas até agora, oito foram reprovadas na primeira auditoria e tiveram de ser corrigidas. Quando os dois lados foram do mesmo modelo, o laudo avisa.
 - **Gente não vira alvo.** Não publicamos dados pessoais nem rankings de "bairro mais perigoso".
 - **Dizemos o que falta.** Os reports são rascunhos, e as análises jurídicas feitas por IA ainda precisam da revisão de um advogado.
 
@@ -75,13 +90,16 @@ Não precisa saber programar. [Abra uma issue](https://github.com/tavares1/Forta
 - um dado que você conhece e a gente deveria usar;
 - um erro que você encontrou.
 
-Procuramos especialmente **advogados** (direito público, urbanístico e proteção de dados), **jornalistas**, **pesquisadores**, **programadores** e **lideranças de bairro**.
+Procuramos especialmente **advogados** (direito público, urbanístico e proteção de dados), **profissionais de saúde**, **jornalistas**, **pesquisadores**, **programadores** e **lideranças de bairro**.
 
 ## Para se aprofundar
 
 | Quero ver | Onde |
 | :--- | :--- |
 | Todos os fatos e sua situação | [Registro de fatos](reports/facts/FACTS_LOG.md) |
+| Calor, chuva e dengue em 2027 | [Report 009 (rascunho)](reports/009-calor-chuva-e-dengue-o-que-sabemos.md) |
+| O que fazer no calor: 19 medidas | [Report 008 (rascunho)](reports/008-o-que-fazer-no-calor.md) |
+| Onde moram as pessoas mais sensíveis ao calor | [Report 004 (rascunho)](reports/004-grade-e-exposicao.md) |
 | O que mudou nas regionais | [Report 003 (rascunho)](reports/003-raio-x-mudancas-territoriais.md) |
 | Quais fontes públicas funcionam | [Report 002 (rascunho)](reports/002-mapa-disponibilidade-fontes.md) |
 | As contas refeitas | [Report 002b (rascunho)](reports/002b-recalculo-fatos-contestados.md) |

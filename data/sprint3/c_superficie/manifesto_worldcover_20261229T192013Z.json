@@ -1,0 +1,18 @@
+[
+ {
+  "id": "worldcover_2021",
+  "colecao": "esa-worldcover",
+  "item": "ESA_WorldCover_10m_2021_v200_S06W039",
+  "url": "https://ai4edataeuwest.blob.core.windows.net/esa-worldcover/v200/2021/map/ESA_WorldCover_10m_2021_v200_S06W039_Map.tif",
+  "coletado_em_utc": "2026-12-29T19:20:22Z",
+  "bytes_no_servidor": 60892967,
+  "bytes_lidos": 2197655,
+  "etag": "\"0x8DB2695827E39FB\"",
+  "modificado": "Fri, 17 Mar 2023 03:12:58 GMT",
+  "licenca": "CC-BY-4.0 (campo license do STAC)",
+  "arquivo": "raw/worldcover_20261229T192013Z/worldcover_2021.npz",
+  "bytes": 1228004,
+  "sha256": "07b6043eb51e41fb34276a53425f1d1e6cfcb817141c4955e94708c41fd9c5ae",
+  "tipo": "recorte da janela, valores originais"
+ }
+]

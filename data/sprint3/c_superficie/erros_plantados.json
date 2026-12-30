@@ -1,0 +1,262 @@
+[
+ {
+  "erro": "copia_sem_erro",
+  "codigo": 0,
+  "detectado_por": [],
+  "quebra": ""
+ },
+ {
+  "erro": "arquivo_trocado",
+  "codigo": 1,
+  "detectado_por": [
+   "SHA-256 dos 1206 arquivos brutos",
+   "cenas.csv: lst_mediana_cidade_C refeita do bruto",
+   "cenas.csv: lst_p05_C refeita do bruto",
+   "cenas.csv: lst_p95_C refeita do bruto",
+   "observacoes: lst_C refeita do bruto, com hexagonos de borda",
+   "observacoes: dif_cidade_C refeita do bruto, com hexagonos de borda",
+   "observacoes: st_qa_K refeita do bruto, com hexagonos de borda",
+   "observacoes: ndvi_landsat refeita do bruto, com hexagonos de borda",
+   "observacoes: n_pixels_validos refeita do bruto, com hexagonos de borda",
+   "observacoes com outras mascaras refeitas do bruto"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "coluna_trocada",
+  "codigo": 1,
+  "detectado_por": [
+   "camadas iguais em lst_h3_r9",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: contraste refeito (156 valores)",
+   "resultados.json: emissividade_por_grupo refeito (2 valores)",
+   "resultados.json: por_cobertura_predominante refeito (24 valores)",
+   "report: 44 trechos do texto iguais a resultados.json",
+   "report: faixa da cidade construida com os blocos em 9 posicoes",
+   "report: intervalo da construcao chega a incluir zero em outra posicao",
+   "report: peso da emissividade em cada cena",
+   "report: nenhum numero do texto sem conferencia"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "unidade_kelvin",
+  "codigo": 1,
+  "detectado_por": [
+   "lst_h3_r9: lst_mediana_C refeita das observacoes",
+   "resultados.json: contraste refeito (156 valores)"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "unidade_metros",
+  "codigo": 1,
+  "detectado_por": [
+   "camadas iguais em lst_h3_r9",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: sensibilidade_do_mapa refeito (84 valores)"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "periodo_trocado",
+  "codigo": 1,
+  "detectado_por": [
+   "data, ano, mes e satelite iguais aos do nome do arquivo USGS"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "hexagono_deslocado",
+  "codigo": 1,
+  "detectado_por": [
+   "camadas iguais em lst_h3_r9",
+   "lst_h3_r9: dif_cidade_C refeita das observacoes",
+   "lst_h3_r9: lst_mediana_C refeita das observacoes",
+   "lst_h3_r9: st_qa_mediana_K refeita das observacoes",
+   "lst_h3_r9: ndvi_landsat refeita das observacoes",
+   "lst_h3_r9: numero de observacoes",
+   "lst_h3_r9: variacao entre cenas",
+   "lst_h3_r9: diferenca sem pixels de agua",
+   "lst_h3_r9: limite inferior do IC95 refeito por formula",
+   "ponto mais quente: limite inferior do IC95",
+   "lst_h3_r9: limite superior do IC95 refeito por formula",
+   "ponto mais quente: limite superior do IC95",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: cobertura refeito (10 valores)",
+   "resultados.json: contraste refeito (156 valores)",
+   "resultados.json: hexagono_mais_quente refeito (11 valores)",
+   "resultados.json: por_cobertura_predominante refeito (24 valores)",
+   "resultados.json: sensibilidade_do_mapa refeito (84 valores)",
+   "report: 44 trechos do texto iguais a resultados.json",
+   "report: faixa da cidade construida com os blocos em 9 posicoes",
+   "report: intervalo da construcao chega a incluir zero em outra posicao",
+   "report: peso da emissividade em cada cena",
+   "report: nenhum numero do texto sem conferencia"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "sinal_trocado",
+  "codigo": 1,
+  "detectado_por": [
+   "lst_h3_r9: dif_cidade_C refeita das observacoes",
+   "lst_h3_r9: limite inferior do IC95 refeito por formula",
+   "ponto mais quente: limite inferior do IC95",
+   "lst_h3_r9: limite superior do IC95 refeito por formula",
+   "ponto mais quente: limite superior do IC95",
+   "resultados.json: hexagono_mais_quente refeito (11 valores)"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "escala_errada",
+  "codigo": 1,
+  "detectado_por": [
+   "observacoes: lst_C refeita do bruto, com hexagonos de borda",
+   "lst_h3_r9: lst_mediana_C refeita das observacoes",
+   "cenas_usadas: nivel da cidade em cada cena"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "auditoria_a1_resultados",
+  "codigo": 1,
+  "detectado_por": [
+   "resultados.json: anos refeito (99 valores)",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: contraste refeito (156 valores)",
+   "report: 38 linhas de tabela iguais a resultados.json",
+   "tabela de fatos: valor e observacao dos 13 fatos iguais a resultados.json"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "auditoria_a2_lst_ic_mangue",
+  "codigo": 1,
+  "detectado_por": [
+   "camadas iguais em lst_h3_r9",
+   "lst_h3_r9: lst_mediana_C refeita das observacoes",
+   "lst_h3_r9: st_qa_mediana_K refeita das observacoes",
+   "lst_h3_r9: limite inferior do IC95 refeito por formula",
+   "ponto mais quente: limite inferior do IC95",
+   "lst_h3_r9: limite superior do IC95 refeito por formula",
+   "ponto mais quente: limite superior do IC95",
+   "resultados.json: cobertura refeito (10 valores)",
+   "resultados.json: contraste refeito (156 valores)",
+   "resultados.json: hexagono_mais_quente refeito (11 valores)"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "auditoria_a3_vies_08",
+  "codigo": 1,
+  "detectado_por": [
+   "observacoes: dif_cidade_C refeita do bruto, com hexagonos de borda",
+   "lst_h3_r9: limite inferior do IC95 refeito por formula",
+   "ponto mais quente: limite inferior do IC95",
+   "lst_h3_r9: limite superior do IC95 refeito por formula",
+   "ponto mais quente: limite superior do IC95",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: distribuicao refeito (10 valores)",
+   "resultados.json: hexagono_mais_quente refeito (11 valores)",
+   "resultados.json: pixels_mistos refeito (3 valores)",
+   "resultados.json: por_cobertura_predominante refeito (24 valores)",
+   "resultados.json: sensibilidade_do_mapa refeito (84 valores)"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "numero_do_report",
+  "codigo": 1,
+  "detectado_por": [
+   "report: 38 linhas de tabela iguais a resultados.json"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "agua_por_solo_nas_duas_tabelas",
+  "codigo": 1,
+  "detectado_por": [
+   "frac_agua refeita do bruto",
+   "frac_solo_exposto refeita do bruto",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: contraste refeito (156 valores)",
+   "resultados.json: pixels_mistos refeito (3 valores)",
+   "resultados.json: por_cobertura_predominante refeito (24 valores)",
+   "report: faixa da cidade construida com os blocos em 9 posicoes",
+   "report: intervalo da construcao chega a incluir zero em outra posicao",
+   "report: peso da emissividade em cada cena",
+   "report: nenhum numero do texto sem conferencia"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "vies_so_na_borda",
+  "codigo": 1,
+  "detectado_por": [
+   "observacoes: lst_C refeita do bruto, com hexagonos de borda",
+   "observacoes: dif_cidade_C refeita do bruto, com hexagonos de borda",
+   "cenas_usadas: nivel da cidade em cada cena",
+   "resultados.json: associacoes refeito (382 valores)",
+   "resultados.json: contraste refeito (156 valores)",
+   "resultados.json: distribuicao refeito (10 valores)",
+   "resultados.json: por_cobertura_predominante refeito (24 valores)",
+   "resultados.json: sensibilidade_do_mapa refeito (84 valores)",
+   "report: faixa da cidade construida com os blocos em 9 posicoes",
+   "report: nenhum numero do texto sem conferencia"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "rodada2_resumo_8_graus",
+  "codigo": 1,
+  "detectado_por": [
+   "report: 44 trechos do texto iguais a resultados.json",
+   "report: nenhum numero do texto sem conferencia"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "rodada2_68_e_62_por_cento",
+  "codigo": 1,
+  "detectado_por": [
+   "report: 44 trechos do texto iguais a resultados.json",
+   "report: nenhum numero do texto sem conferencia"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "rodada2_fato_12",
+  "codigo": 1,
+  "detectado_por": [
+   "tabela de fatos: valor e observacao dos 13 fatos iguais a resultados.json"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "rodada2_tabela_de_cenas",
+  "codigo": 1,
+  "detectado_por": [
+   "report: tabela de cenas por mes, 14 anos e total"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "rodada2_ic_do_mais_quente",
+  "codigo": 1,
+  "detectado_por": [
+   "ponto mais quente: limite inferior do IC95",
+   "ponto mais quente: limite superior do IC95"
+  ],
+  "quebra": ""
+ },
+ {
+  "erro": "rodada2_conclusao_trocada",
+  "codigo": 1,
+  "detectado_por": [
+   "resultados.json: anos refeito (99 valores)"
+  ],
+  "quebra": ""
+ }
+]

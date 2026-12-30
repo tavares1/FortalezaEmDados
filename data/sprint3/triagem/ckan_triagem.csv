@@ -1,0 +1,641 @@
+dataset,titulo,tema_modelo_local,licenca
+bacias-hidrograficas,Bacias Hidrográficas,agua e energia,other-open
+recursos-hidricos,Intervenções em Recursos Hídricos - Fortaleza 2040,agua e energia,cc-by
+rede-abast-agua-fortaleza,Rede de Abastecimento de Água de Fortaleza,agua e energia,gfdl
+rede-esgotamento-sanitario-fortaleza,Rede de esgotamento sanitário de Fortaleza,agua e energia,gfdl
+agricultura-urbana-espacos-produtivos-na-area-urbana,Agricultura Urbana-Espaços Produtivos na Área Urbana,arvores e areas verdes,
+doacao-mudas-pf,Doação de mudas para pessoa física,arvores e areas verdes,cc-by-sa
+endereco-ecopontos,Endereços Ecopontos,arvores e areas verdes,gfdl
+limpeza-publica-ecopontos,Limpeza Pública - Ecopontos,arvores e areas verdes,
+limpeza-publica-reciclo-areas-de-coleta,Limpeza Pública - Reciclo - Áreas de Coleta,arvores e areas verdes,cc-zero
+malha-cicloviaria,Malha Cicloviaria,arvores e areas verdes,
+meio-ambiente-mangues,Meio Ambiente - Mangues,arvores e areas verdes,cc-by
+meio_ambiente_mangues,Meio Ambiente - Mangues,arvores e areas verdes,cc-by
+parque-coco,Parque do Cocó,arvores e areas verdes,other-open
+parque_escolar-sme,Parque Escolar da Rede Municipal de Ensino de Fortaleza,arvores e areas verdes,other-pd
+parques-uc,Parques e Unidades de Conservação,arvores e areas verdes,other-open
+parques_pracas_urbanizadas_fortaleza,Parques e Praças Urbanizados de Fortaleza,arvores e areas verdes,cc-by-sa
+pirf-zeis-bom-jardim-prop-espacos-livres-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Prop. Espaços Livres - ZEIS Bom Jardim,arvores e areas verdes,
+pirf-zeis-bom-jardim-prop-parques-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Prop. Parques - ZEIS Bom Jardim,arvores e areas verdes,
+pirf-zeis-lagamar-pracas-zeis-lagamar,PIRF ZEIS Lagamar - Praças - Zeis Lagamar,arvores e areas verdes,
+pirf-zeis-mucuripe-area-livre-tipo-a-zeis-mucuripe,PIRF ZEIS Mucuripe - Área Livre Tipo A - Zeis Mucuripe,arvores e areas verdes,
+pirf-zeis-mucuripe-area-livre-tipo-b-zeis-mucuripe,PIRF ZEIS Mucuripe - Área Livre Tipo B - Zeis Mucuripe,arvores e areas verdes,
+pirf-zeis-mucuripe-area-livre-tipo-c-zeis-mucuripe,PIRF ZEIS Mucuripe - Área Livre Tipo C - Zeis Mucuripe,arvores e areas verdes,
+pirf-zeis-pici-espacos-livres-zeis-pici,PIRF ZEIS Pici - Espaços Livres - Zeis Pici,arvores e areas verdes,
+pirf-zeis-pici-prop-espacos-livres-zeis-pici,PIRF ZEIS Pici - Prop. Espaços Livres - Zeis Pici,arvores e areas verdes,
+pirf-zeis-poco-da-draga-prop-areas-verdes-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Prop. Áreas Verdes - Zeis Poço da Draga,arvores e areas verdes,
+pirf-zeis-poco-da-draga-prop-parcel-areas-verdes-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Prop. Parcel. Áreas Verdes - Zeis Poço da Draga,arvores e areas verdes,
+podas_recolhimento_supressao,"Podas, recolhimento e supressão de árvores",arvores e areas verdes,
+pracas-e-areas-verdes-pracas-de-fortaleza,Praças e Áreas Verdes - Praças de Fortaleza,arvores e areas verdes,
+pracas-largos,Praças e Largos,arvores e areas verdes,other-open
+pracas-vivas,Praças Vivas,arvores e areas verdes,
+curvas-de-nivel-fortaleza,Curvas de Nível de Fortaleza,calor e clima,cc-by
+meio-ambiente-valas-e-drenos,Meio Ambiente - Valas e Drenos,chuva e alagamento,cc-by
+meio_ambiente_valas_e_drenos,Meio Ambiente - Valas e Drenos,chuva e alagamento,cc-by
+pirf-zeis-lagamar-area-de-alagamento-zeis-lagamar,PIRF ZEIS Lagamar - Área de Alagamento - Zeis Lagamar,chuva e alagamento,
+pirf-zeis-pici-plan-urb-drenagem-zeis-pici,PIRF ZEIS Pici - Plan. Urb. Drenagem - Zeis Pici,chuva e alagamento,
+pirf-zeis-pirambu-pontos-de-alagamento-zeis-pirambu,PIRF ZEIS Pirambu - Pontos de Alagamento - Zeis Pirambu,chuva e alagamento,
+pirf-zeis-pirambu-riscos-drenagem-zeis-pirambu,PIRF ZEIS Pirambu - Riscos Drenagem  - Zeis Pirambu,chuva e alagamento,
+rede-drenagem-fortaleza,Rede de Drenagem de Fortaleza,chuva e alagamento,gfdl
+afastamentosaude,Relatório Quantitativo de Servidores Afastados por Motivo de Licença Saúde,dengue e saude,
+atendimentosaude1semestre2024,Relatório Quantitativo de Atendimento do Programa IPM Saúde -  Janeiro a Abril de  2024,dengue e saude,
+atendimentosaude2semestre2023,Relatório Quantitativo de Atendimento do Programa IPM Saúde - 2º Semestre de 2023,dengue e saude,
+cnes_fortaleza,CNES - Cadastro Nacional de Estabelecimentos de Saúde,dengue e saude,cc-by-sa
+dados-do-ipm-saude-2023,Dados IPM Saúde 2023,dengue e saude,
+epidemiologia,Dados Epidemiológicos,dengue e saude,cc-by-sa
+equipe-saude-da-familia-fortaleza,Cobertura das Equipes Saúde da Família na Atenção Primária à Saúde,dengue e saude,cc-by-sa
+equipe_saude_familia,Equipe Saúde da Família,dengue e saude,
+georreferenciamento-atendimento-saude,Mapa de Locais públicos de atendimento de saúde de emergência,dengue e saude,
+indicadores_producao_hospitais_upa,Indicadores de Produção dos Hospitais/UPA,dengue e saude,odc-odbl
+mappfor-acao-relevante-saude,MAPPFOR - Ação relevante - Saúde,dengue e saude,cc-nc
+mappfor-obra-saude,MAPPFOR - Obra - Saúde,dengue e saude,cc-nc
+pericias20241,Relatório Quantitativo de Servidores Afastados por Motivo de Licença Saúde 2024,dengue e saude,
+pirf-zeis-moura-brasil-abrang-saude-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Abrang. Saúde - Zeis Moura Brasil,dengue e saude,
+relacao_vacinas_uaps_cores_i_ii_iii_iv_v_vi_jan_a_jun_2024,"Relação de vacinas aplicadas por UAPS nas CORES I, II, III, IV, V e VI - período de janeiro a junho de 2024.",dengue e saude,odc-odbl
+saude-bucal-fortaleza,Cobertura da Saúde Bucal na Atenção Primária à Saúde,dengue e saude,cc-by-sa
+vacinas_aplicadas_cores_i_2023,Relação de vacinas aplicadas por UAPS na CORES I - período de janeiro a dezembro de 2023,dengue e saude,
+vacinas_aplicadas_cores_ii_2023,Relação de vacinas aplicadas por UAPS na CORES II - período de janeiro a dezembro de 2023,dengue e saude,
+vacinas_aplicadas_cores_iii_2023,Relação de vacinas aplicadas por UAPS na CORES III - período de janeiro a dezembro de 2023,dengue e saude,
+vacinas_aplicadas_cores_iv_2023,Relação de vacinas aplicadas por UAPS na CORES IV - período de janeiro a dezembro de 2023,dengue e saude,
+vacinas_aplicadas_cores_v_2023,Relação de vacinas aplicadas por UAPS na CORES V - período de janeiro a dezembro de 2023,dengue e saude,
+vacinas_aplicadas_cores_vi_2023,Relação de vacinas aplicadas por UAPS na CORES VI - período de janeiro a dezembro de 2023,dengue e saude,
+aberturas-cred-adicionais-2015,Aberturas de Crédito Adicionais - 2015,outro assunto,cc-by
+acoes-culturais,Ações Culturais,outro assunto,cc-by-sa
+aea,Áreas Especiais Aeroportuárias,outro assunto,other-open
+aerodromo-feijo,Zona de Proteção do Aeródromo Feijó - ZPA,outro assunto,other-open
+aih,AIH - Dados das Autorizações de Internação Hospitalar,outro assunto,cc-by-sa
+arquivo-de-acoes-eventos-dos-equipamentos-esportivo-de-grande-porte,resumo de acoes e eventos dos equipamentos esportivo de grande porte,outro assunto,other-open
+arrecadacao-icms-turismo,Arrecadação ICMS Turismo,outro assunto,cc-by-sa
+arrecadacao-iss-turismo,Arrecadação ISS Turismo,outro assunto,cc-by-sa
+atendimentos-2semestre-2022,Atendimentos-2º Semestre-2022,outro assunto,
+atividades-economicas-feiras-livres,Atividades Econômicas - Feiras Livres,outro assunto,
+audit-ds-1788124357,Audit Dataset,outro assunto,
+autos_ambientais_fiscalize,Autos de Infrações Ambientais lavrados pela Agência de Fiscalização de Fortaleza - AGEFIS,outro assunto,cc-nc
+balancetes-sim-2015,Balancetes (SIM) - 2015,outro assunto,cc-by
+bens,Relatório sintético dos bens móveis  da PMF,outro assunto,
+bens-tombados-poligonais-de-entorno,Bens Tombados - Poligonais de Entorno,outro assunto,cc-nc
+bens_tombados,Bens Tombados,outro assunto,cc-by-sa
+bilhetagem_01_2014,Bilhetagem Janeiro 2014,outro assunto,cc-by-sa
+bilhetagem_02_2014,Bilhetagem Fevereiro 2014,outro assunto,cc-by-sa
+bilhetagem_03_2014,Bilhetagem Março 2014,outro assunto,cc-by-sa
+bilhetagem_04_2014,Bilhetagem Abril 2014,outro assunto,cc-by-sa
+bilhetagem_05_2014,Bilhetagem Maio 2014,outro assunto,cc-by-sa
+bilhetagem_06_2014,Bilhetagem Junho 2014,outro assunto,cc-by-sa
+binarios,Binários,outro assunto,
+bolsas-citilab-2023,Bolsas Concedidas pelo CITILAB - 2023,outro assunto,cc-nc
+buscaativa,Relatório de busca ativa das crianças órfãs,outro assunto,uk-ogl
+caminhos-da-escola,Caminhos da Escola,outro assunto,
+capacitacoes-amsec,Capacitações da Academia de Segurança Cidadã (AMSEC),outro assunto,cc-by
+capacitacoes-gabpref,Capacitações GABPREF,outro assunto,cc-by
+cardapio-alimentacao-escolar,Recursos e Serviços Escolares no contexto da Alimentação Escolar,outro assunto,
+ce,Cursos de Extensão,outro assunto,other-open
+censo-educacao-superior,Censo da Educação Superior,outro assunto,cc-by
+censo-escolar-2017-sme,Censo Escolar 2017 - Secretaria Municipal da Educação de Fortaleza,outro assunto,cc-by
+censo-escolar-2018-sme,Censo Escolar 2018 - Secretaria Municipal da Educação de Fortaleza,outro assunto,cc-by
+censo-escolar-2019-sme,Censo Escolar 2019 - Secretaria Municipal da Educação de Fortaleza,outro assunto,cc-by
+censo-escolar-2020-sme,Censo Escolar 2020 - Secretaria Municipal da Educação de Fortaleza,outro assunto,cc-by
+censo-escolar-2021-sme,Censo Escolar 2021 - Secretaria Municipal da Educação de Fortaleza,outro assunto,cc-by
+cespi,Cronograma de Reuniões do GTI,outro assunto,cc-zero
+cgivfor,Centro de Gestão Integrada de Videomonitoramento de Fortaleza (CGIVFOR),outro assunto,cc-by
+chamadas_policia,Chamadas da Polícia,outro assunto,cc-by-sa
+cidade_com_futuro,Relatório sobre a auditoria independente do Programa Fortaleza Cidade com Futuro,outro assunto,cc-by
+clfor,Resultados de Licitações da PMF - Agosto/2023,outro assunto,cc-by-sa
+cli,Cursos de Idiomas,outro assunto,other-open
+coleta-domiciliar-fortaleza,Coleta Domiciliar,outro assunto,gfdl
+coleta-domiciliar-residuos-solidosfortaleza,Coleta Domiciliar de Resíduos Sólidos de Fortaleza,outro assunto,other-open
+coleta-especial-urbana-residuos-solidos-fortaleza,Coleta Especial Urbana de Resíduos Sólidos de Fortaleza,outro assunto,other-pd
+concessaoaposentadoria2semestre2023,Relatório Quantitativo de Concessão de Aposentadoria,outro assunto,
+concessaodeaposentadoria1semestre2024,Relatório Quantitativo de Concessão de Aposentadoria - Janeiro a Junho de 2024,outro assunto,
+concursoseselecoes,Concursos e Seleções,outro assunto,other-open
+contrato_001_2016_isgh,Contrato de Gestão 001/2016 (Instituto de Saúde e Gestão Hospitalar - ISGH),outro assunto,
+contrato_002_2016_flbm,Contrato de Gestão 002/2016 (Fundação Leandro Bezerra de Menezes - FLBM),outro assunto,
+contrato_002_2017_isgh,Contrato de Gestão 002/2017 (Instituto de Saúde e Gestão Hospitalar - ISGH),outro assunto,
+contrato_de_gestao_001_viva_rio,Contrato de Gestão 001/2024 VIVA RIO,outro assunto,odc-odbl
+contrato_de_gestao_002_2024_ideas,Contrato de Gestão 002/2024 IDEAS,outro assunto,
+controle-municipal-2015,Controle do Patrimônio Municipal (SIM) - 2015,outro assunto,cc-by
+credenciadospessoajuridica,Relação dos Credenciados - Pessoa Jurídica - 2024,outro assunto,
+cultura-esporte-e-lazer-areninhas,Cultura Esporte e Lazer - Areninhas,outro assunto,
+cursos,Cursos realizados pelos Servidores da Secretaria Municipal de Governo - SEGOV em 2022,outro assunto,cc-by
+cursos2023,Cursos realizados pelos colaboradores da Secretaria Municipal de Governo - SEGOV em 2023,outro assunto,cc-by
+dado-simeuexisto-2023,"Dados Sim, Eu Existo Compilado 2023",outro assunto,
+dados-entrega-legal,Dados do entrega legal - compilado 2023,outro assunto,
+dados-entrega-legal-semestre2,Dados Entrega Legal - 2º semestre,outro assunto,
+dados-pontedeencontro,Dados Ponte de Encontro Compilado 2023,outro assunto,
+dados-programa-rede-aquarela-2023,DADOS DO PROGRAMA REDE AQUARELA 2023 - 1º SEMESTRE,outro assunto,
+dados_abertos_iptu_cadastro_fiscal,Imposto Predial e Territorial Urbano (IPTU),outro assunto,cc-by
+dados_abertos_itbi_transacoes_imobiliarias,Imposto sobre Transmissão de Bens Imóveis (ITBI),outro assunto,cc-by
+dados_acoes_coordenadoria_juventude_2015,Dados e Ações da Coordenadoria da Juventude Ref. 2015,outro assunto,cc-by-sa
+dados_gerais_eventos_publicos_equipamentos_grande_porte,Dados Gerais Dos Eventos Públicos Nos Equipamentos De Grande Porte,outro assunto,
+dados_mobilidade_onibus_2015_gps_paradas_validacao,"Dados de Mobilidade de Ônibus-11/03/2015 (GPS, paradas, validação)",outro assunto,cc-by-sa
+dadosnov2023,Resultado das Licitações da Prefeitura de Fortaleza  - NOV-2023,outro assunto,cc-by-sa
+demandas_fiscalize,Demandas de Fiscalização Cadastradas no Sistema Fiscalize,outro assunto,cc-nc
+desconto-influencia-transp,Desconto para Áreas de Influência de Pontos de Transporte (Lei Nº 0333/2022),outro assunto,other-open
+desenvolvimento_humano_bairro,"Desenvolvimento Humano, por Bairro de Fortaleza",outro assunto,cc-by-sa
+diarias-servidores-gabvice-2022,Informações de Diárias dos Servidores do GABVICE - 2022,outro assunto,odc-pddl
+distritos-fiscais-fortalelza,Distritos Fiscais de Fortaleza,outro assunto,cc-by
+doc-comp-despesas-2015,Documentação Comprobatória de Despesas - 2015,outro assunto,cc-by
+doc-comp-receitas-2015,Documentação Comprobatória de Receitas - 2015,outro assunto,cc-by
+doc-controle-sim-2015,Documentação de Controle SIM - 2015,outro assunto,cc-by
+educacao-distritos-de-educacao,Educação - Distritos de Educação,outro assunto,
+educacao-parque-escolar-estadual,Educação - Parque Escolar Estadual,outro assunto,
+efetivo-guarda-municipal,Efetivo Ativo da Guarda Municipal de Fortaleza (GMF),outro assunto,cc-by
+empreendedores-pes,Empreendedores PES,outro assunto,cc-by
+empresas-iss-fortaleza,Total de Empresas Contribuintes e Valores de ISS por Bairro,outro assunto,cc-by
+empresas_onibus,Empresas de Ônibus de Fortaleza,outro assunto,cc-by-sa
+empresas_onibus_02_2015,Empresas de Ônibus - 02/2015,outro assunto,cc-by-sa
+ens-superior-fortaleza,Ensino Superior em Fortaleza,outro assunto,cc-by
+equipamento-esportivo-das-areninha,Equipamentos Esportivos - Areninhas,outro assunto,
+equipamento-esportivo-de-grande-porte,Equipamentos Esportivos De grande porte,outro assunto,other-open
+equipamento-esportivosdas-areninhas,Equipamentos Espotivos- Areninhas,outro assunto,other-open
+equipamentos-esportivo-de-grande-porte,EQUIPAMENTOS ESPORTIVOS DE GRANDE PORTE,outro assunto,notspecified
+equipamentos-esportivos-areninha,EQUIPAMENTOS ESPORTIVOS - ARENINHAS,outro assunto,other-open
+equipamentos-esportivos-de-grandes-portes,Equipamento Esportivo de grande porte,outro assunto,other-open
+equipamentos_culturais_municipais,EQUIPAMENTOS CULTURAIS DA PREFEITURA DE FORTALEZA,outro assunto,
+escoladegoverno,Escola de Governo,outro assunto,other-open
+escolarizacao-2007-2014,Taxa de Escolarização (2007/2014) - Rede Municipal,outro assunto,cc-by
+especificacao-geral-feed-transito-gtfs-010-2025,Especificação Geral sobre Feeds de Transporte Público (GTFS),outro assunto,other-open
+estacionamentos-de-bicicleta,Estacionamentos_de_bicicleta,outro assunto,
+estacionamentos-rotativos-em-fortaleza-zonaazul,Estacionamentos Rotativos em Fortaleza (Zona Azul),outro assunto,
+estacoes-bicicletar,Estações Bicicletar,outro assunto,
+estatistica-de-atendimento-areninhas,ESTATÍSTICA DE ATENDIMENTO - ARENINHAS,outro assunto,other-open
+estoque-empregos-fortaleza,Estoque de Empregos e Vínculos Empregatícios nos Bairros de Fortaleza,outro assunto,cc-by
+estrutura,Estrutura organizacional PMF,outro assunto,
+estrutura-pmf,Estrutura Organizacional PMF,outro assunto,cc-nc
+execipem062023,Execução Ipem 06/2023,outro assunto,
+execipem072023,Execução IPEM 07/2023,outro assunto,
+execucaoipem012023,Execução Ipem 01/2023,outro assunto,
+execucaoipem022023,Execução Ipem 02/2023,outro assunto,
+execucaoipem042023,Execução Ipem 04/2023,outro assunto,
+execucaoipem052023,Execução Ipem 05/2023,outro assunto,
+execucaoipem082023,Execução Ipem 08/2023,outro assunto,
+execucaoipemmar2023,Execução Ipem 03/2023,outro assunto,
+faixa-em-x,Faixa em X,outro assunto,
+fiscalizacao-eletronica,Fiscalização Eletrônica,outro assunto,
+fracao-do-lote,Fração do Lote,outro assunto,other-open
+frota_onibus_fortaleza_02_2015,Frota de Ônibus Fortaleza - 02/2015,outro assunto,cc-by-sa
+frota_onibus_fortaleza_04_2015,Frota de Ônibus Fortaleza - 04/2015,outro assunto,cc-by-sa
+frota_onibus_fortaleza_06_2014,Frota de Ônibus Fortaleza - 06/2014,outro assunto,cc-by-sa
+fundamentadas-atendidas-2022,Reclamações Fundamentadas Atendidas-2022,outro assunto,
+fundamentadas-nao-atendidas-2022,Reclamações Fundamentadas Não Atendidas-2022,outro assunto,
+fundema,Investimentos Fundema,outro assunto,
+gti,LISTA DE PRESENÇA DA REUNIÃO DE FEVEREIRO - GTI 2023,outro assunto,uk-ogl
+gtiabril,LISTA DE PRESENÇA DA REUNIÃO DE ABRIL - GTI 2023,outro assunto,uk-ogl
+gtijulho,LISTA DE PRESENÇA DA REUNIÃO DE JULHO - GTI 2023,outro assunto,uk-ogl
+gtijunho,LISTA DE PRESENÇA DA REUNIÃO DE JUNHO - GTI 2023,outro assunto,uk-ogl
+gtimaio,LISTA DE PRESENÇA DA REUNIÃO DE MAIO - GTI 2023,outro assunto,uk-ogl
+gtimarco,LISTA DE PRESENÇA DA REUNIÃO DE MARÇO - GTI 2023,outro assunto,uk-ogl
+horario-func-comercio,Horário de Funcionamento do Comércio Varejista e Atacadista (Lei Nº 10.635/2017),outro assunto,other-open
+icab-atualizacao,Índice ICAB Atualização,outro assunto,cc-by
+idconselho-2016,IDCONSELHO 2016,outro assunto,
+idconselho-2019,IDCONSELHO 2019,outro assunto,
+idconselho-2020,IDCONSELHO 2020,outro assunto,
+idconselho-2021,IDCONSELHO 2021,outro assunto,
+idcras-2016,IDCRAS 2016,outro assunto,
+idcras-2018resultado,IDCRAS 2018,outro assunto,
+idcras-2019,IDCRAS 2019,outro assunto,
+idcras-2020,IDCRAS 2020,outro assunto,
+idcras-2021,IDCRAS 2021,outro assunto,
+idcras-2022,IDCRAS 2022,outro assunto,
+idcras_2017,IDCRAS 2017,outro assunto,
+idcreas-2016,IDCREAS 2016,outro assunto,
+idcreas-2017,IDCREAS 2017,outro assunto,
+idcreas-2018,IDCREAS 2018,outro assunto,
+idcreas-2019,IDCREAS 2019,outro assunto,
+idcreas-2021,IDCREAS 2021,outro assunto,
+idcreas_2020,IDCREAS 2020,outro assunto,
+indicador-desempenho-previne-brasil,Indicadores de Desempenho do Programa Previne Brasil,outro assunto,cc-by-sa
+indicador-sintetico-previne-brasil,Indicador Sintético Final do Programa Previne Brasil,outro assunto,cc-by-sa
+indicadores-2024,INDICADORES IJF 2024,outro assunto,cc-nc
+indicadores-cidades-inteligentes-teleco,Indicadores de Cidades Inteligentes - TELECO,outro assunto,cc-nc
+indicadores-ijf-2022,Indicadores IJF 2022,outro assunto,cc-nc
+indicadores-ijf-2023,Indicadores IJF 2023,outro assunto,cc-nc
+indicadores-ponderacao-fortaleza,Indicadores Educacionais das Áreas de Ponderação de Fortaleza,outro assunto,cc-by
+indicadores_producao_uaps_2023,Indicadores de Produção das UAPS - 2023,outro assunto,
+info-basica-sim-2014,Informações Básicas (SIM) - 2014,outro assunto,cc-by
+informacoes-cadastrais-hospitais,Informações cadastrais dos Hospitais,outro assunto,
+informacoes-cadastrais-uaps,Informações cadastrais das UAPS,outro assunto,
+informacoes_rotas_onibus_03_2015,Informações de Rotas de Ônibus - Ref. 03/2015,outro assunto,cc-by-sa
+inscricoes-juventude-digital-2023,Inscrições Juventude Digital - 2023,outro assunto,cc-nc
+ipm_previfor_aposentadorias_pensoes_2013_2014,IPM - Previdência dos servidores municipais (Previfor),outro assunto,cc-by-sa
+ldo,Lei de Diretrizes Orçamentárias - LDO,outro assunto,cc-nc
+licitacoes,Resultados de Licitações da PMF - janeiro a maio de 2023,outro assunto,cc-by-sa
+licitacoes-tic,Licitações Corporativas de TIC,outro assunto,cc-nc
+limpeza-publica-coleta-domiciliar-por-turnos,Limpeza Pública - Coleta Domiciliar por Turnos,outro assunto,
+limpeza-publica-limpeza-de-lagoas,Limpeza Pública - Limpeza de Lagoas,outro assunto,
+limpeza-publica-lixeiras-subterraneas,Limpeza Pública - Lixeiras Subterrâneas,outro assunto,
+limpeza-publica-pontos-de-coleta-domiciliar,Limpeza Pública - Pontos de Coleta Domiciliar,outro assunto,
+limpeza-publica-trechos-de-dificil-acesso,Limpeza Pública - Trechos de Difícil Acesso,outro assunto,
+linhas_onibus_03_2015,Linhas de Ônibus - Ref. 03/2015,outro assunto,cc-by-sa
+linhas_onibus_2012,Linhas de Ônibus - 2012,outro assunto,cc-by-sa
+linhas_onibus_2013,Linhas de Ônibus - 2013,outro assunto,cc-by-sa
+linhas_onibus_2014,Linhas de Ônibus - 2014,outro assunto,cc-by-sa
+linhas_onibus_fortaleza,Linhas de Ônibus de Fortaleza,outro assunto,cc-by-sa
+linhas_onibus_janeiro_marco_2015,Linhas de Ônibus - Janeiro a Março/2015,outro assunto,cc-by-sa
+lista,LISTA DE PRESENÇA DA REUNIÃO DE JANEIRO - GTI 2023,outro assunto,uk-ogl
+lista-de-medicamentos,Lista de Medicamentos,outro assunto,cc-by-sa
+listagem_areninhas,Relatório de Areninhas Grandes e Minis,outro assunto,cc-by-sa
+loa2023-vol1,Lei Orçamentária Anual 2023_Volume1,outro assunto,cc-nc
+logradouros-fortaleza,Trechos de Logradouro de Fortaleza,outro assunto,cc-by
+macrozoneamento,Macrozoneamento,outro assunto,other-open
+mapa-horario-rotas-onibus-etufor,Mapa de horários e rotas de onibus,outro assunto,other-nc
+mapa-paradas-onibus-fortaleza-outubro-2025,Mapa de Paradas de Onibus,outro assunto,other-nc
+mapa-terminiais-onibus-fortaleza,Mapa de Terminais de Onibus,outro assunto,other-closed
+mappfor-acao-relevante-cidadania-e-direitos-humanos,MAPPFOR - Ação relevante - Cidadania e Direitos Humanos,outro assunto,cc-nc
+mappfor-acao-relevante-ciencia-tecnologia-e-inovacao,MAPPFOR - Ação relevante - Ciência Tecnologia e Inovação,outro assunto,cc-nc
+mappfor-acao-relevante-crianca-e-adolescente,MAPPFOR - Ação relevante - Criança e Adolescente,outro assunto,cc-nc
+mappfor-acao-relevante-desenvolvimento-economico,MAPPFOR - Ação relevante - Desenvolvimento Econômico,outro assunto,cc-nc
+mappfor-acao-relevante-educacao,MAPPFOR - Ação relevante - Educação,outro assunto,cc-nc
+mappfor-acao-relevante-esporte-e-lazer,MAPPFOR - Ação relevante - Esporte e Lazer,outro assunto,cc-nc
+mappfor-acao-relevante-governo-e-sociedade,MAPPFOR - Ação relevante - Governo e Sociedade,outro assunto,cc-nc
+mappfor-acao-relevante-juventude,MAPPFOR - Ação relevante - Juventude,outro assunto,cc-nc
+mappfor-acao-relevante-mobilidade,MAPPFOR - Ação relevante - Mobilidade,outro assunto,cc-nc
+mappfor-acao-relevante-qualificacao-profissional,MAPPFOR - Ação relevante - Qualificação Profissional,outro assunto,cc-nc
+mappfor-acao-relevante-seguranca-cidada,MAPPFOR - Ação relevante - Segurança Cidadã,outro assunto,cc-nc
+mappfor-acao-relevante-turismo,MAPPFOR - Ação relevante - Turismo,outro assunto,cc-nc
+mappfor-obra-crianca-e-adolescente,MAPPFOR - Obra - Criança e Adolescente,outro assunto,cc-nc
+mappfor-obra-cultura,MAPPFOR - Obra - Cultura,outro assunto,cc-nc
+mappfor-obra-desenvolvimento-economico,MAPPFOR - Obra - Desenvolvimento Econômico,outro assunto,cc-nc
+mappfor-obra-educacao,MAPPFOR - Obra - Educação,outro assunto,cc-nc
+mappfor-obra-esporte-e-lazer,MAPPFOR - Obra - Esporte e Lazer,outro assunto,cc-nc
+mappfor-obra-governo-e-sociedade,MAPPFOR - Obra - Governo e Sociedade,outro assunto,cc-nc
+mappfor-obra-juventude,MAPPFOR - Obra - Juventude,outro assunto,cc-nc
+mappfor-obra-mobilidade,MAPPFOR - Obra - Mobilidade,outro assunto,cc-nc
+mappfor-obra-seguranca-cidada,MAPPFOR - Obra - Segurança Cidadã,outro assunto,cc-nc
+mappfor-obra-turismo,MAPPFOR - Obra - Turismo,outro assunto,cc-nc
+mappfor-obra-urbanismo-e-meio-ambiente,MAPPFOR - Obra - Urbanismo e Meio Ambiente,outro assunto,cc-nc
+matricula-2015,Matrícula Escolar 2015,outro assunto,cc-by
+matricula-na-rede-municipal,Base de Dados de Unidades Escolares e Alunos da Rede Municipal de Fortaleza,outro assunto,
+meio-ambiente-canais,Meio Ambiente - Canais,outro assunto,cc-by
+meio_ambiente_canais,Meio Ambiente – Canais,outro assunto,cc-by
+mobilidade-urbana-bicicletas-integradas,Mobilidade Urbana - Bicicletas Integradas,outro assunto,
+mobilidade-urbana-estacoes-bicicletar-mini,Mobilidade Urbana - Estações Bicicletar - Mini,outro assunto,
+mobilidade-urbana-estacoes-bicicletar-prefeitura,Mobilidade Urbana - Estações Bicicletar - Prefeitura,outro assunto,
+mobilidade-urbana-estacoes-bicicletar-unimed,Mobilidade Urbana - Estações Bicicletar - UNIMED,outro assunto,
+mobilidade-urbana-estacoes-de-carros-eletricos-compartilhados-vamo,Mobilidade Urbana - Estações de Carros Elétricos Compartilhados - VAMO,outro assunto,
+mobilidade-urbana-faixas-exclusivas-para-brt,Mobilidade Urbana - Faixas Exclusivas para BRT,outro assunto,
+mobilidade-urbana-terminais-de-onibus,Mobilidade Urbana - Terminais de Ônibus,outro assunto,
+movimentacao-aeroportuaria,Movimentação Aeroportuária,outro assunto,cc-by-sa
+movimentacao-rodoviaria,Movimentação Rodoviária,outro assunto,cc-by-sa
+nucleo_insalubridade,Núcleo de Insalubridade,outro assunto,cc-by-sa
+nucleos-comed,Localização Núcleos de Mediação de Conflitos da SESEC,outro assunto,cc-nc
+obitos-transito,Número de Óbitos por Acidentes de Trânsito em Fortaleza,outro assunto,cc-by-sa
+obras-ou-servicos-2015,Obras Municipais ou Serviços de Engenharia - 2015,outro assunto,cc-by
+ocorrencias-copdc,Ocorrências registradas pela Coordenadoria de Proteção e Defesa Civil (COPDC),outro assunto,cc-by
+ocorrencias2021afev2024,Ocorrências da Guarda Municipal de Fortaleza – período 2021 a fevereiro de 2024,outro assunto,gfdl
+ooau,Outorga Onerosa de Alteração de Uso - OOAU,outro assunto,other-open
+orcamento-sim-2014,Orçamento Municipal (SIM) - 2014,outro assunto,cc-by
+orla,Gestão da Orla,outro assunto,other-open
+ouc,Operações Urbanas Consorciadas - OUC,outro assunto,other-open
+outros-docs-sim-2015,Outros Tipos de Documentos SIM - 2015,outro assunto,cc-by
+ouvidoria-acfor,Relatório da Ouvidoria da ACFOR,outro assunto,other-open
+ouvidoria_ipm,Ouvidoria do IPM,outro assunto,cc-by-sa
+paradas_onibus_03_2015,Paradas de Ônibus - Ref. 03/2015,outro assunto,cc-by-sa
+parapes,Parapes,outro assunto,
+parcela_pagas_maio_2024,PARCELAS PAGAS - MAIO - 2024,outro assunto,
+parcelas-pagas-agosto-2023,PARCELAS PAGAS - AGOSTO - 2023,outro assunto,
+parcelas-pagas-fmas-abril-2023,PARCELAS PAGAS - ABRIL - 2023,outro assunto,
+parcelas-pagas-fmas-fevereiro-2023,PARCELAS PAGAS - FEVEREIRO - 2023,outro assunto,
+parcelas-pagas-janeiro-2023,PARCELAS PAGAS - JANEIRO - 2023,outro assunto,
+parcelas-pagas-julho-2023,PARCELAS PAGAS - JULHO - 2023,outro assunto,
+parcelas-pagas-junho-2023,PARCELAS PAGAS - JUNHO - 2023,outro assunto,
+parcelas-pagas-maio-2023,PARCELAS PAGAS  MAIO  2023,outro assunto,
+parcelas-pagas-marco-2023,PARCELAS PAGAS - MARÇO - 2023,outro assunto,
+parcelas_pagas_abril_2024,PARCELAS PAGAS - ABRL - 2024,outro assunto,
+parcelas_pagas_feve_2024,PARCELAS PAGAS - FEVEREIRO - 2024,outro assunto,
+parcelas_pagas_jan_2024,PARCELAS PAGAS - JANEIRO - 2024,outro assunto,
+parcelas_pagas_jul_2024,PARCELAS PAGAS - JULHO - 2024,outro assunto,
+parcelas_pagas_jun_2024,PARCELAS PAGAS - JUNHO - 2024,outro assunto,
+parcelas_pagas_mar_2024,PARCELAS PAGAS - MARÇO - 2024,outro assunto,
+parcelaspagas-novembro-2023,PARCELAS PAGAS - NOVEMBRO - 2023,outro assunto,
+parcelaspagas-outubro-2023,PARCELAS PAGAS - OUTUBRO - 2023,outro assunto,
+parcelaspagas_dezembro-2023,PARCELAS PAGAS DEZEMBRO 2023,outro assunto,
+parcelaspagas_setembro_2023,PARCELAS PAGAS - SETEMBRO - 2023,outro assunto,
+parcerias-e-informacoes-contratuais-atleta-cidadao,PARCERIAS E INFORMAÇÕES CONTRATUAIS - ATLETA CIDADÃO,outro assunto,other-open
+parcerias-e-informacoes-contratuais-atleta-cidadao-lutas,PARCERIAS E INFORMAÇÕES CONTRATUAIS  - ATLETA CIDADÃO LUTAS,outro assunto,other-open
+parcerias-e-informacoes-contratuais-esporte-sem-limites,PARCERIAS E INFORMAÇÕES CONTRATUAIS - ESPORTE SEM LIMITES,outro assunto,other-open
+parcerias-e-informacoes-contratuais-projeto-copa-arena,PARCERIAS E INFORMAÇÕES CONTRATUAIS - PROJETO COPA ARENA,outro assunto,other-open
+parcerias_informacoes_contratuais_vigente,PARCERIAS E TERMOS VIGENTES,outro assunto,
+passagens,Passagens dos Servidores da Prefeitura Municipal de Fortaleza do ano 2022,outro assunto,cc-by
+passagens_e_diarias_2023,Passagens e diárias em viagens de servidores da Prefeitura Municipal de Fortaleza em 2023,outro assunto,cc-by
+patinetes,Patinetes Elétricos,outro assunto,
+patrimonio-pmf,Relatório sintético dos bens móveis da PMF,outro assunto,cc-nc
+pbzph,Plano Básico de Zona de Proteção de Helipontos  - PBZPH,outro assunto,other-open
+pcasepog,Plano de Contratação Anual - SEPOG - 18101,outro assunto,cc-nc
+pda-acfor,PDA ACFOR,outro assunto,cc-nc
+pda-agefis,PDA AGEFIS,outro assunto,gfdl
+pda-amc,PDA AMC,outro assunto,gfdl
+pda-cespi,PDA CESPI,outro assunto,odc-odbl
+pda-cgm,PDA CGM,outro assunto,cc-nc
+pda-citinova,PDA CITINOVA,outro assunto,cc-nc
+pda-clfor,PDA CLFOR,outro assunto,cc-by
+pda-clfor_082023,Resultados de Licitações da PMF - Junho a Julho/2023,outro assunto,cc-by-sa
+pda-coepa,PDA COEPA,outro assunto,other-open
+pda-coesd,PDA COESD,outro assunto,cc-nc
+pda-etufor,PDA ETUFOR,outro assunto,cc-nc
+pda-funci,PDA FUNCI,outro assunto,cc-nc
+pda-gabpref,PDA GABPREF,outro assunto,cc-nc
+pda-gabvice,PDA GABVICE,outro assunto,odc-pddl
+pda-gmf,PDA GMF,outro assunto,cc-nc
+pda-habitafor,PDA HABITAFOR,outro assunto,cc-nc
+pda-ijf,PDA IJF,outro assunto,cc-nc
+pda-imparh,PDA IMPARH,outro assunto,cc-nc
+pda-ipem,PDA IPEM,outro assunto,odc-odbl
+pda-iplanfor,PDA IPLANFOR,outro assunto,cc-nc
+pda-ipm,PDA IPM,outro assunto,other-open
+pda-pgm,PDA PGM,outro assunto,cc-nc
+pda-procon,PDA PROCON,outro assunto,
+pda-procon-2025-2027,PDA PROCON 2025/2027,outro assunto,other-pd
+pda-scsp,PDA SCSP,outro assunto,odc-odbl
+pda-sde,PDA SDE,outro assunto,odc-pddl
+pda-sdhds,PDA SDHDS,outro assunto,
+pda-secel,PDA SECEL,outro assunto,cc-nc
+pda-secultfor,PDA SECULTFOR,outro assunto,cc-nc
+pda-sefin,PDA SEFIN,outro assunto,cc-nc
+pda-seger,PDA SEGER,outro assunto,cc-nc
+pda-segov,PDA SEGOV,outro assunto,cc-nc
+pda-seinf,PDA SEINF,outro assunto,cc-nc
+pda-sejuv,PDA SEJUV,outro assunto,cc-nc
+pda-sepog,PDA SEPOG,outro assunto,cc-nc
+pda-sesec,PDA SESEC,outro assunto,cc-nc
+pda-setfor,PDA SETFOR,outro assunto,cc-nc
+pda-seuma,PDA SEUMA,outro assunto,other-open
+pda-sme,PDA SME,outro assunto,cc-nc
+pda-sms,PDA SMS,outro assunto,cc-nc
+pda-urbfor,PDA URBFOR,outro assunto,cc-by-sa
+ped-capitais-nordeste-2017-2020,Rank de Pesquisa e Desenvolvimento nas Capitais do Nordeste 2017 a 2020,outro assunto,cc-by
+pensaopormorte20232,Relatório Quantitativo de Concessão de Pensão por Morte 2023,outro assunto,
+pensaopormorte20241,Relatório Quantitativo de Concessão de Pensão por Morte - Janeiro a Junho de 2024,outro assunto,
+pentestread2026,Pentest Read 2026,outro assunto,
+perfil-dos-profissionais-da-sme,Perfil dos Profissionais da Secretaria Municipal da Educação (SME),outro assunto,
+pericia_medica,IPM - Perícia Médica,outro assunto,cc-by-sa
+pgv,Programa Gente de Valor,outro assunto,other-open
+phipem062023,Processos Homologados 06/2023,outro assunto,
+phipem072023,Processos Homologados 07/2023,outro assunto,
+pirf-zeis-bom-jardim-lotes-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Lotes - ZEIS Bom Jardim,outro assunto,
+pirf-zeis-bom-jardim-prop-saneamento-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Prop. Saneamento - ZEIS Bom Jardim,outro assunto,
+pirf-zeis-bom-jardim-prop-vias-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Prop. Vias - ZEIS Bom Jardim,outro assunto,
+pirf-zeis-bom-jardim-uso-do-solo-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Uso do Solo- ZEIS Bom Jardim,outro assunto,
+pirf-zeis-dionisio-torres-lotes-zeis-dionisio-torres,PIRF ZEIS Dionísio Torres - Lotes - ZEIS Dionísio Torres,outro assunto,
+pirf-zeis-lagamar-edificacoes-diagnostico-zeis-lagamar,PIRF ZEIS Lagamar - Edificações Diagnóstico - Zeis Lagamar,outro assunto,
+pirf-zeis-lagamar-equipamentos-propostos-zeis-lagamar,PIRF ZEIS Lagamar - Equipamentos Propostos - Zeis Lagamar,outro assunto,
+pirf-zeis-lagamar-lotes-zeis-lagamar,PIRF ZEIS Lagamar - Lotes - Zeis Lagamar,outro assunto,
+pirf-zeis-lagamar-plataformas-flutuantes-zeis-lagamar,PIRF ZEIS Lagamar - Plataformas Flutuantes - Zeis Lagamar,outro assunto,
+pirf-zeis-lagamar-pontos-de-deficiencia-zeis-lagamar,PIRF ZEIS Lagamar - Pontos de Deficiência - Zeis Lagamar,outro assunto,
+pirf-zeis-lagamar-sistema-viario-zeis-lagamar,PIRF ZEIS Lagamar - Sistema Viário -  Zeis Lagamar,outro assunto,
+pirf-zeis-lagamar-vazios-zeis-lagamar,PIRF ZEIS Lagamar - Vazios - Zeis Lagamar,outro assunto,
+pirf-zeis-moura-brasil-abrang-cras-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Abrang. Cras - Zeis Moura Brasil,outro assunto,
+pirf-zeis-moura-brasil-abrang-escola-fund-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Abrang. Escola Fund. - Zeis Moura Brasil,outro assunto,
+pirf-zeis-moura-brasil-abrang-escola-infantil-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Abrang. Escola Infantil - Zeis Moura Brasil,outro assunto,
+pirf-zeis-moura-brasil-abrang-escola-tem-parcial-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Abrang. Escola Tem. Parcial - Zeis Moura Brasil,outro assunto,
+pirf-zeis-moura-brasil-abrang-escola-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Abrang. Escola - Zeis Moura Brasil,outro assunto,
+pirf-zeis-moura-brasil-lotes-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Lotes - Zeis Moura Brasil,outro assunto,
+pirf-zeis-mucuripe-equipamentos-propostos-zeis-mucuripe,PIRF ZEIS Mucuripe - Equipamentos Propostos - Zeis Mucuripe,outro assunto,
+pirf-zeis-mucuripe-his-tipo-b-zeis-mucuripe,PIRF ZEIS Mucuripe - HIS Tipo B - Zeis Mucuripe,outro assunto,
+pirf-zeis-mucuripe-his-tipo-c-zeis-mucuripe,PIRF ZEIS Mucuripe - HIS Tipo C - Zeis Mucuripe,outro assunto,
+pirf-zeis-mucuripe-quadras-zeis-mucuripe,PIRF ZEIS Mucuripe - Quadras - Zeis Mucuripe,outro assunto,
+pirf-zeis-mucuripe-remocoes-tipo-b-zeis-mucuripe,PIRF ZEIS Mucuripe - Remoções Tipo B - Zeis Mucuripe,outro assunto,
+pirf-zeis-mucuripe-remocoes-tipo-c-zeis-mucuripe,PIRF ZEIS Mucuripe - Remoções Tipo C - Zeis Mucuripe,outro assunto,
+pirf-zeis-mucuripe-sistema-viario-zeis-mucuripe,PIRF ZEIS Mucuripe - Sistema Viário -  Zeis Mucuripe,outro assunto,
+pirf-zeis-pici-area-de-risco-zeis-pici,PIRF ZEIS Pici - Área de Risco - Zeis Pici,outro assunto,
+pirf-zeis-pici-lotes-zeis-pici,PIRF ZEIS Pici - Lotes - Zeis Pici,outro assunto,
+pirf-zeis-pici-plan-urb-transito-zeis-pici,PIRF ZEIS Pici - Plan. Urb. Trânsito - Zeis Pici,outro assunto,
+pirf-zeis-pici-prop-equipamentos-zeis-pici,PIRF ZEIS Pici - Prop. Equipamentos - Zeis Pici,outro assunto,
+pirf-zeis-pici-prop-esgot-sanitario-zeis-pici,PIRF ZEIS Pici - Prop. Esgot. Sanitário - Zeis Pici,outro assunto,
+pirf-zeis-pici-terrenos-his-zeis-pici,PIRF ZEIS Pici - Terrenos HIS - Zeis Pici,outro assunto,
+pirf-zeis-pici-vazios-subutilizados-zeis-pici,PIRF ZEIS Pici - Vazios Subutilizados - Zeis Pici,outro assunto,
+pirf-zeis-pirambu-alargamento-zeis-pirambu,PIRF ZEIS Pirambu - Alargamento  - Zeis Pirambu,outro assunto,
+pirf-zeis-pirambu-equipamentos-propostos-zeis-pirambu,PIRF ZEIS Pirambu - Equipamentos Propostos - Zeis Pirambu,outro assunto,
+pirf-zeis-pirambu-lotes-zeis-pirambu,PIRF ZEIS Pirambu - Lotes - Zeis Pirambu,outro assunto,
+pirf-zeis-pirambu-vazios-prioritarios-zeis-pirambu,PIRF ZEIS Pirambu - Vazios Prioritários - Zeis Pirambu,outro assunto,
+pirf-zeis-poco-da-draga-fragilidade-ambiental-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Fragilidade Ambiental - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-largos-viarios-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Largos Viários - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-lotes-cenario-2-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Lotes Cenário 2  - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-lotes-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Lotes - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-prop-cacamba-de-lixo-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Prop. Caçamba de Lixo - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-prop-infraestrutura-viaria-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Prop. Infraestrutura Viária - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-prop-lotes-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Prop. Lotes - Zeis Poço da Draga,outro assunto,
+pirf-zeis-poco-da-draga-vazios-subutilizados-zeis-poco-da-draga,PIRF ZEIS Poço da Draga - Vazios Subutilizados - Zeis Poço da Draga,outro assunto,
+pirf-zeis-praia-do-futuro-equipamento-proposto-zeis-praia-do-futuro,PIRF ZEIS Praia do Futuro - Equipamento Proposto - Zeis Praia do Futuro,outro assunto,
+pirf-zeis-praia-do-futuro-lotes-zeis-praia-do-futuro,PIRF ZEIS Praia do Futuro - Lotes - Zeis Praia do Futuro,outro assunto,
+pirf-zeis-praia-do-futuro-quadras-zeis-praia-do-futuro,PIRF ZEIS Praia do Futuro - Quadras - Zeis Praia do Futuro,outro assunto,
+pirf-zeis-praia-do-futuro-sistema-viario-basico-zeis-praia-do-futuro,PIRF ZEIS Praia do Futuro - Sistema Viário Básico - Zeis Praia do Futuro,outro assunto,
+pirf-zeis-serviluz-diagnostico-lotes-zeis-serviluz,PIRF ZEIS Serviluz - Diagnóstico Lotes - Zeis Serviluz,outro assunto,
+pirf-zeis-serviluz-equipamentos-propostos-zeis-serviluz,PIRF ZEIS Serviluz - Equipamentos Propostos - Zeis Serviluz,outro assunto,
+pirf-zeis-serviluz-espacos-livres-zeis-serviluz,PIRF ZEIS Serviluz - Espaços Livres - Zeis Serviluz,outro assunto,
+pirf-zeis-serviluz-lotes-zeis-serviluz,PIRF ZEIS Serviluz - Lotes -  Zeis Serviluz,outro assunto,
+pirf-zeis-serviluz-quadras-zeis-serviluz,PIRF ZEIS Serviluz - Quadras - Zeis Serviluz,outro assunto,
+pirf-zeis-serviluz-sistema-viario-zeis-serviluz,PIRF ZEIS Serviluz - Sistema Viário - Zeis Serviluz,outro assunto,
+planila-de-funamentacao-legal-bolsa-esporte,Planilha de fundamentação legal bolsa esporte,outro assunto,other-open
+planila-fundamentacao-legal-atleta-cidadao-luta,Planilha de fundamentação legal Atleta Cidadão lutas,outro assunto,other-open
+planilha-administrativa-atleta-cidadao,Planilha Administrativa Projeto Atleta Cidadão,outro assunto,other-open
+planilha-administrativa-bolsa-esporte,Planilha Administrativa Bolsa Esporte,outro assunto,other-open
+planilha-administrativa-projeto-atleta-cidadao,PLANILHA ADMINISTRATIVA PROJETO ATLETA CIDADAO,outro assunto,other-open
+planilha-administrativa-projeto-atleta-cidadao-luta,Planilha Administrativa Projeto Atleta Cidadão Lutas,outro assunto,other-open
+planilha-administrativa-projeto-atleta-cidadao-lutas,PLANILHA ADMINISTRATIVA PROJETO ATLETA CIDADÃO LUTAS,outro assunto,other-open
+planilha-administrativa-projeto-viver,Planilha Administrativa projeto- viver + julho 2024,outro assunto,other-open
+planilha-administrativa-projetos-atletas-cidadao,Planilha  Administrativa Projeto Atleta Cidadão,outro assunto,other-open
+planilha-administrativas-projetos-atletas-cidadao-lutas,Planilha Administrativa Projeto Atleta Cidadão Lutas,outro assunto,other-open
+planilha-adminstrativa-projeto-viver-mais,Planilha Adminstrativa Projeto Viver + 2025,outro assunto,other-open
+planilha-de-funamentacao-projetos-viver-mais,Planilha de Fundamentação Legal- Projeto Viver + 2025,outro assunto,other-open
+planilha-de-fundamentacao-legal-atleta-cidadao,Planilha de Fundamentação legal projeto Atleta Cidadão,outro assunto,other-open
+planilha-de-fundamentacao-legal-atletas-cidadao-lutas,Planilha de Fundamentação Legal Atleta Cidadão Luta,outro assunto,other-open
+planilha-de-fundamentacao-legal-coparena,Planilha de fundamentação legal Coparena,outro assunto,other-open
+planilha-de-fundamentacao-legal-esportivo-sem-limite,Planilha de Fundamentação legal projeto Esportivo sem Limite,outro assunto,other-open
+planilha-de-fundamentacao-legal-esportivo-sem-limites,Planilha de Fundamentação Legal Esporte Sem Limites,outro assunto,other-open
+planilha-de-fundamentacao-legal-projeto-atleta-cidadao,PLANILHA DE FUNDAMENTAÇÃO LEGAL PROJETO ATLETA CIDADÃO,outro assunto,other-open
+planilha-de-fundamentacao-legal-projeto-esporte-sem-limites,PLANILHA DE FUNDAMENTAÇÃO LEGAL PROJETO ESPORTE SEM LIMITES,outro assunto,other-open
+planilha-de-fundamentacao-legal-viver-mais,Planilha de Fundamentação legal - projeto Viver + julho 2024,outro assunto,other-open
+planilha-fundamentacao-legal-atleta-cidadao-lutas,PLANILHA DE FUNDAMENTAÇÃO LEGAL ATLETA CIDADÃO LUTAS,outro assunto,other-open
+planilha-fundamentacao-legal-bolsa-esporte,PLANILHA FUNDAMENTAÇÃO LEGAL BOLSA ESPORTE,outro assunto,other-open
+planilha-projeto-esporte-sem-limites,PLANILHA ADMINISTRATIVA PROJETO ESPORTE SEM LIMITES,outro assunto,other-open
+planilha-projeto-esportivo-sem-limite,Planilha Administrativa projeto Esportivo sem Limite,outro assunto,other-open
+planilha-projetos-esportovos-sem-limites,Planilha Administrativa Projeto Esporte Sem Limite,outro assunto,other-open
+planilha_de_cursos_2024,Cursos realizados pelos colaboradores da Secretaria Municipal de Governo em 2024,outro assunto,cc-by
+planilhas-de-fundamentacao-legal-atleta-cidadao,Planilha de fundamentação legal projeto Atleta cidadão,outro assunto,other-open
+pontos-lixo-fortaleza,Pontos de Lixo Fortaleza,outro assunto,gfdl
+pontos_controle_onibus_fortaleza,Pontos de Controle de Ônibus de Fortaleza,outro assunto,cc-by-sa
+pontos_iluminacao_publica,Pontos de Iluminação Púbica,outro assunto,cc-by-sa
+ppa-pmf,Plano Plurianual – PPA,outro assunto,cc-nc
+ppmipem062023,Produtos Pré-medidos 06/2023,outro assunto,
+ppmipem072023,Produtos Pré-medidos 07/2023,outro assunto,
+ppmipem082023,Produtos Pré-medidos Ipem 08/2023,outro assunto,
+preamar,Linha de Preamar,outro assunto,other-open
+premedidos022023,Produtos Pré-medidos 02/2023,outro assunto,
+premedidosipem012023,Produtos Pré-Medidos 01/2023,outro assunto,
+premedidosipem042023,Produtos Pré-medidos 04/2023,outro assunto,
+premedidosipem052023,Produtos Pré-medidos 05/2023,outro assunto,
+premedidosmar2023,Produtos Pré-medidos 03/2023,outro assunto,
+processoshomoladosipem022023,Processos Homologados 02/2023,outro assunto,
+processoshomoladosipem032023,Processos Homologados 03/2023,outro assunto,
+processoshomoladosipem042023,Processos Homologados 04/2023,outro assunto,
+processoshomoladosipem052023,Processos Homologados 05/2023,outro assunto,
+processoshomologados082023,Processos Homologados Ipem 08/2023,outro assunto,
+programa_cidade_com_futuro_informe,Programa Fortaleza Cidade com Futuro - Informe de Missão,outro assunto,cc-by
+projeto_atleta_cidadao_lutas,Relatório Projeto Atleta Cidadão Lutas,outro assunto,
+projetos-labifor-2023,Projetos LABIFOR 2023,outro assunto,cc-nc
+pzpana-pinto-martins,Plano da Zona de Proteção e Auxílios Navegação Aérea do Aeroporto Internacional Pinto Martins - PZPANA.,outro assunto,other-open
+quadras-fiscais-fortaleza,Quadras Fiscais de Fortaleza,outro assunto,cc-by
+quadro-coordenadoria-protecao-defesa-civil,Quadro da Coordenadoria de Proteção e Defesa Civil (COPDC),outro assunto,cc-by
+quantitativo-eventos,"Quantitativo do efetivo empregado, período e local de realização dos principais eventos dos quais a Instituição participou, entre março de 2024 e outubro de 2025",outro assunto,gfdl
+recursos-servicos-escolares-transferencia-recursos-financeiros-pmde,Recursos e serviços escolares (Transferência de recursos financeiros para escolas),outro assunto,
+rede_atencao_cuidado_fortaleza,Rede de Atenção e Cuidado de Fortaleza,outro assunto,cc-by-sa
+rede_suas_cneas-2023,REDE SUAS - CNEAS 2023,outro assunto,
+rede_suas_cneas-2024,REDE SUAS - CNEAS 2024,outro assunto,
+redemundial,"Descritivo do projeto ""Rede Mundial Cidade das Crianças""",outro assunto,
+reginais-antigas,Regionais até 27/12/2019,outro assunto,other-open
+regionais-atuais,Regionais a partir de 27/12/2019,outro assunto,other-open
+relacao-equipamentos-saude,Equipamentos da Rede administrativa e Assistencial da SMS,outro assunto,cc-by-sa
+relacao_anonimizada_beneficiarios_cadunico,RELAÇÃO ANONIMIZADA DOS BENEFICIÁRIOS DO CADASTRO ÚNICO,outro assunto,
+relacao_descritiva_equipamentos_grande_porte,Relação  descritiva dos Equipamentos de Grande Porte,outro assunto,
+relacao_equipamentos_sdhds,"RELAÇÃO DAS UNIDADES, EQUIPAMENTOS E POSTOS DE ATENDIMENTO - SDHDS",outro assunto,
+relatorio-do-e-sic,Relatório e-sic,outro assunto,cc-nc
+relatorio-e-sic-2014,Relatório e-SIC 2014,outro assunto,odc-odbl
+relatorio-e-sic-2015,Relatório e-SIC 2015,outro assunto,odc-odbl
+relatorio-e-sic-2016,Relatório e-SIC 2016,outro assunto,odc-odbl
+relatorio-e-sic-2017,Relatório e-SIC 2017,outro assunto,odc-odbl
+relatorio-e-sic-2018,Relatório e-SIC 2018,outro assunto,odc-odbl
+relatorio-e-sic-2019,Relatório e-SIC 2019,outro assunto,odc-odbl
+relatorio-e-sic-2020,Relatório e-SIC 2020,outro assunto,odc-odbl
+relatorio-e-sic-2021,Relatório e-SIC 2021,outro assunto,odc-odbl
+relatorio-e-sic-2022,Relatório e-SIC 2022,outro assunto,
+relatorio-e-sic-2023,Relatório e-SIC 2023,outro assunto,odc-odbl
+relatorio-manifestacao-ouvidoria-2022,Relatório de Manifestações Ouvidoria Digita l 2022,outro assunto,cc-nc
+relatorio-manifestacao-tipo,RELATÓRIO DE MANIFESTAÇÕES POR TIPO 2023,outro assunto,
+relatorio-ouvidoria-digital-2020,Relatório de Manifestações Ouvidoria Digital 2020,outro assunto,odc-odbl
+relatorio-ouvidoria-digital-2021,Relatório de Manifestações Ouvidoria Digital 2021,outro assunto,odc-odbl
+relatorio-ouvidoria-digital-2022,Relatório de Manifestações Ouvidoria Digital 2022,outro assunto,odc-odbl
+relatorio-ouvidoria-digital-2023,Relatório de Manifestações Ouvidoria Digital 2023,outro assunto,odc-odbl
+relatorio_evento_coparena,Relatório Evento CopArena,outro assunto,
+relatorio_projeto_atleta_cidadao,Relatório Projeto Atleta Cidadão,outro assunto,
+relatorio_projeto_bolsa_esporte,Relatório Projeto Bolsa Esporte,outro assunto,
+relatorio_projeto_sem_limites,Relatório Projeto Sem Limites,outro assunto,
+relatorioesic,Relatórios de solicitações feitas à Guarda Municipal de Fortaleza através do Sistema de Informação ao Cidadão ( E- SIC),outro assunto,odc-odbl
+relatorioouvidoria1semestre2024,Relatório Quantitativo de Ouvidoria 2024,outro assunto,
+relatorioouvidoria2semestre2023,Relatório Quantitativo de Ouvidoria,outro assunto,
+renda-mensal-dez-anos,Renda Média Mensal de Pessoas de 10 Anos ou Mais,outro assunto,cc-by
+residuos-solidos-fortaleza,Resíduos Sólidos de Fortaleza,outro assunto,other-pd
+resultados,Resultado das Licitações da Prefeitura de Fortaleza  - Setembro e Outubro/2023,outro assunto,cc-by-sa
+resultados01_03_2025,Resultado das Licitações da Prefeitura de Fortaleza  - JAN A MAR/2025,outro assunto,cc-by-sa
+resultados032024,Resultado das Licitações da Prefeitura de Fortaleza  - MAR/2024,outro assunto,cc-by-sa
+resultados042024,Resultado das Licitações da Prefeitura de Fortaleza  - ABR/2024,outro assunto,cc-by-sa
+resultados04a082025,Resultado das Licitações da Prefeitura de Fortaleza  - ABR A AGO/2025,outro assunto,cc-by-sa
+resultados052024,Resultado das Licitações da Prefeitura de Fortaleza  - MAI/2024,outro assunto,cc-by-sa
+resultados07a12_2024,Resultado das Licitações da Prefeitura de Fortaleza  - JUN A DEZ/2024,outro assunto,cc-by-sa
+resultados09_12_2025,Resultado das Licitações da Prefeitura de Fortaleza  - SET a DEZ/2025,outro assunto,odc-odbl
+resultados122023,Resultado das Licitações da Prefeitura de Fortaleza  - DEZ/2023,outro assunto,cc-by-sa
+resultados2024,Resultado das Licitações da Prefeitura de Fortaleza  - FEV2024,outro assunto,
+resultados_01_a_05_2026,Resultado das Licitações da Prefeitura de Fortaleza  - JAN a MAI/2026,outro assunto,odc-odbl
+resultadosgerais,Resultado das Licitações da Prefeitura de Fortaleza  - JAN/2024,outro assunto,cc-by-sa
+resumo-de-acoes-e-eventos-dos-equipamentos-esportivos-de-grande-porte,Resumo de ações e eventos dos equipamentos esportivos de grande porte.,outro assunto,other-open
+revisao_pdpfor,Reunião com Núcleo Gestor de Revisão do PDPFOR,outro assunto,cc-by
+revisao_pdpfor_2023,Reunião com Núcleo Gestor de Revisão do PDPFOR - 2023,outro assunto,cc-by
+rotas-ciclofaixa-de-lazer,Rotas_Ciclofaixa_de_Lazer,outro assunto,
+saldo-emprego-turismo,Saldo de Emprego Turismo,outro assunto,cc-by-sa
+saldo_contas_abri_2024,SALDO DAS CONTAS - ABRIL - 2024,outro assunto,
+saldo_contas_fev_2024,SALDO DAS CONTAS - FEVEREIRO - 2024,outro assunto,
+saldo_contas_jan_2024,SALDO DAS CONTAS - JANEIRO - 2024,outro assunto,
+saldo_contas_jul_2024,SALDO DAS CONTAS - JULHO - 2024,outro assunto,
+saldo_contas_jun_2024,SALDO DAS CONTAS - JUNHO - 2024,outro assunto,
+saldo_contas_maio_2024,SALDO DAS CONTAS - MAIO - 2024,outro assunto,
+saldo_contas_mar_2024,SALDO DAS CONTAS - MARÇO - 2024,outro assunto,
+saldodascontas-abril-2023,SALDO DAS CONTAS - ABRIL - 2023,outro assunto,
+saldodascontas-agosto-2023,SALDO DAS CONTAS - AGOSTO - 2023,outro assunto,
+saldodascontas-dezembro-2023,SALDO DAS CONTAS DEZEMBRO 2023,outro assunto,
+saldodascontas-fev-2023,SALDO DAS CONTAS - FEVEREIRO - 2023,outro assunto,
+saldodascontas-janeiro-2023,SALDO DAS CONTAS - JANEIRO - 2023,outro assunto,
+saldodascontas-julho-2023,SALDO DAS CONTAS - JULHO - 2023,outro assunto,
+saldodascontas-junho-2023,SALDO DAS CONTAS - JUNHO - 2023,outro assunto,
+saldodascontas-maio-2023,SALDO DAS CONTAS - MAIO - 2023,outro assunto,
+saldodascontas-marco-2023,SALDO DAS CONTAS - MARÇO - 2023,outro assunto,
+saldodascontas-outubro-2023,SALDO DAS CONTAS - OUTUBRO - 2023,outro assunto,
+saldodascontas_novembro_2023,SALDO DAS CONTAS - NOVEMBRO - 2023,outro assunto,
+saldodascontaspagas_setembro_2023,SALDO DAS CONTAS - SETEMBRO - 2023,outro assunto,
+sedes-dos-maracatus-de-fortaleza,Sedes dos Maracatus de Fortaleza,outro assunto,cc-nc
+semaforo,Semáforo,outro assunto,cc-by-sa
+servidores,Relatório de Informações de  Servidores da PMF,outro assunto,
+servidores-pmf,Informação Servidores PMF,outro assunto,cc-nc
+sia_fortaleza,SIA - Sistema de Informações Ambulatoriais,outro assunto,cc-by-sa
+sinemunicipal,Dados abertos Sine Municipal,outro assunto,odc-odbl
+sinistros-transito,Sinistros de Trânsito,outro assunto,
+sist_viario_basico,Sistema Viário Básico,outro assunto,other-open
+sistema-eletronico-servico-informacao-cidadao,Sistema Eletrônico do Serviço de Informação ao Cidadão - Consulta do Pedido,outro assunto,
+sistema-eletronico-servico-informacao-cidadao-relatorio-pedido-por-orgao,Sistema Eletrônico do Serviço de Informação ao Cidadão - Relatório Pedido por Orgão,outro assunto,
+territorios_cidadania,Territórios da Cidadania,outro assunto,cc-by-sa
+tic,Licitações corporativas de  TIC,outro assunto,
+tipologia-por-lote-fortaleza,Tipologia Predominante por Lote,outro assunto,cc-by
+torresgmf,"Localização das Torres de Segurança, Base Móvel, Coordenadorias e Inspetorias da Guarda Municipal de Fortaleza",outro assunto,odc-odbl
+transparencia-diarias,Transparência - Diárias,outro assunto,odc-odbl
+transparencia-servidores-2020,Transparência - Servidores 2020,outro assunto,odc-odbl
+transparencia-servidores-2021,Transparência - Servidores 2021,outro assunto,odc-odbl
+transparencia-servidores-2022,Transparência - Servidores 2022,outro assunto,odc-odbl
+transparencia-servidores-2023,Transparência - Servidores 2023,outro assunto,odc-odbl
+transparencia-servidores-2024,Transparência - Servidores 2024,outro assunto,odc-odbl
+transporte-escolar,Recursos e Serviços Escolares no contexto do Transporte Escolar,outro assunto,
+unidades-de-seguranca,Unidades de Segurança Pública da Prefeitura Municipal de Fortaleza,outro assunto,cc-by
+unidades-educacionais-rede-credenciada,Unidades Educacionais (Rede Credenciada),outro assunto,
+unidades-educacionais-sme,Unidades Educacionais da Secretaria Municipal da Educação (SME) de Fortaleza,outro assunto,
+uso-por-lote,Uso Predominante por Lote,outro assunto,cc-by
+vembrincar,"Descritivo do Projeto Vem brincar, Fortaleza",outro assunto,uk-ogl
+verificacoesipem082023,Verificações Ipem 08/2023,outro assunto,
+verificacoesipemabril2023,Verificações Ipem 04/2023,outro assunto,
+verificacoesipemfev2023,Verificações Ipem 02/2023,outro assunto,
+verificacoesipemjan2023,Verificações Ipem 01/2023,outro assunto,
+verificacoesipemmaio2023,Verificações Ipem 05/2023,outro assunto,
+verificacoesipemmar2023,Verificações Ipem 03/2023,outro assunto,
+veripem062023,Verificações Ipem 06/2023,outro assunto,
+viagens-bicicletar,Viagens Bicicletar,outro assunto,
+vias-30,Vias 30,outro assunto,
+vias-40,Vias 40,outro assunto,
+vias-50,Vias 50,outro assunto,
+volume-trafego-mensal,Volume Tráfego Mensal,outro assunto,
+vrfipem072023,Verificações 07/2023,outro assunto,
+wifi-pontos-2023,Localização Pontos de WiFi Público e Gratuito - 2023,outro assunto,cc-by-sa
+xiringadores,Xiringadores,outro assunto,
+zonas-especiais,Zonas Especiais,outro assunto,other-open
+areas-edificadas-areas-edificadas-comerciais-em-2020,Áreas edificadas - Áreas Edificadas Comerciais em 2020,populacao e moradia,cc-by
+areas-edificadas-areas-edificadas-comerciais-em-2021,Áreas edificadas - Áreas Edificadas Comerciais em 2021,populacao e moradia,cc-by
+areas-edificadas-areas-edificadas-prestadores-de-servico-em-2021,"Áreas edificadas - Áreas Edificadas, Prestadores de Serviço em 2021",populacao e moradia,cc-by
+areas-edificadas-areas-edificadas-residenciais-em-2020,Áreas edificadas - Áreas Edificadas Residenciais em 2020,populacao e moradia,cc-by
+areas-edificadas-areas-edificadas-residenciais-em-2021,Áreas edificadas - Áreas Edificadas Residenciais em 2021,populacao e moradia,cc-by
+areas_edificadas_uso_2020,Áreas edificadas - Áreas Edificadas por uso em 2020,populacao e moradia,cc-by
+areas_edificadas_uso_2021,Áreas edificadas - Áreas Edificadas por uso em 2021,populacao e moradia,cc-by
+areas_edificadas_uso_2022,Áreas edificadas - Áreas Edificadas por uso em 2022,populacao e moradia,cc-by
+areas_edificadas_uso_2023,Áreas edificadas - Áreas Edificadas por uso em 2023,populacao e moradia,cc-by
+areas_edificadas_uso_2024,Áreas edificadas - Áreas Edificadas por uso em 2024,populacao e moradia,cc-by
+assentamentos-precarios-assentamentos-precarios,Assentamentos Precários - Assentamentos Precários,populacao e moradia,
+bairros,Bairros,populacao e moradia,other-open
+censo-escolar,Censo Escolar,populacao e moradia,cc-by
+censo-escolar-2015,Censo Escolar 2015,populacao e moradia,
+condominios-fortaleza,Condomínios de Fortaleza,populacao e moradia,cc-by
+dados_demograficos_bairro_regional_2010,"Dados Demográficos de Fortaleza, por Bairro e Regional, até o ano de 2010",populacao e moradia,cc-by-sa
+demanda,Demanda dos terminais de ônibus / linhas de ônibus,populacao e moradia,notspecified
+demografia-fortaleza,Dados Demográficos por Bairro de Fortaleza,populacao e moradia,cc-by
+edificacoes-fortaleza,Edificações nos Municípios de Fortaleza,populacao e moradia,cc-by
+fluxo-empregos,Fluxo de Empregos das Capitais,populacao e moradia,cc-by
+ibeu,Índice de Bem Estar Urbano de Fortaleza,populacao e moradia,cc-by
+idh-fortaleza,IDH por Bairro,populacao e moradia,cc-by
+infra-urbana-fortaleza,Infraestrutura Urbana de Fortaleza,populacao e moradia,cc-by
+limite-municipal,Limite municipal,populacao e moradia,other-open
+limite-municipal-fortaleza,Limite Municipal de Fortaleza,populacao e moradia,cc-by
+logradouros,Logradouros,populacao e moradia,other-open
+loteamentos,Loteamentos,populacao e moradia,other-open
+mappfor-acao-relevante-habitacao,MAPPFOR - Ação relevante - Habitação,populacao e moradia,cc-nc
+mappfor-obra-habitacao,MAPPFOR - Obra - Habitação,populacao e moradia,cc-nc
+meis-capitais,Número de MEI's por Capital Brasileira,populacao e moradia,cc-by
+obras-seinf-2022,OBRAS DE EDIFICAÇÕES E INFRAESTRUTURA DE FORTALEZA EM 2022,populacao e moradia,other-open
+obras-seinf-2023,OBRAS DE EDIFICAÇÕES E INFRAESTRUTURA DE FORTALEZA EM 2023,populacao e moradia,
+oodc,Outorga Onerosa do Direito de Construir - OODC,populacao e moradia,
+ortofoto-fortaleza,Ortofoto de Fortaleza,populacao e moradia,cc-by
+pirf-zeis-bom-jardim-prop-reassentamento-zeis-bom-jardim,PIRF  ZEIS Bom Jardim - Prop. Reassentamento - ZEIS Bom Jardim,populacao e moradia,
+pirf-zeis-lagamar-area-de-realocacao-zeis-lagamar,PIRF ZEIS Lagamar - Área de Realocação - Zeis Lagamar,populacao e moradia,
+pirf-zeis-lagamar-edificacoes-plano-urb-zeis-lagamar,PIRF ZEIS Lagamar - Edificações Plano Urb. - Zeis Lagamar,populacao e moradia,
+pirf-zeis-moura-brasil-edificacoes-impactadas-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Edificações Impactadas - Zeis Moura Brasil,populacao e moradia,
+pirf-zeis-moura-brasil-urbanizacao-de-praca-zeis-moura-brasil,PIRF ZEIS Moura Brasil - Urbanização de Praça - Zeis Moura Brasil,populacao e moradia,
+pirf-zeis-mucuripe-lotes-tipo-a-zeis-mucuripe,PIRF ZEIS Mucuripe - Lotes Tipo A - Zeis mucuripe,populacao e moradia,
+pirf-zeis-mucuripe-lotes-tipo-b-zeis-mucuripe,PIRF ZEIS Mucuripe - Lotes Tipo B - Zeis Mucuripe,populacao e moradia,
+pirf-zeis-mucuripe-lotes-tipo-c-zeis-mucuripe,PIRF ZEIS Mucuripe - Lotes Tipo C - Zeis Mucuripe,populacao e moradia,
+pnad,Pesquisa Nacional de Amostragem por Domicílio,populacao e moradia,cc-by
+producao-habitacional,Produção habitacional Fortaleza - 2011 a 2023,populacao e moradia,
+projetos-habitacionais-producao-habitacional-2011-a-2021,Projetos Habitacionais - Produção Habitacional 2011 a 2021,populacao e moradia,
+rendimentos-e-domicilios-fortaleza,Total de rendimentos mensais e quantidade de domicílios por bairro de Fortaleza,populacao e moradia,cc-by
+zona-especial-zedus,Zona Especial de Dinamização Urbana Socioeconômica - ZEDUS,populacao e moradia,other-open

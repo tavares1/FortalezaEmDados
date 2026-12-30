@@ -1,0 +1,264 @@
+[
+  {
+    "erro": "coluna: idosos_60 e criancas_0_4 trocadas",
+    "saida": 1,
+    "resumo": "8 failed, 59 passed in 7.34s",
+    "testes_que_falharam": [
+      "test_coerencia_entre_colunas",
+      "test_conserva_total_publicado[criancas_0_4-138704]",
+      "test_conserva_total_publicado[idosos_60-365976]",
+      "test_json_bate_com_as_tabelas",
+      "test_publica_suprime_toda_celula_pequena",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[criancas_0_4]",
+      "test_recalculo_independente[idosos_60]"
+    ]
+  },
+  {
+    "erro": "coluna: rateio por area no lugar do dasimetrico",
+    "saida": 1,
+    "resumo": "7 failed, 60 passed in 7.35s",
+    "testes_que_falharam": [
+      "test_coerencia_entre_colunas",
+      "test_json_bate_com_as_tabelas",
+      "test_populacao_segue_enderecos",
+      "test_publica_suprime_toda_celula_pequena",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[pop_dasimetrica]",
+      "test_recalculo_independente[pop_rateio_area]"
+    ]
+  },
+  {
+    "erro": "unidade: area do municipio em km2 na grade",
+    "saida": 1,
+    "resumo": "2 failed, 65 passed in 7.39s",
+    "testes_que_falharam": [
+      "test_grade_contagem_resolucao_e_area[9-2479-2661]",
+      "test_grade_csv_igual_ao_parquet[9]"
+    ]
+  },
+  {
+    "erro": "unidade: renda em centavos",
+    "saida": 1,
+    "resumo": "4 failed, 63 passed in 7.43s",
+    "testes_que_falharam": [
+      "test_indicadores_batem_com_o_municipio",
+      "test_json_bate_com_as_tabelas",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[renda_resp_media]"
+    ]
+  },
+  {
+    "erro": "periodo: populacao levada para a estimativa de 2026",
+    "saida": 1,
+    "resumo": "6 failed, 61 passed in 7.47s",
+    "testes_que_falharam": [
+      "test_coerencia_entre_colunas",
+      "test_conserva_total_publicado[pop_dasimetrica-2428708]",
+      "test_json_bate_com_as_tabelas",
+      "test_populacao_segue_enderecos",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[pop_dasimetrica]"
+    ]
+  },
+  {
+    "erro": "arquivo: grade res 8 no lugar da res 9",
+    "saida": 1,
+    "resumo": "4 failed, 37 passed, 26 errors in 3.24s",
+    "testes_que_falharam": [
+      "test_chave_e_mesma_grade",
+      "test_grade_contagem_resolucao_e_area[9-2479-2661]",
+      "test_grade_csv_igual_ao_parquet[9]",
+      "test_toda_coluna_numerica_tem_recalculo_ou_grade"
+    ]
+  },
+  {
+    "erro": "arquivo: bruto Basico no lugar do Demografia",
+    "saida": 1,
+    "resumo": "1 failed, 66 passed in 7.47s",
+    "testes_que_falharam": [
+      "test_manifesto_confere_com_os_brutos"
+    ]
+  },
+  {
+    "erro": "sigilo: X lido como zero nos 80+",
+    "saida": 1,
+    "resumo": "6 failed, 61 passed in 7.36s",
+    "testes_que_falharam": [
+      "test_coerencia_entre_colunas",
+      "test_conserva_total_publicado[idosos_80-54683]",
+      "test_json_bate_com_as_tabelas",
+      "test_publica_suprime_toda_celula_pequena",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[idosos_80]"
+    ]
+  },
+  {
+    "erro": "sentido: com arvore no lugar de sem arvore",
+    "saida": 1,
+    "resumo": "4 failed, 63 passed in 7.33s",
+    "testes_que_falharam": [
+      "test_indicadores_batem_com_o_municipio",
+      "test_json_bate_com_as_tabelas",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[pct_moradores_sem_arvore]"
+    ]
+  },
+  {
+    "erro": "lugar: populacao embaralhada dentro da SER 7",
+    "saida": 1,
+    "resumo": "6 failed, 61 passed in 7.52s",
+    "testes_que_falharam": [
+      "test_coerencia_entre_colunas",
+      "test_json_bate_com_as_tabelas",
+      "test_publica_suprime_toda_celula_pequena",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[enderecos_residenciais]",
+      "test_recalculo_independente[pop_dasimetrica]"
+    ]
+  },
+  {
+    "erro": "N1 da auditoria: renda invertida no espaco, media mantida",
+    "saida": 1,
+    "resumo": "3 failed, 64 passed in 7.47s",
+    "testes_que_falharam": [
+      "test_json_bate_com_as_tabelas",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[renda_resp_media]"
+    ]
+  },
+  {
+    "erro": "N2 da auditoria: rede geral invertida, sem agua zerado, 80+ com valor de 0 a 4",
+    "saida": 1,
+    "resumo": "6 failed, 61 passed in 7.50s",
+    "testes_que_falharam": [
+      "test_coerencia_entre_colunas",
+      "test_publica_suprime_toda_celula_pequena",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[domicilios_sem_agua_encanada_dentro]",
+      "test_recalculo_independente[pct_agua_rede_geral]",
+      "test_recalculo_independente[pct_idosos_80]"
+    ]
+  },
+  {
+    "erro": "N3 da auditoria: area zerada so no CSV da grade",
+    "saida": 1,
+    "resumo": "1 failed, 66 passed in 7.54s",
+    "testes_que_falharam": [
+      "test_grade_csv_igual_ao_parquet[9]"
+    ]
+  },
+  {
+    "erro": "N4 da auditoria: coberturas zeradas e pop_sens_max 999999",
+    "saida": 1,
+    "resumo": "3 failed, 64 passed in 7.43s",
+    "testes_que_falharam": [
+      "test_recalculo_independente[cobertura_arvore]",
+      "test_recalculo_independente[cobertura_renda]",
+      "test_recalculo_independente[pop_sens_max]"
+    ]
+  },
+  {
+    "erro": "novo: 20 idosos de 80+ trocados entre dois hexagonos",
+    "saida": 1,
+    "resumo": "4 failed, 63 passed in 7.50s",
+    "testes_que_falharam": [
+      "test_publica_suprime_toda_celula_pequena",
+      "test_publica_valores_iguais_aos_da_interna",
+      "test_recalculo_independente[idosos_80]",
+      "test_recalculo_independente[pct_idosos_80]"
+    ]
+  },
+  {
+    "erro": "novo, publica: taxa de 80+ a mostra onde a contagem e < 5",
+    "saida": 1,
+    "resumo": "1 failed, 66 passed in 7.48s",
+    "testes_que_falharam": [
+      "test_publica_nao_reconstroi_por_divisao"
+    ]
+  },
+  {
+    "erro": "novo, publica: sem a supressao complementar",
+    "saida": 1,
+    "resumo": "5 failed, 62 passed in 7.41s",
+    "testes_que_falharam": [
+      "test_json_bate_com_as_tabelas",
+      "test_publica_nao_reconstroi_por_subtracao[domicilios_ocupados]",
+      "test_publica_nao_reconstroi_por_subtracao[enderecos_residenciais]",
+      "test_publica_nao_reconstroi_por_subtracao[pop_dasimetrica]",
+      "test_publica_valores_iguais_aos_da_interna"
+    ]
+  },
+  {
+    "erro": "novo, publica: enderecos a mostra nas linhas suprimidas",
+    "saida": 1,
+    "resumo": "1 failed, 66 passed in 7.67s",
+    "testes_que_falharam": [
+      "test_publica_suprime_toda_celula_pequena"
+    ]
+  },
+  {
+    "erro": "R2-M1 da auditoria, publica: renda e arvore invertidas, populacao em dobro",
+    "saida": 1,
+    "resumo": "2 failed, 65 passed in 7.34s",
+    "testes_que_falharam": [
+      "test_publica_nao_reconstroi_por_divisao",
+      "test_publica_valores_iguais_aos_da_interna"
+    ]
+  },
+  {
+    "erro": "R2-M2 da auditoria, publica: rede geral de 1% e SER 1 virando 2",
+    "saida": 1,
+    "resumo": "2 failed, 65 passed in 7.33s",
+    "testes_que_falharam": [
+      "test_publica_nao_reconstroi_por_divisao",
+      "test_publica_valores_iguais_aos_da_interna"
+    ]
+  },
+  {
+    "erro": "R2-M3 da auditoria: coberturas todas vazias",
+    "saida": 1,
+    "resumo": "5 failed, 62 passed in 7.46s",
+    "testes_que_falharam": [
+      "test_recalculo_independente[cobertura_arvore]",
+      "test_recalculo_independente[cobertura_criancas_0_4]",
+      "test_recalculo_independente[cobertura_idosos_60]",
+      "test_recalculo_independente[cobertura_idosos_80]",
+      "test_recalculo_independente[cobertura_renda]"
+    ]
+  },
+  {
+    "erro": "R2-M4 da auditoria: agregados do JSON corrompidos",
+    "saida": 1,
+    "resumo": "3 failed, 64 passed in 7.34s",
+    "testes_que_falharam": [
+      "test_json_bate_com_as_tabelas",
+      "test_json_bate_com_os_setores",
+      "test_json_nao_isola_celula_suprimida"
+    ]
+  },
+  {
+    "erro": "R2-1: cortes de 45% e 55% sem arredondar",
+    "saida": 1,
+    "resumo": "1 failed, 66 passed in 7.29s",
+    "testes_que_falharam": [
+      "test_json_nao_isola_celula_suprimida"
+    ]
+  },
+  {
+    "erro": "R2-2: outro lado de agua e arvore a mostra",
+    "saida": 1,
+    "resumo": "3 failed, 64 passed in 7.24s",
+    "testes_que_falharam": [
+      "test_json_bate_com_as_tabelas",
+      "test_publica_nao_reconstroi_por_divisao",
+      "test_publica_nao_reconstroi_por_subtracao[moradores_sem_arvore]"
+    ]
+  },
+  {
+    "erro": "controle: nenhuma alteracao",
+    "saida": 0,
+    "resumo": "67 passed in 7.02s",
+    "testes_que_falharam": []
+  }
+]

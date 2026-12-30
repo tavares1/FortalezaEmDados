@@ -1,0 +1,489 @@
+{
+  "criterios": {
+    "residuo_max_pessoas": 0.5,
+    "r_min_enderecos_x_domicilios": 0.95,
+    "razao_max_erro_endereco_sobre_area": 0.7,
+    "pop_max_sem_endereco": 0.01,
+    "realocacao_max_ruido_20m": 0.05
+  },
+  "resultado": {
+    "populacao": 2428708,
+    "setores": 4408,
+    "hexagonos_com_populacao": 2244,
+    "residuo_dasimetrico": 0.0,
+    "residuo_area": 0.0,
+    "enderecos_usados": 1030540,
+    "domicilios_censo_V0003": 1034146,
+    "r_enderecos_x_domicilios": 0.9692,
+    "enderecos_em_setor_vizinho_pct": 4.52,
+    "setores_habitados_sem_endereco": 9,
+    "populacao_sem_endereco": 2263,
+    "populacao_em_setor_todo_dentro_de_um_hexagono_pct": 12.55,
+    "teste_cego_bairro_para_setor": {
+      "zonas": 121,
+      "setores": 4408,
+      "erro_area": 0.3113,
+      "erro_endereco": 0.0679,
+      "razao": 0.2181
+    },
+    "teste_cego_h3r8_para_setor": {
+      "zonas": 365,
+      "setores": 4408,
+      "erro_area": 0.25,
+      "erro_endereco": 0.0644,
+      "razao": 0.2578
+    },
+    "realocacao_area_x_dasimetrico_pct": 7.26,
+    "realocacao_ruido_20m_pct": 1.34,
+    "realocacao_nv1_a_2_pct": 0.2,
+    "realocacao_so_nv1_pct": 2.31
+  },
+  "aprovado_por_criterio": {
+    "conserva_o_total": true,
+    "endereco_acompanha_o_censo": true,
+    "teste_cego_bairro": true,
+    "teste_cego_h3r8": true,
+    "pouca_populacao_sem_endereco": true,
+    "estavel_com_ruido_20m": true
+  },
+  "enderecos_fora_de_todo_setor": 190,
+  "sigilo_idades": {
+    "setores_inteiros_ocultos": 26,
+    "populacao_neles": 184,
+    "V01031": {
+      "publicado": 138591,
+      "total_municipal": 138704,
+      "ocultos": 113,
+      "setores_com_X": 95,
+      "X_isolados": 69,
+      "imputado_nos_inteiros": 10.508,
+      "media_por_X_isolado": 1.485
+    },
+    "V01040": {
+      "publicado": 202202,
+      "total_municipal": 202314,
+      "ocultos": 112,
+      "setores_com_X": 85,
+      "X_isolados": 59,
+      "imputado_nos_inteiros": 15.327,
+      "media_por_X_isolado": 1.639
+    },
+    "V01041": {
+      "publicado": 163482,
+      "total_municipal": 163662,
+      "ocultos": 180,
+      "setores_com_X": 133,
+      "X_isolados": 107,
+      "imputado_nos_inteiros": 12.399,
+      "media_por_X_isolado": 1.566
+    },
+    "V00656": {
+      "publicado": 53912,
+      "total_municipal": 54683,
+      "ocultos": 771,
+      "setores_com_X": 531,
+      "X_isolados": 505,
+      "imputado_nos_inteiros": 4.143,
+      "media_por_X_isolado": 1.519
+    }
+  },
+  "sensibilidade_do_sigilo": {
+    "idosos_60": {
+      "pessoas_realocadas_vs_versao_anterior": 40.4,
+      "maior_mudanca_em_um_hexagono_vs_versao_anterior": 2.52,
+      "maior_diferenca_em_um_hexagono_vs_X_igual_a_zero": 5.13
+    },
+    "idosos_70": {
+      "pessoas_realocadas_vs_versao_anterior": 22.1,
+      "maior_mudanca_em_um_hexagono_vs_versao_anterior": 1.29,
+      "maior_diferenca_em_um_hexagono_vs_X_igual_a_zero": 3.13
+    },
+    "idosos_80": {
+      "pessoas_realocadas_vs_versao_anterior": 32.5,
+      "maior_mudanca_em_um_hexagono_vs_versao_anterior": 1.43,
+      "maior_diferenca_em_um_hexagono_vs_X_igual_a_zero": 9.36
+    },
+    "criancas_0_4": {
+      "pessoas_realocadas_vs_versao_anterior": 19.9,
+      "maior_mudanca_em_um_hexagono_vs_versao_anterior": 1.13,
+      "maior_diferenca_em_um_hexagono_vs_X_igual_a_zero": 2.97
+    }
+  },
+  "residuo_idades": {
+    "60+": {
+      "soma_hexagonos": 365976.0,
+      "total_sidra": 365976
+    },
+    "70+": {
+      "soma_hexagonos": 163662.0,
+      "total_sidra": 163662
+    },
+    "80+": {
+      "soma_hexagonos": 54683.0,
+      "total_sidra": 54683
+    },
+    "0 a 4": {
+      "soma_hexagonos": 138704.0,
+      "total_sidra": 138704
+    }
+  },
+  "renda": {
+    "media_ponderada_dos_setores": 3085.4,
+    "media_municipal_publicada": 3084.07,
+    "mediana_municipal_publicada_V06006": 1224.0,
+    "diferenca_pct": 0.04
+  },
+  "distorcao_populacao": {
+    "area_do_setor": {
+      "pessoas_realocadas_vs_dasimetrico": 176425,
+      "pct_da_populacao": 7.26,
+      "diferenca_relativa_mediana_pct": 11.2,
+      "hexagonos_com_100_ou_mais_pessoas": 1979,
+      "hexagonos_com_diferenca_acima_de_25pct": 483,
+      "hexagonos_com_diferenca_acima_de_50pct": 189,
+      "pessoas_postas_em_hexagono_sem_domicilio": 18001,
+      "hexagonos_sem_domicilio_que_ganham_populacao": 318,
+      "maior_excesso": 781,
+      "maior_falta": 1435
+    },
+    "densidade_do_bairro": {
+      "pessoas_realocadas_vs_dasimetrico": 599879,
+      "pct_da_populacao": 24.7,
+      "diferenca_relativa_mediana_pct": 35.1,
+      "hexagonos_com_100_ou_mais_pessoas": 1979,
+      "hexagonos_com_diferenca_acima_de_25pct": 1270,
+      "hexagonos_com_diferenca_acima_de_50pct": 667,
+      "pessoas_postas_em_hexagono_sem_domicilio": 145152,
+      "hexagonos_sem_domicilio_que_ganham_populacao": 408,
+      "maior_excesso": 1533,
+      "maior_falta": 3656
+    }
+  },
+  "distorcao_por_nome_de_bairro": {
+    "pct_idosos_60": {
+      "unidade": "pontos percentuais",
+      "diferenca_absoluta_media_ponderada_pela_populacao": 2.35,
+      "p90": 5.7,
+      "hexagonos": 2106
+    },
+    "pct_criancas_0_4": {
+      "unidade": "pontos percentuais",
+      "diferenca_absoluta_media_ponderada_pela_populacao": 0.79,
+      "p90": 1.92,
+      "hexagonos": 2106
+    },
+    "pct_moradores_sem_arvore": {
+      "unidade": "pontos percentuais",
+      "diferenca_absoluta_media_ponderada_pela_populacao": 12.75,
+      "p90": 30.2,
+      "hexagonos": 2104
+    },
+    "renda_resp_media": {
+      "unidade": "% da renda do hexagono",
+      "diferenca_absoluta_media_ponderada_pela_populacao": 25.71,
+      "p90": 59.37,
+      "hexagonos": 2106
+    }
+  },
+  "retrato": {
+    "arredondamento": "somas de hexagonos: pessoas em milhar; idosos e criancas em centena; faixas por hexagono com 1 casa",
+    "hexagonos_com_populacao": 2242,
+    "hexagonos_sem_domicilio": 422,
+    "hexagonos_que_somam_metade_da_populacao": 562,
+    "area_km2_dessa_metade": 69.49,
+    "hexagonos_com_maioria_sem_arvore": 601,
+    "populacao_neles": 743000,
+    "idosos_60_neles": 95400,
+    "criancas_0_4_neles": 47100,
+    "pct_sem_arvore_municipio_calculado": 40.261,
+    "faixas_ponderadas_pela_populacao": {
+      "pct_idosos_60": {
+        "p10": 8.4,
+        "p50": 14.1,
+        "p90": 23.5
+      },
+      "pct_idosos_80": {
+        "p10": 0.9,
+        "p50": 1.9,
+        "p90": 4.2
+      },
+      "pct_criancas_0_4": {
+        "p10": 3.8,
+        "p50": 5.7,
+        "p90": 7.6
+      },
+      "renda_resp_media": {
+        "p10": 1288,
+        "p50": 1912,
+        "p90": 6438
+      },
+      "pct_moradores_sem_arvore": {
+        "p10": 14.7,
+        "p50": 39.7,
+        "p90": 65.8
+      },
+      "pct_agua_encanada_dentro": {
+        "p10": 97.3,
+        "p50": 99.3,
+        "p90": 99.9
+      },
+      "densidade_hab_km2": {
+        "p10": 5789,
+        "p50": 13165,
+        "p90": 22194
+      }
+    },
+    "correlacao_de_ordem_renda_x": {
+      "pct_idosos_60": 0.64,
+      "pct_criancas_0_4": -0.63,
+      "densidade_hab_km2": -0.21,
+      "pct_moradores_sem_arvore": -0.48
+    },
+    "sensibilidade_maioria_sem_arvore": {
+      "corte_45pct": {
+        "hexagonos": 782,
+        "populacao": 984000,
+        "idosos_60": 130200
+      },
+      "corte_50pct": {
+        "hexagonos": 601,
+        "populacao": 743000,
+        "idosos_60": 95400
+      },
+      "corte_55pct": {
+        "hexagonos": 452,
+        "populacao": 552000,
+        "idosos_60": 68700
+      }
+    },
+    "sensibilidade_metade_da_populacao": {
+      "enderecos_nv1_a_3": {
+        "hexagonos": 562,
+        "area_km2": 69.49
+      },
+      "so_nv1": {
+        "hexagonos": 560,
+        "area_km2": 69.4
+      },
+      "area_do_setor": {
+        "hexagonos": 597,
+        "area_km2": 73.01
+      }
+    },
+    "faixas_de_renda_hexagonos": [
+      {
+        "faixa": 1,
+        "renda_de": 751,
+        "renda_ate": 1424,
+        "populacao": 483000,
+        "idosos_60": 47600,
+        "pct_idosos_60": 9.86,
+        "pct_idosos_80": 1.16,
+        "pct_criancas_0_4": 7.23,
+        "pct_sem_arvore": 50.59
+      },
+      {
+        "faixa": 2,
+        "renda_de": 1426,
+        "renda_ate": 1685,
+        "populacao": 487000,
+        "idosos_60": 60900,
+        "pct_idosos_60": 12.5,
+        "pct_idosos_80": 1.64,
+        "pct_criancas_0_4": 6.3,
+        "pct_sem_arvore": 46.36
+      },
+      {
+        "faixa": 3,
+        "renda_de": 1686,
+        "renda_ate": 2211,
+        "populacao": 486000,
+        "idosos_60": 71800,
+        "pct_idosos_60": 14.76,
+        "pct_idosos_80": 2.16,
+        "pct_criancas_0_4": 5.56,
+        "pct_sem_arvore": 40.58
+      },
+      {
+        "faixa": 4,
+        "renda_de": 2211,
+        "renda_ate": 3645,
+        "populacao": 485000,
+        "idosos_60": 82800,
+        "pct_idosos_60": 17.06,
+        "pct_idosos_80": 2.68,
+        "pct_criancas_0_4": 5.04,
+        "pct_sem_arvore": 38.0
+      },
+      {
+        "faixa": 5,
+        "renda_de": 3650,
+        "renda_ate": 22532,
+        "populacao": 486000,
+        "idosos_60": 102700,
+        "pct_idosos_60": 21.13,
+        "pct_idosos_80": 3.62,
+        "pct_criancas_0_4": 4.44,
+        "pct_sem_arvore": 25.77
+      }
+    ],
+    "faixas_de_renda_setores_sem_rateio": [
+      {
+        "faixa": 1,
+        "renda_de": 538,
+        "renda_ate": 1308,
+        "populacao": 485106,
+        "idosos_60": 47770,
+        "pct_idosos_60": 9.85,
+        "pct_idosos_80": 1.15,
+        "pct_criancas_0_4": 7.36,
+        "pct_sem_arvore": 54.84
+      },
+      {
+        "faixa": 2,
+        "renda_de": 1309,
+        "renda_ate": 1604,
+        "populacao": 486159,
+        "idosos_60": 58884,
+        "pct_idosos_60": 12.11,
+        "pct_idosos_80": 1.59,
+        "pct_criancas_0_4": 6.35,
+        "pct_sem_arvore": 46.5
+      },
+      {
+        "faixa": 3,
+        "renda_de": 1604,
+        "renda_ate": 2127,
+        "populacao": 485556,
+        "idosos_60": 71462,
+        "pct_idosos_60": 14.72,
+        "pct_idosos_80": 2.15,
+        "pct_criancas_0_4": 5.6,
+        "pct_sem_arvore": 40.35
+      },
+      {
+        "faixa": 4,
+        "renda_de": 2127,
+        "renda_ate": 3638,
+        "populacao": 485942,
+        "idosos_60": 86102,
+        "pct_idosos_60": 17.72,
+        "pct_idosos_80": 2.83,
+        "pct_criancas_0_4": 4.8,
+        "pct_sem_arvore": 36.34
+      },
+      {
+        "faixa": 5,
+        "renda_de": 3638,
+        "renda_ate": 32466,
+        "populacao": 485761,
+        "idosos_60": 101730,
+        "pct_idosos_60": 20.94,
+        "pct_idosos_80": 3.55,
+        "pct_criancas_0_4": 4.44,
+        "pct_sem_arvore": 23.26
+      }
+    ],
+    "faixas_de_mediana_da_renda_setores_sem_rateio": [
+      {
+        "faixa": 1,
+        "renda_de": 400,
+        "renda_ate": 1212,
+        "populacao": 485030,
+        "idosos_60": 54654,
+        "pct_idosos_60": 11.27,
+        "pct_idosos_80": 1.46,
+        "pct_criancas_0_4": 6.8,
+        "pct_sem_arvore": 50.07
+      },
+      {
+        "faixa": 2,
+        "renda_de": 1212,
+        "renda_ate": 1212,
+        "populacao": 486142,
+        "idosos_60": 65724,
+        "pct_idosos_60": 13.52,
+        "pct_idosos_80": 1.89,
+        "pct_criancas_0_4": 6.0,
+        "pct_sem_arvore": 44.24
+      },
+      {
+        "faixa": 3,
+        "renda_de": 1212,
+        "renda_ate": 1300,
+        "populacao": 484863,
+        "idosos_60": 59928,
+        "pct_idosos_60": 12.36,
+        "pct_idosos_80": 1.64,
+        "pct_criancas_0_4": 6.44,
+        "pct_sem_arvore": 46.24
+      },
+      {
+        "faixa": 4,
+        "renda_de": 1300,
+        "renda_ate": 2448,
+        "populacao": 486278,
+        "idosos_60": 85163,
+        "pct_idosos_60": 17.51,
+        "pct_idosos_80": 2.78,
+        "pct_criancas_0_4": 4.86,
+        "pct_sem_arvore": 37.49
+      },
+      {
+        "faixa": 5,
+        "renda_de": 2450,
+        "renda_ate": 20001,
+        "populacao": 486211,
+        "idosos_60": 100479,
+        "pct_idosos_60": 20.67,
+        "pct_idosos_80": 3.48,
+        "pct_criancas_0_4": 4.46,
+        "pct_sem_arvore": 23.24
+      }
+    ],
+    "idosos_em_areas_de_renda_menor": {
+      "unidade": "idosos que moram em areas de renda menor; a renda e do lugar, nao da pessoa",
+      "idosos_60_nas_duas_faixas_de_menor_renda": 108500,
+      "pct_dos_idosos_60": 29.6,
+      "idosos_80_nas_duas_faixas_de_menor_renda": 13600,
+      "idosos_60_nelas_e_com_maioria_sem_arvore": 50600,
+      "idosos_60_em_setores_com_renda_media_ate_2_salarios_minimos": 203109,
+      "pct_dos_idosos_60_ate_2_salarios_minimos": 55.5
+    },
+    "hexagonos_com_idades_incoerentes": 0,
+    "visao_publica": {
+      "linhas": 2661,
+      "linhas_suprimidas": 155,
+      "por_complemento": 14,
+      "moradores_nas_linhas_suprimidas": 3000,
+      "sem_moradores": 414,
+      "subgrupos": {
+        "idosos_60": {
+          "menor_que_5": 27,
+          "resto_menor_que_5": 0,
+          "por_complemento": 0
+        },
+        "idosos_80": {
+          "menor_que_5": 325,
+          "resto_menor_que_5": 0,
+          "por_complemento": 9
+        },
+        "criancas_0_4": {
+          "menor_que_5": 89,
+          "resto_menor_que_5": 0,
+          "por_complemento": 8
+        },
+        "moradores_sem_arvore": {
+          "menor_que_5": 63,
+          "resto_menor_que_5": 5,
+          "por_complemento": 7
+        },
+        "domicilios_sem_agua_encanada_dentro": {
+          "menor_que_5": 1505,
+          "resto_menor_que_5": 1,
+          "por_complemento": 4
+        }
+      }
+    }
+  }
+}
