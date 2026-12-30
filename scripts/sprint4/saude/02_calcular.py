@@ -31,7 +31,7 @@ def grava(nome, linhas, pasta=COMPLETO):
 
 
 # ---------- o que pode sair ----------
-POUCO, OCULTO = "<10", "oculto"
+POUCO, OCULTO, NA_SOMA = "<10", "oculto", "só na soma"
 pouco = lambda x: 1 <= x <= 9
 
 
@@ -64,11 +64,13 @@ def publicar(R):
     L = R["leptospirose"]; inter = L["fortaleza_internados"]["casos"]
     P["leptospirose_tempos.csv"] = [x | {"casos_com_data": OCULTO if pouco(x["casos"] - x["casos_com_data"]) or (x["lugar"] == "Fortaleza" and pouco(inter - x["casos_com_data"])) else x["casos_com_data"]}
         for x in P["leptospirose_tempos.csv"] if x["intervalo"].endswith("atendimento") or not x["lugar"].startswith("Fortaleza,")]
-    for x in P["calor_mortes_capitais.csv"]:
-        if x["com_codigo_de_calor"] != 0: x["com_codigo_de_calor"] = POUCO
+    # Código de calor só para Fortaleza e para a soma das outras: valor por capital, mesmo zero, estreitaria os demais.
+    K = R["calor"]; outras = [x for x in P["calor_mortes_capitais.csv"] if x["capital"] != "Fortaleza"]
+    for x in outras: x["com_codigo_de_calor"] = NA_SOMA
+    P["calor_mortes_capitais.csv"].append({"capital": f"Outras {len(outras)} capitais somadas", "mortes": K["outras"][0], "com_codigo_de_calor": POUCO})
     for n, linhas in P.items(): grava(n, linhas, BASE)
 
-    K = R["calor"]; total = K["outras"][1]
+    total = K["outras"][1]
     assert pouco(total) and total * K["fortaleza"][0] / K["outras"][0] < 1
     cal = {d: {k: v for k, v in x.items() if d != "Leptospirose" or "_sem_" not in k} for d, x in R["calendario"].items()}
     S = {"calendario": cal, "diarreia": {k: R["diarreia"][k] for k in ("registros", "plano_a_pct")},
@@ -76,7 +78,7 @@ def publicar(R):
              "demais_capitais_sem_rio_branco_pct_aproximado": round(L["demais_capitais_sem_rio_branco"]["letalidade"]),
              **{p: {k: L[p][k] for k in ("fortaleza", "brasil")} for p in ("2015_2019", "2020_2024")},
              "atendimento_no_dia_da_internacao_pct": L["atendimento_no_dia_da_internacao"]["pct"]},
-         "calor": {k: K[k] for k in ("fortaleza", "capitais", "capitais_com_zero", "ceara_inteiro", "fortaleza_2026_parcial", "ultima_morte_2026")} |
+         "calor": {k: K[k] for k in ("fortaleza", "capitais", "ceara_inteiro", "fortaleza_2026_parcial", "ultima_morte_2026")} |
                   {"outras": [K["outras"][0], POUCO], "esperado_se_como_as_outras": "menos de 1"}}
     (BASE / "resultados.json").write_text(json.dumps(S, ensure_ascii=False, indent=1), encoding="utf8")
 

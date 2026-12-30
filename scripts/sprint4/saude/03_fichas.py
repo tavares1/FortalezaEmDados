@@ -48,7 +48,7 @@ cap = {r["lugar"]: float(r["letalidade"]) for r in ler("leptospirose_capitais.cs
 assert all(fo["ic_menor"] <= cap[x] <= fo["ic_maior"] for x in ("Rio de Janeiro", "Belém", "Salvador"))   # "parecida"
 assert C["Escorpião"]["anos_retirados"] == [2017]
 UFS = "Aracaju, Belém, Cuiabá, João Pessoa, Maceió, Manaus, Natal, Porto Alegre, Recife, Rio de Janeiro, Salvador, São Luís, São Paulo e Teresina"
-assert sorted(re.split(", | e ", UFS)) == sorted(r["capital"] for r in ler("calor_mortes_capitais.csv") if r["capital"] != "Fortaleza")
+assert sorted(re.split(", | e ", UFS)) == sorted(r["capital"] for r in ler("calor_mortes_capitais.csv") if r["capital"] != "Fortaleza" and "somadas" not in r["capital"])
 
 F = [
     ficha(1, "diarreia_2025.html", C["Diarreia"]["fev_mai_media"], unidade="% dos registros de diarreia do ano entre fevereiro e maio", periodo="2015 a 2025", lugar="Fortaleza",

@@ -267,7 +267,8 @@ def publico(V):
     for r in C["leptospirose_tempos.csv"]:
         if "Fortaleza, " in r["lugar"] and "atendimento" not in r["intervalo"]: continue
         d = r["casos_com_data"]; P["leptospirose_tempos.csv"].append({**r, "casos_com_data": X if pq(r["casos"] - d) or (r["lugar"] == "Fortaleza" and pq(ih - d)) else d})
-    P["calor_mortes_capitais.csv"] = [{**r, "com_codigo_de_calor": "<10" if pq(r["com_codigo_de_calor"]) else r["com_codigo_de_calor"]} for r in C["calor_mortes_capitais.csv"]]
+    P["calor_mortes_capitais.csv"] = [{**r, "com_codigo_de_calor": r["com_codigo_de_calor"] if r["capital"] == "Fortaleza" else "só na soma"} for r in C["calor_mortes_capitais.csv"]]
+    o = R["calor"]["outras"]; P["calor_mortes_capitais.csv"].append({"capital": "Outras 14 capitais somadas", "mortes": o[0], "com_codigo_de_calor": "<10" if pq(o[1]) else o[1]})
     for n in ("leptospirose_quem_notifica.csv", "leptospirose_exposicao.csv"): P[n] = C[n]
     l, k = R["leptospirose"], R["calor"]
     J = {"calendario": {d: {a: b for a, b in v.items() if not (d == "Leptospirose" and a.startswith("fev_mai_sem"))} for d, v in R["calendario"].items()},
@@ -275,7 +276,7 @@ def publico(V):
          "leptospirose": {**{a: l[a] for a in ("fortaleza", "brasil", "demais_capitais", "resto_do_ceara", "so_exame", "so_desfecho_conhecido", "homens_pct")},
                           **{p: {a: l[p][a] for a in ("fortaleza", "brasil")} for p in ("2015_2019", "2020_2024")},
                           "demais_capitais_sem_rio_branco_pct_aproximado": round(l["demais_capitais_sem_rio_branco"]["letalidade"]), "atendimento_no_dia_da_internacao_pct": l["atendimento_no_dia_da_internacao"]["pct"]},
-         "calor": {**{a: k[a] for a in ("fortaleza", "capitais", "capitais_com_zero", "ceara_inteiro", "fortaleza_2026_parcial", "ultima_morte_2026")},
+         "calor": {**{a: k[a] for a in ("fortaleza", "capitais", "ceara_inteiro", "fortaleza_2026_parcial", "ultima_morte_2026")},
                    "outras": [k["outras"][0], "<10" if pq(k["outras"][1]) else k["outras"][1]], "esperado_se_como_as_outras": "menos de 1" if k["se_como_as_outras"]["esperado"] < 1 else "?"}}
     # Números de 10 ou mais que, ao lado dos publicados, devolvem uma contagem de 1 a 9
     m = l["mesma_contagem_simda"]
@@ -358,7 +359,8 @@ def privacidade(base, textos, V):
     s = {r["servico"]: r["notificados"] for r in g("leptospirose_quem_notifica.csv")}; resto("quem notifica leptospirose", num(s.pop("Total", None)), s.values())
     caps = [r for r in g("leptospirose_capitais.csv") if r["lugar"] not in ("Fortaleza", "Brasil", "Demais capitais somadas")]
     for c in ("casos", "mortes"): resto(f"capitais {c}", J["leptospirose"]["demais_capitais"][c], [r[c] for r in caps])
-    resto("calor", num(J["calor"]["outras"][1]), [r["com_codigo_de_calor"] for r in g("calor_mortes_capitais.csv") if r["capital"] != "Fortaleza"])
+    if any(r["com_codigo_de_calor"] != "só na soma" for r in g("calor_mortes_capitais.csv") if r["capital"] != "Fortaleza" and "somadas" not in r["capital"]): E.append("calor: uma capital de fora tem valor próprio, que estreita as outras")
+    if "capitais_com_zero" in J["calor"]: E.append("calor: quantas capitais têm zero estreita a soma das outras")
     for i in TEMPO:
         t = {r["lugar"]: r for r in g("leptospirose_tempos.csv") if r["intervalo"] == i}
         for l, r in t.items(): resto(f"tempos {i} {l}: sem data", num(r["casos"]), [r["casos_com_data"]] if num(r["casos_com_data"]) is not None else [])
@@ -580,6 +582,8 @@ VAZAMENTOS = [
     ("resultados.json", planta_json(["leptospirose", "sem_2016_2018_2019"], lambda V: lp(V)["sem_2016_2018_2019"]), "entre períodos: retirada de três anos"),
     ("calendario.csv", planta_csv({"doenca": "Leptospirose", "mes": "3"}, "menor", lambda V: round(linha(V, "calendario.csv", doenca="Leptospirose", mes="3")["menor"], 1)), "menor mês da leptospirose"),
     ("fichas.json", lambda t, V: t.replace("foram menos de 10 em", f"foram {V['R']['calor']['outras'][1]} em"), "ficha 4: total de mortes por calor"),
+    ("calor_mortes_capitais.csv", planta_csv({"capital": "Teresina"}, "com_codigo_de_calor", lambda V: linha(V, "calor_mortes_capitais.csv", capital="Teresina")["com_codigo_de_calor"]), "calor: uma capital volta a ter valor próprio"),
+    ("resultados.json", planta_json(["calor", "capitais_com_zero"], lambda V: V["R"]["calor"]["capitais_com_zero"]), "calor: volta o número de capitais com zero"),
     ("saude.md", lambda t, V: t.replace("traz mais de 60 por", f"traz {lp(V)['outro_caminho_sim']['mortes_sim']} por"), "report: total do outro registro de mortes"),
     ("SAUDE.md", lambda t, V: t + f"\nEm 2026, {linha(V, 'diarreia_quem_notifica.csv', ano='2020')['posto']} casos.\n", "exploração: contagem pequena no texto"),
 ]
