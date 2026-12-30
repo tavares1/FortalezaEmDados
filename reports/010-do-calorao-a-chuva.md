@@ -5,6 +5,8 @@
 
 É domingo. O calor aperta e alguém da casa não está bem, mas não parece urgência. De segunda a sexta, a resposta costuma estar perto: 87% dos moradores têm um posto de saúde a até 1 km ([S4-DADOS-03](sprint4/dados.md)). No domingo, a conta muda. Achamos os nomes dos postos anunciados com atendimento em 43 dos 52 domingos de 2026: entre 7% e 18% dos moradores tinham um deles a essa distância. Em metade desses domingos, foram 11% ou menos. O Carnaval fica à parte: dois postos anunciaram só vacina e farmácia. Em alguns sábados, mutirões abriram muito mais postos, quase sempre com hora marcada ([S4-DADOS-04](sprint4/dados.md)).
 
+![De segunda a sexta, 87 em cada 100 moradores têm um posto a até 1 km. Em metade dos domingos medidos em 2026, foram 11 ou menos.](imagens/010-postos.png)
+
 O posto não saiu do lugar. O que mudou foi o dia.
 
 **A ideia deste texto: Fortaleza tem onde se proteger do calor e da chuva, mas nem sempre aberto, perto ou pronto na hora da necessidade.**
@@ -25,6 +27,8 @@ Em 2026, o que mais fugiu do normal foram as noites: 126 ficaram entre as mais q
 
 Na escola, a climatização já chegou a muitos prédios, mas a poucas salas. No Censo Escolar de 2025, 68,3% das escolas municipais tinham ao menos uma sala climatizada. Das salas, só 25,5% eram ([S4-CALOR-01](sprint4/calor.md)). Segundo a imprensa, a Prefeitura relatou avanço depois.
 
+![Em 2025, cerca de 25 em cada 100 salas municipais eram climatizadas.](imagens/010-salas.png)
+
 Em casa, nem todo mundo tem companhia. Em 2022, 52.396 pessoas de 60 anos ou mais moravam sozinhas ([S4-CALOR-06](sprint4/calor.md)). Morar só não prova abandono. Mas o protocolo municipal de calor, que põe os idosos entre os prioritários, não cita os que moram sós.
 
 E o perigo quase não deixa rastro no papel. De 2023 a 2025, nenhuma das 50.861 mortes de moradores recebeu o código de efeito do calor ([S4-SAUDE-04](sprint4/saude.md)). Não quer dizer que ninguém morreu: em outras 14 capitais juntas, foram menos de 10 em 748.316 mortes.
@@ -40,6 +44,8 @@ Reunimos 35 lugares públicos, gratuitos e cobertos, como bibliotecas e centros 
 Contando os postos, a terça chega a 89%. Com parques e terminais, mas sem os postos, o domingo vai a 7% a 25% ([S4-DADOS-05](sprint4/dados.md)).
 
 Não é só horário. Se todos os 35 abrissem no domingo, seriam 20% dos moradores. Para os outros, não achamos um lugar desses a até 1 km.
+
+![Moradores com um lugar coberto aberto a até 1 km: 18% na terça às 15h e de 2% a 6% no domingo às 15h.](imagens/010-refugios.png)
 
 A renda pesa nos dois sentidos. O posto fica mais perto onde a renda é menor: 93% dos moradores têm um a até 1 km, contra 57% onde a renda é maior ([S4-DADOS-03](sprint4/dados.md)). Já os lugares cobertos, no domingo, alcançam de 8% a 11% onde a renda é maior e de menos de 1% a 5% onde é menor ([S4-DADOS-05](sprint4/dados.md)).
 
@@ -57,6 +63,8 @@ Em 29 de dezembro, quatro estações de medição marcavam o nível 4 ([S4-SOCIA
 
 Tendas e água em pontos públicos ficam para o nível 5, e só se a coordenação decidir. Pela regra do protocolo, nenhum dos 362 dias medidos de 2026 chegou lá ([S4-SOCIAL-03](sprint4/social.md)). A coordenação pode agir antes do limite.
 
+![Os cinco níveis do protocolo de calor, para quem é cada ação e onde aparece água. Nenhuma ação cita quem vive na rua.](imagens/010-escada.png)
+
 O texto pode mudar logo. Segundo a [imprensa](https://mais.opovo.com.br/colunistas/vertical/2026/12/09/prefeitura-inicia-elaboracao-de-novo-protocolo-de-calor-extremo-em-fortaleza.html), a Prefeitura prepara um novo protocolo, com medidas para populações vulneráveis.
 
 **Uma porta anunciada para toda noite:** as Pousadas Sociais recebem adultos das 20h às 7h, segundo a Prefeitura ([S4-SOCIAL-05](sprint4/social.md)). Não sabemos se faltou vaga.
@@ -73,6 +81,8 @@ Na chuva, a própria casa pode deixar de proteger. Em todo o ano de 2025, desaba
 
 Outra proteção é o canal limpo, e nela o calendário importa. Em 2025, a limpeza chegou a 177 dos 235 canais e lagoas. Mas, das 269 limpezas, 149 terminaram entre fevereiro e maio, já na estação chuvosa ([S4-CHUVA-03](sprint4/chuva.md)). Em 2026, até 29 de dezembro, o painel registra 135 limpezas, contra 268 no mesmo período de 2025 ([S4-CHUVA-02](sprint4/chuva.md)). Falta de registro não prova falta de limpeza.
 
+![Limpezas de canais e lagoas concluídas em 2025, mês a mês: 149 das 269 terminaram entre fevereiro e maio.](imagens/010-limpeza.png)
+
 Chamado é pedido de ajuda, não caso confirmado, e a data não prova que a chuva foi a causa. O registro também não mostra se a limpeza evitou alagamento.
 
 Com a chuva, muda também o cuidado com a saúde.
@@ -83,6 +93,8 @@ Com a chuva, muda também o cuidado com a saúde.
 
 Fevereiro a maio são um terço do ano, mas juntam, em média, mais da metade dos registros: 51,4% na diarreia, 56,6% na dengue, 51% na chikungunya e 54,3% na leptospirose, doença que pode vir da água de enchente. Dengue e chikungunya seguem altas em junho ([S4-SAUDE-01](sprint4/saude.md)). São dados de 2015 a 2025. Mostram a época, não a causa, nem quantos casos virão. Isto não é orientação médica.
 
+![Leptospirose, diarreia, dengue e chikungunya se concentram de fevereiro a maio.](imagens/010-doencas.png)
+
 É aqui que o posto volta à história. Mais portas abrirão no domingo quando a procura subir?
 
 Se a época é conhecida, dá para perguntar o que estará pronto até lá.
@@ -92,6 +104,8 @@ Se a época é conhecida, dá para perguntar o que estará pronto até lá.
 **O que fica pronto antes da chuva?**
 
 Das 10 obras com drenagem iniciadas em 2026, só uma tem fim previsto antes de fevereiro ([S4-GASTO-01](sprint4/gasto.md)). Prazo longo não é atraso, e trechos podem funcionar antes do fim.
+
+![Das 10 obras com drenagem iniciadas em 2026, só uma tem fim previsto antes da chuva de 2027.](imagens/010-obras.png)
 
 **Uma obra que chegou antes da chuva, segundo a imprensa:** no Ancuri, 18 ruas com drenagem foram entregues 19 dias antes da estação chuvosa de 2024 ([S4-GASTO-03](sprint4/gasto.md)). Não achamos medição de alagamento.
 
