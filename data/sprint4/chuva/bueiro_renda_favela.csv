@@ -1,0 +1,10 @@
+recorte,grupo,setores,moradores_entorno,sem_bueiro,com_bueiro,nao_declarado,pct_sem_bueiro,renda_media_ponderada_rs
+total,Fortaleza (total entorno),4295,2421600,1630461,788837,2302,67.33,2994.87
+favela,Favelas e Comunidades Urbanas,1322,577172,413010,163372,790,71.56,1316.03
+favela,Fora de Favelas e Comunidades Urbanas,2973,1844428,1217451,625465,1512,66.01,3520.22
+quintil_renda,Q1_menor_renda,1009,484218,341250,142173,795,70.47,1160.67
+quintil_renda,Q2,895,484419,333623,150384,412,68.87,1441.44
+quintil_renda,Q3,800,484213,352881,131043,289,72.88,1826.48
+quintil_renda,Q4,791,483189,338636,143937,616,70.08,2696.91
+quintil_renda,Q5_maior_renda,775,485561,264071,221300,190,54.38,7835.41
+quintil_renda,Setores com X na fonte (sem numero publicado),25,,,,,,

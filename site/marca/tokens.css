@@ -1,0 +1,84 @@
+/* Fortaleza em Dados: tokens da marca. Regra: vão sem significado não entra.
+   Contraste (WCAG) anotado ao lado de cada cor. Texto pede 4,5; desenho pede 3. */
+@font-face{font-family:"Archivo Larga";font-weight:800;font-display:swap;src:url("letras/archivo-larga-pt.woff2") format("woff2")}
+@font-face{font-family:"Archivo Texto";font-weight:400 700;font-display:swap;src:url("letras/archivo-texto-pt.woff2") format("woff2")}
+
+:root{
+  /* Superfícies */
+  --parede:#A9DCC8;          /* fundo da marca */
+  --cal:#F2FBF6;             /* fundo de leitura e de gráfico */
+  --sombra:#0B3336;          /* bloco, texto e botão */
+  --espessura:#061F21;       /* lado de dentro do vão */
+
+  /* Texto */
+  --texto:var(--sombra);     /* 12,9 na cal; 8,9 na parede */
+  --texto-suave:#2A4F50;     /* 8,5 na cal; 5,9 na parede */
+  --texto-claro:var(--cal);  /* 12,9 na sombra */
+  --botao-fundo:var(--sombra);
+  --botao-texto:var(--cal);  /* 12,9 */
+  --elo:var(--sombra);       /* link: sempre sublinhado */
+
+  /* Luz que passa pelo vão: só dentro de bloco escuro */
+  --luz-sol:#FFC61A;         /* 8,7 na sombra */
+  --luz-folha:#58A98B;       /* 4,8 na sombra */
+  --luz-agua:#BFE3FF;        /* 10,2 na sombra */
+  --luz-gente:var(--cal);    /* 12,9 na sombra */
+
+  /* Gráfico em fundo claro. Use nesta ordem, até três séries, com nome escrito ao lado. */
+  --serie-1:#1F66C1;         /* 5,3 na cal; 3,7 na parede */
+  --serie-2:#B8470F;         /* 5,0 na cal; 3,5 na parede */
+  --serie-3:#7A2E8E;         /* 7,6 na cal; 5,3 na parede */
+  --serie-1-traco:none;
+  --serie-2-traco:9 5;
+  --serie-3-traco:2 5;
+  --grade:#C4D9D0;
+  --referencia:#2A4F50;
+
+  /* Mapa e intensidade: do menor para o maior */
+  --escala-1:#D8F0E6;
+  --escala-2:#A3D3C0;
+  --escala-3:#6BAE99;
+  --escala-4:#33796F;
+  --escala-5:#0B3336;
+
+  /* Letras */
+  --letra-titulo:"Archivo Larga","Arial Black",Arial,sans-serif;
+  --letra-texto:"Archivo Texto",Arial,sans-serif;
+  --t-nota:1rem;
+  --t-texto:1.125rem;
+  --t-sub:1.25rem;
+  --t-h3:clamp(1.2rem,1.05rem + .7vw,1.45rem);
+  --t-h2:clamp(1.5rem,1.2rem + 1.4vw,2.1rem);
+  --t-h1:clamp(2.05rem,1.35rem + 3vw,3.7rem);
+  --t-numero:clamp(2.6rem,1.6rem + 4.4vw,5.5rem);
+  --linha-titulo:1.08;
+  --linha-texto:1.5;
+  --aperto-titulo:-.02em;
+
+  /* Espaço: múltiplos de 8 px. O bloco é 64. */
+  --e-1:.5rem; --e-2:1rem; --e-3:1.5rem; --e-4:2rem; --e-6:3rem; --e-8:4rem;
+  --bloco:4rem;
+  --margem:clamp(1.25rem,4vw,3rem);
+  --largura:76rem;
+  --leitura:40rem;
+  --toque:3rem;              /* altura mínima de botão e link solto */
+  --canto:0;                 /* bloco tem quina */
+  --foco:3px solid var(--sombra);
+}
+
+/* Fundo escuro: ponha a classe no trecho */
+.na-sombra{--texto:var(--cal);--texto-suave:#BFD8D0;--elo:var(--cal);--foco:3px solid var(--luz-sol);background:var(--sombra);color:var(--texto)}
+
+/* Impressão: papel branco, tinta preta, vão reconhecido pela forma */
+@media print{
+  /* O navegador costuma tirar os fundos ao imprimir: nenhum texto depende deles */
+  .na-sombra{background:#fff;border:1px solid #000}
+  :root,.na-sombra{
+    --parede:#fff;--cal:#fff;--sombra:#000;--espessura:#000;
+    --texto:#000;--texto-suave:#333;--texto-claro:#000;--botao-fundo:#fff;--botao-texto:#000;--elo:#000;--foco:3px solid #000;
+    --luz-sol:#fff;--luz-folha:#a6a6a6;--luz-agua:#fff;--luz-gente:#fff;
+    --serie-1:#000;--serie-2:#4d4d4d;--serie-3:#737373;--grade:#ccc;--referencia:#333;
+    --escala-1:#f0f0f0;--escala-2:#c8c8c8;--escala-3:#969696;--escala-4:#5a5a5a;--escala-5:#000;
+  }
+  svg{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

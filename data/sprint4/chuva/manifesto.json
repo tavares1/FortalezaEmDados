@@ -1,0 +1,278 @@
+{
+  "frente": "chuva",
+  "sprint": 4,
+  "construido_por": "agente Gemini (antigravity)",
+  "auditado_por": "Claude Opus 5.6",
+  "corrigido_por": "Claude Opus 5.6 (claude-opus-5-6), em outra sessao, sem nova coleta",
+  "correcao_em": "2026-12-29",
+  "laudo": "reports/auditoria/AUDIT_S4_chuva.md",
+  "scripts": [
+    "01_coletar.py",
+    "02_analisar.py",
+    "03_textos.py",
+    "testar.py"
+  ],
+  "gerado_em_utc": "2026-12-30T01:49:25+00:00",
+  "coletas": [
+    {
+      "id": "orc_analise_ocorr_todas",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/analise-de-ocorrencias",
+      "coletado_em_utc": "2026-12-30T01:49:10+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 696459,
+      "sha256": "9261807727f93db08f4923da103746efc6a1b510c31e0e3fe6ad024651731739",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_analise_ocorr_todas.html",
+      "erro": null
+    },
+    {
+      "id": "orc_analise_ocorr_alagamento",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/analise-de-ocorrencias?tipo[]=1",
+      "coletado_em_utc": "2026-12-30T01:49:11+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 600696,
+      "sha256": "8af400d527f253376bd4e7975b6f1cf572bf90a9d6242a49c68c3fc582ecae74",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_analise_ocorr_alagamento.html",
+      "erro": null
+    },
+    {
+      "id": "orc_analise_ocorr_risco_desab",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/analise-de-ocorrencias?tipo[]=9",
+      "coletado_em_utc": "2026-12-30T01:49:12+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 694780,
+      "sha256": "bae91c3c767325cef77e7bdd5b61ba3b39e66f36d871fcf69bdb8a0bf6e4db38",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_analise_ocorr_risco_desab.html",
+      "erro": null
+    },
+    {
+      "id": "orc_analise_ocorr_desabamento",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/analise-de-ocorrencias?tipo[]=3",
+      "coletado_em_utc": "2026-12-30T01:49:13+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 611215,
+      "sha256": "eddff51055332bd07c21f91ce00fdd6bd47d11fea069ac9cd2651b32851eb497",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_analise_ocorr_desabamento.html",
+      "erro": null
+    },
+    {
+      "id": "orc_analise_ocorr_inundacao",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/analise-de-ocorrencias?tipo[]=2",
+      "coletado_em_utc": "2026-12-30T01:49:14+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 528817,
+      "sha256": "684f45451c9bdcc21a3bcf800d489aa7b02a811e628d7c77dba0eccf428da777",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_analise_ocorr_inundacao.html",
+      "erro": null
+    },
+    {
+      "id": "orc_rh_2026",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/recursos-hidricos",
+      "coletado_em_utc": "2026-12-30T01:49:16+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 511636,
+      "sha256": "18a0916fcb7a3f1a45a56bfb41981277691023b08942cb8ad32022b4ef6f9974",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_rh_2026.html",
+      "erro": null
+    },
+    {
+      "id": "orc_rh_2025",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/recursos-hidricos?ano=2025",
+      "coletado_em_utc": "2026-12-30T01:49:17+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 511685,
+      "sha256": "8c8bad168784e4b221f7eaa562ddb074473ad3123f647c0981f8636d4256bb52",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_rh_2025.html",
+      "erro": null
+    },
+    {
+      "id": "orc_rh_2024",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/recursos-hidricos?ano=2024",
+      "coletado_em_utc": "2026-12-30T01:49:18+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 511405,
+      "sha256": "932a012d007fed0b56f9c8d702a6c4070cd73c074c1277c2ea4d1da93a6e1a06",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_rh_2024.html",
+      "erro": null
+    },
+    {
+      "id": "orc_metodologia",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/metodologia",
+      "coletado_em_utc": "2026-12-30T01:49:19+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 47853,
+      "sha256": "b03eb35b4c92de0b693eeb2f34cbd3bcd81afd017d54242718c290af6652bb12",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_metodologia.html",
+      "erro": null
+    },
+    {
+      "id": "orc_glossario",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/glossario",
+      "coletado_em_utc": "2026-12-30T01:49:20+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 293111,
+      "sha256": "c0c20286e396517019bbf166e9475c54c286326aa7e203256a370681c568b59f",
+      "licenca": "nao confirmada nos termos de uso do Observatorio; uso interno e citacao curta com fonte",
+      "arquivo": "raw/orc_glossario.html",
+      "erro": null
+    },
+    {
+      "id": "sefin_alagados_2023_page",
+      "url": "https://ide.sefin.fortaleza.ce.gov.br/camadas/AEROLEVANTAMENTO:ALAGADOS_2023",
+      "coletado_em_utc": "2026-12-30T01:49:20+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 51712,
+      "sha256": "eb94cef6db6bcc6406c3efa694757c2f2fe6ec1f6697383109ab1d39c18e3f3b",
+      "licenca": "CC BY 4.0 (IDE-SEFIN, ide.sefin.fortaleza.ce.gov.br/licencas)",
+      "arquivo": "raw/sefin_alagados_2023_page.html",
+      "erro": null
+    },
+    {
+      "id": "sefin_alagados_2023_sample",
+      "url": "https://geoserver.sefin.fortaleza.ce.gov.br/geoserver/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=AEROLEVANTAMENTO:ALAGADOS_2023&count=5&outputFormat=application/json",
+      "coletado_em_utc": "2026-12-30T01:49:21+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 213561,
+      "sha256": "58eeaa930a0bcfab4b2c25be44e9a77f3f520108406367f23289d3278928302d",
+      "licenca": "CC BY 4.0 (IDE-SEFIN)",
+      "arquivo": "raw/sefin_alagados_2023_sample.json",
+      "erro": null
+    },
+    {
+      "id": "sinisa_esgoto_2023_zip",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/SINISA_ESGOTO_Planilhas_2023_v2.zip",
+      "coletado_em_utc": "2026-12-30T01:49:23+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 10223000,
+      "sha256": "2ae2b09d8bc892ec1013ae91e5352deb9ee80611499b91bcc6309f6fc0d8b1e6",
+      "licenca": "CC BY-ND 3.0 declarada no rodape do portal gov.br/cidades (conferir por documento)",
+      "arquivo": "raw/sinisa_esgoto_2023.zip",
+      "erro": null
+    },
+    {
+      "id": "sinisa_esgoto_glossario_pdf",
+      "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/area-do-prestador/arquivos/copy_of_GLOSSARIO_INFORMACOES_SINISA_ESGOTO_LOCAIS.pdf",
+      "coletado_em_utc": "2026-12-30T01:49:23+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 420989,
+      "sha256": "b9b2ccd63c799a84787e158a91dd74b998532a7177d179f949b2800e2c8e7cf9",
+      "licenca": "CC BY-ND 3.0 declarada no rodape do portal gov.br/cidades (conferir por documento)",
+      "arquivo": "raw/sinisa_esgoto_glossario.pdf",
+      "erro": null
+    },
+    {
+      "id": "ibge_sidra_6591_fortaleza",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6591/periodos/2022/variaveis/9598|1009598?localidades=N6[2304400]&classificacao=2[6794]|58[95253]|14[200,72250,72251,72252]",
+      "coletado_em_utc": "2026-12-30T01:49:24+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 3545,
+      "sha256": "7cc9f7558c3c51d9d22508155d7a7e9a70f5a43612335edb1a1ee38c033d92eb",
+      "licenca": "nao confirmada (pagina de termos do IBGE retornou 403 na Sprint 3)",
+      "arquivo": "raw/ibge_sidra_6591_fortaleza.json",
+      "erro": null
+    },
+    {
+      "id": "fm_lagamar_alagamento",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=428",
+      "coletado_em_utc": "2026-12-30T01:49:24+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 3427,
+      "sha256": "d29abbaa2cddd96b6836db0898646ecbc48fda78135d6ff04238ccd4023a9bec",
+      "licenca": "nao declarada no Fortaleza em Mapas; uso interno e citacao com fonte",
+      "arquivo": "raw/fm_lagamar_alagamento.geojson",
+      "erro": null
+    },
+    {
+      "id": "fm_pirambu_alagamento",
+      "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=472",
+      "coletado_em_utc": "2026-12-30T01:49:25+00:00",
+      "http_status": 200,
+      "last_modified": null,
+      "bytes": 4868,
+      "sha256": "88fb1916641d3633f53ea5fb676e0c58ef9a42d1de5ec02a37231a57985fe490",
+      "licenca": "nao declarada no Fortaleza em Mapas; uso interno e citacao com fonte",
+      "arquivo": "raw/fm_pirambu_alagamento.geojson",
+      "erro": null
+    }
+  ],
+  "insumos_reaproveitados": [
+    {
+      "id": "portal_copdc_2025",
+      "path": "data/sprint4/dados/raw/copdc_2025.csv",
+      "url": "https://dados.fortaleza.ce.gov.br/dataset/de0b5257-3163-4176-acf8-27bde37b934c/resource/7543af75-a5c7-40c4-a5a4-35098ea05601/download/ocorrencias_defesa_civil_2025_dados_abertos.csv",
+      "licenca": "cc-by pelo filtro de licenca do catalogo CKAN (nao aparece na pagina do conjunto)",
+      "exists": true,
+      "bytes": 698,
+      "sha256": "749db635d5a14120a7a59573ec26425a23f070a00069d1f50c827b66e1136593"
+    },
+    {
+      "id": "portal_limpezas_2025",
+      "path": "data/sprint4/dados/raw/limpezas_2025_sem_nomes.csv",
+      "url": "https://dados.fortaleza.ce.gov.br/dataset/538d65ef-8750-4f11-85cb-892c20b5748c/resource/4fe76cf8-162e-4aee-a23e-834416899c3f/download/intervencoes_recursos_hidricos_fortaleza_2025.csv",
+      "licenca": "cc-by pelo filtro de licenca do catalogo CKAN (coluna OPERADOR removida pela frente dados)",
+      "exists": true,
+      "bytes": 14177,
+      "sha256": "afc0d2198f278554753c77c676629678059413427653b42438c5af56c3a1409b"
+    },
+    {
+      "id": "funceme_postos_zip",
+      "path": "data/sprint3/d_dengue/raw/20261229T190522Z/funceme_postos.zip",
+      "url": "https://cdn.funceme.br/calendario/postos/postos.zip",
+      "licenca": "nao localizada; uso interno e citacao com fonte",
+      "exists": true,
+      "bytes": 3821716,
+      "sha256": "c1541783f8d47ba20716e1edc788aecbc3bb7058babaad0e873ad6ce425ecc34"
+    },
+    {
+      "id": "ibge_setores_entorno_moradores",
+      "path": "data/sprint3/a_grade/raw/20261229T185311Z/Agregados_por_setores_entorno_moradores_BR.zip",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Caracteristicas_urbanisticas_do_entorno_dos_domicilios/Agregados_por_Setor_csv/Agregados_por_setores_entorno_moradores_BR.zip",
+      "licenca": "nao confirmada (IBGE)",
+      "exists": true,
+      "bytes": 13000482,
+      "sha256": "76979c0b020f4913d46336a53591cfaa219372b0076f4282e768da7d8abb774a"
+    },
+    {
+      "id": "ibge_setores_basico",
+      "path": "data/sprint3/a_grade/raw/20261229T185311Z/Agregados_por_setores_basico_BR_20260520.zip",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios/Agregados_por_Setor_csv/Agregados_por_setores_basico_BR_20260520.zip",
+      "licenca": "nao confirmada (IBGE)",
+      "exists": true,
+      "bytes": 15418417,
+      "sha256": "ec04624286233d699ebe69c7b9625744a1cfdfc8352126f30245bdef5e9bdc63"
+    },
+    {
+      "id": "ibge_setores_renda",
+      "path": "data/sprint3/a_grade/raw/20261229T185311Z/Agregados_por_setores_renda_responsavel_BR_20260508_csv.zip",
+      "url": "https://ftp.ibge.gov.br/Censos/Censo_Demografico_2022/Agregados_por_Setores_Censitarios_Rendimento_do_Responsavel/Agregados_por_setores_renda_responsavel_BR_20260508_csv.zip",
+      "licenca": "nao confirmada (IBGE)",
+      "exists": true,
+      "bytes": 9370011,
+      "sha256": "141c83e7635674e7e2c941e55f98811e538fcbf2e1e1125b0aa7892c260f4a23"
+    }
+  ]
+}

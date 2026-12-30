@@ -1,0 +1,197 @@
+{
+  "censo_suas_2025_cpop": {
+    "nome": "MDS/SNAS — Censo SUAS 2025 (Centro POP)",
+    "url": "https://redesuas.mds.gov.br/censosuas/2025/3_CENTRO_POP.zip",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 4573069,
+    "sha256": "e7de88f8038a2c163e8487e17fa3e1ea4ea715dce4fba88a7efe6d3ffb44cf60",
+    "licenca": "não confirmada (base pública MDS sem termo explícito na página)",
+    "raw_relpath": "raw/censo_suas_2025_centro_pop.zip"
+  },
+  "censo_suas_2025_acolhimento": {
+    "nome": "MDS/SNAS — Censo SUAS 2025 (Unidades de Acolhimento)",
+    "url": "https://redesuas.mds.gov.br/censosuas/2025/4_UNIDADE_DE_ACOLHIMENTO.zip",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 14109712,
+    "sha256": "b7a6438c3a7d2ba50d111e059f3f49c54a6ea8c37edc4606447f538c34aeba8e",
+    "licenca": "não confirmada (base pública MDS sem termo explícito na página)",
+    "raw_relpath": "raw/censo_suas_2025_acolhimento.zip"
+  },
+  "rma_2025_cpop": {
+    "nome": "MDS/SNAS — RMA Centro POP 2025 (divulg. 15/05/2026)",
+    "url": "https://redesuas.mds.gov.br/censosuas/2025/RMA-novo/RMA_Centro_POP_Criterios_2025_divulgacao_150526.xlsx",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 1770485,
+    "sha256": "09af220befc7c495ea7478c0ab3e05abb62f7ff848a833d6d3453b11e4962b23",
+    "licenca": "não confirmada (base pública MDS sem termo explícito na página)",
+    "raw_relpath": "raw/rma_2025_centro_pop.xlsx"
+  },
+  "obpoprua_fortaleza": {
+    "nome": "OBPopRua/POLOS-UFMG — Série CadÚnico PSR Fortaleza (2012–2021)",
+    "url": "https://obpoprua.direito.ufmg.br/tabelas/Fortaleza.zip",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 62031,
+    "sha256": "a548b97ef18b6f39dce8296ec35112ac586024ef92900713f01952551193f4cb",
+    "licenca": "não confirmada (repositório acadêmico UFMG sobre base MDS)",
+    "raw_relpath": "raw/obpoprua_fortaleza.zip"
+  },
+  "pmf_sdhds_equipamentos": {
+    "nome": "Prefeitura de Fortaleza / SDHDS — Relação de Equipamentos (CKAN, fev/2024)",
+    "url": "https://dados.fortaleza.ce.gov.br/dataset/ed9d1f98-dfb0-4c26-9ca8-4917dc5b6964/resource/fc0538c8-1c6b-4296-836d-082e63ec2f17/download/enderecos-dos-equipamentos-e-postos-de-atendimento-da-sdhds-csv.csv",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 16765,
+    "sha256": "561399b75e092aab4bf8d87761681f37008be3c23a2898f1944f895a6fad6d9c",
+    "licenca": "não confirmada (campo licença ausente na página do conjunto no CKAN)",
+    "raw_relpath": "raw/pmf_sdhds_equipamentos_2024.csv"
+  },
+  "pmf_aviso_carnaval_2026": {
+    "nome": "Prefeitura de Fortaleza — funcionamento no Carnaval (11/02/2026)",
+    "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-anuncia-funcionamento-dos-orgaos-publicos-durante-o-carnaval-2026",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 59635,
+    "sha256": "429d560aac9ae4d8a7a71789f67f62b86ed13f9d1598e19cd74bbc4e81159f3b",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/pmf_aviso_carnaval_2026.html"
+  },
+  "pmf_aviso_1maio_2025": {
+    "nome": "Prefeitura de Fortaleza — funcionamento no feriado de 1º de maio (29/04/2025)",
+    "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-informa-o-funcionamento-dos-servicos-durante-o-feriado-de-1-de-maio-dia-do-trabalhador",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 53178,
+    "sha256": "fe7c5190efbc190400b38235727154d48e02f12c2b3844add199334416963b97",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/pmf_aviso_1maio_2025.html"
+  },
+  "pmf_aviso_natal_2026": {
+    "nome": "Prefeitura de Fortaleza — funcionamento no Natal (21/12/2026)",
+    "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-informa-o-funcionamento-dos-servicos-no-feriado-do-natal-24-a-27-12",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 51314,
+    "sha256": "f545293b2a21933149b8f2b1077fd58535dd16af67fd2e3d2e6047932b23d293",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/pmf_aviso_natal_2026.html"
+  },
+  "sdhds_pagina_psr": {
+    "nome": "Prefeitura de Fortaleza / SDHDS — página População em Situação de Rua (publicada em 2016, sem data de atualização)",
+    "url": "https://desenvolvimentosocial.fortaleza.ce.gov.br/legislacoes-do-comdica/9-assistencia-social/4-populacao-em-situacao-de-rua",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 21703,
+    "sha256": "1a611b86d0b52c379fcd79d31f259e090f740563cb8b2ecbd55c38615e515ad3",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/sdhds_populacao_situacao_rua.html"
+  },
+  "pmf_publicacoes": {
+    "nome": "Observatório de Riscos Climáticos — página Publicações (versão vigente do protocolo)",
+    "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/publicacoes",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 54711,
+    "sha256": "58bf8924619e9746737abd4aa4b024b44bd2995ea8d6ba940d97f3c8913d6231",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/pmf_observatorio_publicacoes.html"
+  },
+  "censo_municipal_2021": {
+    "nome": "Prefeitura de Fortaleza / SDHDS — Censo da População em Situação de Rua 2021 (cópia no MPCE)",
+    "url": "https://mpce.mp.br/wp-content/uploads/2022/08/Censo-2021-Populac%CC%A7a%CC%83o-em-Situac%CC%A7a%CC%83o-de-Rua-Fortaleza.pdf",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 1288009,
+    "sha256": "59981a3b6b0ce4766063c01579e94aeec8c3d858118c960c1ac05dc4b0de02f4",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/censo_municipal_psr_2021.pdf"
+  },
+  "obpoprua_cnmp_2025": {
+    "nome": "OBPopRua/UFMG e CNMP — Informe técnico Ceará, CadÚnico (dez/2025)",
+    "url": "https://cnmp.mp.br/portal/informes/2025/informe-tecnico-Ceara2025.html",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 19063616,
+    "sha256": "0f05519b8aa6acfa1f89e65f793139d682eab390326fe2606781e027f4a521d4",
+    "licenca": "não confirmada",
+    "raw_relpath": "raw/obpoprua_cnmp_ceara_dez2025.html"
+  },
+  "opovo_estacao_cuidado": {
+    "nome": "O POVO — Estado abre a Estação do Cuidado (02/10/2024)",
+    "url": "https://www.opovo.com.br/noticias/fortaleza/2024/10/02/bairro-moura-brasil-recebe-equipamento-para-populacao-em-situacao-de-rua.html",
+    "consulta": "2026-12-30",
+    "last_modified": null,
+    "tamanho_bytes": 64407,
+    "sha256": "6669cdaf5ef79213fdadd1c1edb87475900f7cb584a6ba7dc23d0874af5b7444",
+    "licenca": "protegida (imprensa): só citação",
+    "raw_relpath": "raw/opovo_estacao_cuidado_2024.html"
+  },
+  "opovo_nivel4": {
+    "nome": "O POVO — nível de emergência de calor em Fortaleza (26/12/2026)",
+    "url": "https://www.opovo.com.br/noticias/fortaleza/2026/12/26/sensacao-termica-em-fortaleza-chega-a-419-c.html",
+    "consulta": "2026-12-29",
+    "last_modified": null,
+    "tamanho_bytes": 58753,
+    "sha256": "06121c920847affce0532fae97e4967940616c40e03e46113d20040f1e381c80",
+    "licenca": "protegida (imprensa): só citação",
+    "raw_relpath": "raw/opovo_nivel4_2026.html"
+  },
+  "pmf_painel_calor": {
+    "nome": "Observatório de Riscos Climáticos (PMF) — Painel de Calor, 29/12/2026, 16h27",
+    "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/painel-de-calor",
+    "consulta": "2026-12-29",
+    "tamanho_bytes": 232508,
+    "sha256": "5eb43382f668ad6007c6ee0c7dbef4575a67dd3dc06e90a85def110f7e6a18e8",
+    "licenca": "não confirmada",
+    "repo_relpath": "data/sprint3/b_clima/raw/run_20261229T192708Z/pmf_observatorio/painel-de-calor.html"
+  },
+  "pmf_protocolo_v01": {
+    "nome": "Prefeitura de Fortaleza — Protocolo de Calor e Saúde (V01, nov/2026)",
+    "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/assets/docs/publications/V01_Publica%C3%A7%C3%A3o_Protocolo.pdf",
+    "consulta": "2026-12-29",
+    "tamanho_bytes": 3122981,
+    "sha256": "cfba2c8151f26500a386b4ecec5d9ff8c22da88fc6b24e2c80996152c7d8e138",
+    "licenca": "não confirmada (verificar Lei 9.610/1998, art. 8º, IV)",
+    "repo_relpath": "data/sprint3/b_clima/raw/run_20261229T192708Z/pmf_observatorio/V01_Publicacao_Protocolo.pdf"
+  },
+  "pmf_relatorio_utci": {
+    "nome": "Prefeitura de Fortaleza / IPPLAN — Relatório Metodológico UTCI (nov/2026)",
+    "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/assets/docs/utci/Relatorio-Definicao_Niveis_Calor_Saude_Fortaleza_UTCI.pdf",
+    "consulta": "2026-12-29",
+    "tamanho_bytes": 703454,
+    "sha256": "4a51ca0f11820049b9981f0afb60303d6aa377c9efeb74e32d603b700e4ad017",
+    "licenca": "não confirmada (copyright PMF/IPPLAN nos Termos de Uso)",
+    "repo_relpath": "data/sprint3/b_clima/raw/run_20261229T192708Z/pmf_observatorio/Relatorio-Definicao_Niveis_Calor_Saude_Fortaleza_UTCI.pdf"
+  },
+  "pmf_utci_diario_2026": {
+    "nome": "Observatório de Riscos Climáticos (PMF) via Sprint 3-B — UTCI diário 2026",
+    "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/painel-de-calor",
+    "consulta": "2026-12-29",
+    "tamanho_bytes": 253156,
+    "sha256": "1da44db30e5ea233eb1145f242722aa93a596d68fd75a0dfe21bfeb08c72315e",
+    "licenca": "não confirmada (dados mantidos fora do git no Sprint 3-B; só agregados aqui)",
+    "repo_relpath": "data/sprint3/b_clima/analise/pmf_utci_diario_2026.csv"
+  },
+  "_construcao": {
+    "modelos": [
+      "Gemini (primeira versão)",
+      "Claude Opus 5.6 (fechamento e correção depois da auditoria)"
+    ],
+    "auditoria": "Claude Opus 5.6, outra sessão: reports/auditoria/AUDIT_S4_social.md",
+    "data": "2026-12-30",
+    "correcoes": [
+      "B1: o aviso de 1º de maio é de 2025, não de 2026. Arquivo e fonte renomeados; ficha 05 conta dois feriados.",
+      "B2: ficha 02 não afirma mais dias seguidos; conta as estações no nível 4 em 29/12/2026.",
+      "R1: ficha 01 cita os públicos prioritários do nível 3 (p. 28).",
+      "R2: teto da regra do painel refeito com janela móvel (o painel fala em \"blocos consecutivos de 24 horas\"); dia anterior sem dado conta como quente. Dá 132 (PDF) e 186 (painel), não os 129 e 146 do laudo.",
+      "R3: ficha 04 usa os doze meses informados e avisa do descarte.",
+      "R4: entrou a Estação do Cuidado, do Estado, pela imprensa; ceara.gov.br e sps.ce.gov.br devolveram HTTP 403.",
+      "R5: o teste refaz todas as colunas dos CSVs e confere todo número e data das fichas e do report.",
+      "M2: bebedouro do Centro POP separa ter e abrir aos usuários.",
+      "Ficha 07 (construção) retirada, com seu CSV e sua fonte: não mede trabalho ao sol."
+    ]
+  }
+}

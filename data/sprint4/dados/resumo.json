@@ -1,0 +1,1231 @@
+{
+ "populacao_base": 2425704,
+ "hexagonos": 2092,
+ "agua": {
+  "pontos_de_agua_2024_500": {
+   "total": 3.0,
+   "renda_1_menor": 0.2,
+   "renda_2": 2.0,
+   "renda_3": 2.8,
+   "renda_4": 2.0,
+   "renda_5_maior": 7.9
+  },
+  "pontos_de_agua_2024_800": {
+   "total": 7.9,
+   "renda_1_menor": 1.7,
+   "renda_2": 7.1,
+   "renda_3": 6.5,
+   "renda_4": 6.8,
+   "renda_5_maior": 17.3
+  },
+  "pontos_de_agua_2024_1000": {
+   "total": 11.5,
+   "renda_1_menor": 2.9,
+   "renda_2": 10.1,
+   "renda_3": 8.7,
+   "renda_4": 10.4,
+   "renda_5_maior": 25.4
+  },
+  "oito_confirmados_pela_imprensa_500": {
+   "total": 2.3,
+   "renda_1_menor": 0.0,
+   "renda_2": 0.6,
+   "renda_3": 1.4,
+   "renda_4": 2.0,
+   "renda_5_maior": 7.6
+  },
+  "oito_confirmados_pela_imprensa_800": {
+   "total": 5.9,
+   "renda_1_menor": 0.2,
+   "renda_2": 2.5,
+   "renda_3": 4.6,
+   "renda_4": 5.6,
+   "renda_5_maior": 16.6
+  },
+  "oito_confirmados_pela_imprensa_1000": {
+   "total": 9.0,
+   "renda_1_menor": 0.9,
+   "renda_2": 5.1,
+   "renda_3": 6.8,
+   "renda_4": 7.8,
+   "renda_5_maior": 24.4
+  },
+  "sem_os_dois_da_beira_mar_500": {
+   "total": 2.5,
+   "renda_1_menor": 0.2,
+   "renda_2": 2.0,
+   "renda_3": 2.8,
+   "renda_4": 1.7,
+   "renda_5_maior": 6.0
+  },
+  "sem_os_dois_da_beira_mar_800": {
+   "total": 6.6,
+   "renda_1_menor": 1.7,
+   "renda_2": 7.1,
+   "renda_3": 5.9,
+   "renda_4": 6.6,
+   "renda_5_maior": 11.6
+  },
+  "sem_os_dois_da_beira_mar_1000": {
+   "total": 9.2,
+   "renda_1_menor": 2.9,
+   "renda_2": 8.9,
+   "renda_3": 8.2,
+   "renda_4": 10.2,
+   "renda_5_maior": 15.7
+  }
+ },
+ "ciclovias": {
+  "km_rede_2026": 492.7,
+  "sorteios": 5000,
+  "dist_max_ponto_a_rede_m": 47,
+  "diferenca_observada_pp": 22.5,
+  "diferenca_media_sorteio_pp": 8.8,
+  "faixa_90_pp": [
+   -5.5,
+   22.6
+  ],
+  "renda_1_media_sorteio": 7.9,
+  "renda_5_media_sorteio": 16.7,
+  "sorteios_com_diferenca_igual_ou_maior_pct": 5.1
+ },
+ "postos": {
+  "dia_util_500": {
+   "total": 43.6,
+   "renda_1_menor": 48.3,
+   "renda_2": 56.5,
+   "renda_3": 55.1,
+   "renda_4": 41.6,
+   "renda_5_maior": 16.5
+  },
+  "dia_util_800": {
+   "total": 74.3,
+   "renda_1_menor": 79.8,
+   "renda_2": 87.7,
+   "renda_3": 86.9,
+   "renda_4": 77.3,
+   "renda_5_maior": 39.9
+  },
+  "dia_util_1000": {
+   "total": 86.6,
+   "renda_1_menor": 93.4,
+   "renda_2": 96.6,
+   "renda_3": 93.5,
+   "renda_4": 92.2,
+   "renda_5_maior": 57.2
+  },
+  "fim_de_semana_14_15_fev_500": {
+   "total": 0.3,
+   "renda_1_menor": 0.4,
+   "renda_2": 0.1,
+   "renda_3": 0.0,
+   "renda_4": 0.4,
+   "renda_5_maior": 0.8
+  },
+  "fim_de_semana_14_15_fev_800": {
+   "total": 0.8,
+   "renda_1_menor": 0.4,
+   "renda_2": 1.0,
+   "renda_3": 0.7,
+   "renda_4": 0.8,
+   "renda_5_maior": 1.3
+  },
+  "fim_de_semana_14_15_fev_1000": {
+   "total": 1.5,
+   "renda_1_menor": 0.5,
+   "renda_2": 1.6,
+   "renda_3": 1.2,
+   "renda_4": 1.2,
+   "renda_5_maior": 2.9
+  },
+  "fim_de_semana_21_22_fev_500": {
+   "total": 2.8,
+   "renda_1_menor": 6.3,
+   "renda_2": 3.3,
+   "renda_3": 2.2,
+   "renda_4": 2.1,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_21_22_fev_800": {
+   "total": 6.2,
+   "renda_1_menor": 12.1,
+   "renda_2": 8.0,
+   "renda_3": 5.7,
+   "renda_4": 3.8,
+   "renda_5_maior": 1.6
+  },
+  "fim_de_semana_21_22_fev_1000": {
+   "total": 9.4,
+   "renda_1_menor": 17.1,
+   "renda_2": 13.5,
+   "renda_3": 7.4,
+   "renda_4": 6.0,
+   "renda_5_maior": 3.0
+  },
+  "fim_de_semana_28_01_fev_500": {
+   "total": 4.5,
+   "renda_1_menor": 6.3,
+   "renda_2": 3.7,
+   "renda_3": 3.2,
+   "renda_4": 7.2,
+   "renda_5_maior": 2.2
+  },
+  "fim_de_semana_28_01_fev_800": {
+   "total": 10.0,
+   "renda_1_menor": 12.1,
+   "renda_2": 9.3,
+   "renda_3": 8.9,
+   "renda_4": 13.1,
+   "renda_5_maior": 6.5
+  },
+  "fim_de_semana_28_01_fev_1000": {
+   "total": 15.0,
+   "renda_1_menor": 17.6,
+   "renda_2": 16.2,
+   "renda_3": 12.8,
+   "renda_4": 16.8,
+   "renda_5_maior": 11.9
+  },
+  "fim_de_semana_07_08_mar_500": {
+   "total": 4.7,
+   "renda_1_menor": 6.3,
+   "renda_2": 3.7,
+   "renda_3": 4.6,
+   "renda_4": 8.0,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_07_08_mar_800": {
+   "total": 10.3,
+   "renda_1_menor": 12.1,
+   "renda_2": 9.6,
+   "renda_3": 10.9,
+   "renda_4": 14.5,
+   "renda_5_maior": 4.2
+  },
+  "fim_de_semana_07_08_mar_1000": {
+   "total": 15.4,
+   "renda_1_menor": 17.9,
+   "renda_2": 17.2,
+   "renda_3": 15.3,
+   "renda_4": 20.0,
+   "renda_5_maior": 6.7
+  },
+  "fim_de_semana_14_15_mar_500": {
+   "total": 4.8,
+   "renda_1_menor": 5.4,
+   "renda_2": 3.7,
+   "renda_3": 5.1,
+   "renda_4": 8.2,
+   "renda_5_maior": 1.5
+  },
+  "fim_de_semana_14_15_mar_800": {
+   "total": 10.9,
+   "renda_1_menor": 12.1,
+   "renda_2": 9.7,
+   "renda_3": 12.7,
+   "renda_4": 15.7,
+   "renda_5_maior": 4.1
+  },
+  "fim_de_semana_14_15_mar_1000": {
+   "total": 16.6,
+   "renda_1_menor": 18.4,
+   "renda_2": 17.1,
+   "renda_3": 18.4,
+   "renda_4": 22.7,
+   "renda_5_maior": 6.4
+  },
+  "fim_de_semana_21_22_mar_500": {
+   "total": 4.9,
+   "renda_1_menor": 6.1,
+   "renda_2": 5.4,
+   "renda_3": 3.9,
+   "renda_4": 6.8,
+   "renda_5_maior": 2.1
+  },
+  "fim_de_semana_21_22_mar_800": {
+   "total": 11.4,
+   "renda_1_menor": 14.6,
+   "renda_2": 12.8,
+   "renda_3": 10.2,
+   "renda_4": 14.0,
+   "renda_5_maior": 5.5
+  },
+  "fim_de_semana_21_22_mar_1000": {
+   "total": 17.6,
+   "renda_1_menor": 21.5,
+   "renda_2": 19.3,
+   "renda_3": 15.6,
+   "renda_4": 24.6,
+   "renda_5_maior": 7.2
+  },
+  "fim_de_semana_04_05_abr_500": {
+   "total": 3.1,
+   "renda_1_menor": 6.2,
+   "renda_2": 4.5,
+   "renda_3": 1.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_04_05_abr_800": {
+   "total": 7.3,
+   "renda_1_menor": 13.6,
+   "renda_2": 9.9,
+   "renda_3": 3.2,
+   "renda_4": 6.9,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_04_05_abr_1000": {
+   "total": 10.6,
+   "renda_1_menor": 19.4,
+   "renda_2": 14.5,
+   "renda_3": 5.7,
+   "renda_4": 10.0,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_11_12_abr_500": {
+   "total": 2.9,
+   "renda_1_menor": 6.1,
+   "renda_2": 3.1,
+   "renda_3": 1.7,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_11_12_abr_800": {
+   "total": 6.4,
+   "renda_1_menor": 12.0,
+   "renda_2": 6.9,
+   "renda_3": 4.4,
+   "renda_4": 6.3,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_11_12_abr_1000": {
+   "total": 9.8,
+   "renda_1_menor": 17.3,
+   "renda_2": 11.9,
+   "renda_3": 7.6,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_18_19_abr_500": {
+   "total": 2.7,
+   "renda_1_menor": 6.1,
+   "renda_2": 3.1,
+   "renda_3": 1.7,
+   "renda_4": 2.5,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_18_19_abr_800": {
+   "total": 6.3,
+   "renda_1_menor": 12.0,
+   "renda_2": 7.0,
+   "renda_3": 5.4,
+   "renda_4": 6.2,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_18_19_abr_1000": {
+   "total": 9.8,
+   "renda_1_menor": 17.3,
+   "renda_2": 12.0,
+   "renda_3": 9.4,
+   "renda_4": 8.9,
+   "renda_5_maior": 1.7
+  },
+  "fim_de_semana_25_26_abr_500": {
+   "total": 3.1,
+   "renda_1_menor": 6.2,
+   "renda_2": 4.5,
+   "renda_3": 1.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_25_26_abr_800": {
+   "total": 7.3,
+   "renda_1_menor": 13.6,
+   "renda_2": 9.9,
+   "renda_3": 3.2,
+   "renda_4": 6.9,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_25_26_abr_1000": {
+   "total": 10.6,
+   "renda_1_menor": 19.4,
+   "renda_2": 14.5,
+   "renda_3": 5.7,
+   "renda_4": 10.0,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_09_10_mai_500": {
+   "total": 2.9,
+   "renda_1_menor": 5.4,
+   "renda_2": 5.3,
+   "renda_3": 1.3,
+   "renda_4": 2.5,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_09_10_mai_800": {
+   "total": 7.2,
+   "renda_1_menor": 13.7,
+   "renda_2": 9.6,
+   "renda_3": 4.4,
+   "renda_4": 6.5,
+   "renda_5_maior": 1.9
+  },
+  "fim_de_semana_09_10_mai_1000": {
+   "total": 10.8,
+   "renda_1_menor": 19.3,
+   "renda_2": 15.0,
+   "renda_3": 7.0,
+   "renda_4": 9.7,
+   "renda_5_maior": 3.0
+  },
+  "fim_de_semana_16_17_mai_500": {
+   "total": 2.7,
+   "renda_1_menor": 5.2,
+   "renda_2": 3.9,
+   "renda_3": 1.7,
+   "renda_4": 2.5,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_16_17_mai_800": {
+   "total": 6.4,
+   "renda_1_menor": 12.1,
+   "renda_2": 6.6,
+   "renda_3": 5.5,
+   "renda_4": 5.9,
+   "renda_5_maior": 1.9
+  },
+  "fim_de_semana_16_17_mai_1000": {
+   "total": 10.0,
+   "renda_1_menor": 17.2,
+   "renda_2": 12.4,
+   "renda_3": 9.0,
+   "renda_4": 8.5,
+   "renda_5_maior": 3.0
+  },
+  "fim_de_semana_23_24_mai_500": {
+   "total": 2.9,
+   "renda_1_menor": 5.4,
+   "renda_2": 5.3,
+   "renda_3": 1.3,
+   "renda_4": 2.5,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_23_24_mai_800": {
+   "total": 7.2,
+   "renda_1_menor": 13.7,
+   "renda_2": 9.6,
+   "renda_3": 4.4,
+   "renda_4": 6.5,
+   "renda_5_maior": 1.9
+  },
+  "fim_de_semana_23_24_mai_1000": {
+   "total": 10.8,
+   "renda_1_menor": 19.3,
+   "renda_2": 15.0,
+   "renda_3": 7.0,
+   "renda_4": 9.7,
+   "renda_5_maior": 3.0
+  },
+  "fim_de_semana_30_31_mai_500": {
+   "total": 3.0,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.8,
+   "renda_3": 2.7,
+   "renda_4": 2.8,
+   "renda_5_maior": 0.9
+  },
+  "fim_de_semana_30_31_mai_800": {
+   "total": 6.8,
+   "renda_1_menor": 10.6,
+   "renda_2": 6.1,
+   "renda_3": 7.2,
+   "renda_4": 7.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_30_31_mai_1000": {
+   "total": 10.4,
+   "renda_1_menor": 14.5,
+   "renda_2": 11.9,
+   "renda_3": 10.9,
+   "renda_4": 10.9,
+   "renda_5_maior": 3.9
+  },
+  "fim_de_semana_06_07_jun_500": {
+   "total": 3.4,
+   "renda_1_menor": 4.6,
+   "renda_2": 5.3,
+   "renda_3": 2.5,
+   "renda_4": 3.3,
+   "renda_5_maior": 1.2
+  },
+  "fim_de_semana_06_07_jun_800": {
+   "total": 7.8,
+   "renda_1_menor": 11.7,
+   "renda_2": 9.5,
+   "renda_3": 5.1,
+   "renda_4": 7.8,
+   "renda_5_maior": 4.7
+  },
+  "fim_de_semana_06_07_jun_1000": {
+   "total": 11.5,
+   "renda_1_menor": 17.0,
+   "renda_2": 15.3,
+   "renda_3": 7.3,
+   "renda_4": 11.9,
+   "renda_5_maior": 5.9
+  },
+  "fim_de_semana_13_14_jun_500": {
+   "total": 3.4,
+   "renda_1_menor": 4.6,
+   "renda_2": 5.3,
+   "renda_3": 2.5,
+   "renda_4": 3.3,
+   "renda_5_maior": 1.2
+  },
+  "fim_de_semana_13_14_jun_800": {
+   "total": 7.8,
+   "renda_1_menor": 11.7,
+   "renda_2": 9.5,
+   "renda_3": 5.1,
+   "renda_4": 7.8,
+   "renda_5_maior": 4.7
+  },
+  "fim_de_semana_13_14_jun_1000": {
+   "total": 11.5,
+   "renda_1_menor": 17.0,
+   "renda_2": 15.3,
+   "renda_3": 7.3,
+   "renda_4": 11.9,
+   "renda_5_maior": 5.9
+  },
+  "fim_de_semana_20_21_jun_500": {
+   "total": 3.4,
+   "renda_1_menor": 4.6,
+   "renda_2": 5.3,
+   "renda_3": 2.5,
+   "renda_4": 3.3,
+   "renda_5_maior": 1.2
+  },
+  "fim_de_semana_20_21_jun_800": {
+   "total": 7.8,
+   "renda_1_menor": 11.7,
+   "renda_2": 9.5,
+   "renda_3": 5.1,
+   "renda_4": 7.8,
+   "renda_5_maior": 4.7
+  },
+  "fim_de_semana_20_21_jun_1000": {
+   "total": 11.5,
+   "renda_1_menor": 17.0,
+   "renda_2": 15.3,
+   "renda_3": 7.3,
+   "renda_4": 11.9,
+   "renda_5_maior": 5.9
+  },
+  "fim_de_semana_27_28_jun_500": {
+   "total": 3.4,
+   "renda_1_menor": 6.5,
+   "renda_2": 4.7,
+   "renda_3": 1.5,
+   "renda_4": 3.3,
+   "renda_5_maior": 1.2
+  },
+  "fim_de_semana_27_28_jun_800": {
+   "total": 7.5,
+   "renda_1_menor": 12.2,
+   "renda_2": 9.7,
+   "renda_3": 4.5,
+   "renda_4": 7.6,
+   "renda_5_maior": 3.5
+  },
+  "fim_de_semana_27_28_jun_1000": {
+   "total": 11.3,
+   "renda_1_menor": 16.6,
+   "renda_2": 15.4,
+   "renda_3": 8.5,
+   "renda_4": 11.1,
+   "renda_5_maior": 4.6
+  },
+  "fim_de_semana_04_05_jul_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_04_05_jul_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_04_05_jul_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_11_12_jul_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_11_12_jul_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_11_12_jul_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_18_19_jul_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_18_19_jul_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_18_19_jul_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_25_26_jul_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_25_26_jul_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_25_26_jul_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_01_02_ago_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_01_02_ago_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_01_02_ago_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_08_09_ago_500": {
+   "total": 2.3,
+   "renda_1_menor": 4.7,
+   "renda_2": 2.5,
+   "renda_3": 0.7,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_08_09_ago_800": {
+   "total": 4.7,
+   "renda_1_menor": 6.9,
+   "renda_2": 4.5,
+   "renda_3": 3.8,
+   "renda_4": 5.8,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_08_09_ago_1000": {
+   "total": 7.4,
+   "renda_1_menor": 9.1,
+   "renda_2": 8.7,
+   "renda_3": 8.1,
+   "renda_4": 7.6,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_15_16_ago_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_15_16_ago_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_15_16_ago_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_22_23_ago_500": {
+   "total": 2.5,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.9,
+   "renda_3": 0.2,
+   "renda_4": 3.0,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_22_23_ago_800": {
+   "total": 5.6,
+   "renda_1_menor": 8.5,
+   "renda_2": 7.6,
+   "renda_3": 2.6,
+   "renda_4": 6.4,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_22_23_ago_1000": {
+   "total": 8.2,
+   "renda_1_menor": 11.2,
+   "renda_2": 11.3,
+   "renda_3": 6.1,
+   "renda_4": 8.8,
+   "renda_5_maior": 3.7
+  },
+  "fim_de_semana_29_30_ago_500": {
+   "total": 3.1,
+   "renda_1_menor": 5.8,
+   "renda_2": 3.3,
+   "renda_3": 2.0,
+   "renda_4": 3.7,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_29_30_ago_800": {
+   "total": 6.4,
+   "renda_1_menor": 9.6,
+   "renda_2": 5.9,
+   "renda_3": 6.3,
+   "renda_4": 7.5,
+   "renda_5_maior": 2.8
+  },
+  "fim_de_semana_29_30_ago_1000": {
+   "total": 10.0,
+   "renda_1_menor": 12.7,
+   "renda_2": 10.5,
+   "renda_3": 11.7,
+   "renda_4": 10.5,
+   "renda_5_maior": 4.6
+  },
+  "fim_de_semana_05_06_set_500": {
+   "total": 3.4,
+   "renda_1_menor": 4.9,
+   "renda_2": 3.8,
+   "renda_3": 4.2,
+   "renda_4": 2.8,
+   "renda_5_maior": 1.3
+  },
+  "fim_de_semana_05_06_set_800": {
+   "total": 7.3,
+   "renda_1_menor": 10.6,
+   "renda_2": 6.0,
+   "renda_3": 8.6,
+   "renda_4": 6.6,
+   "renda_5_maior": 4.9
+  },
+  "fim_de_semana_05_06_set_1000": {
+   "total": 11.3,
+   "renda_1_menor": 14.4,
+   "renda_2": 11.6,
+   "renda_3": 12.1,
+   "renda_4": 11.5,
+   "renda_5_maior": 6.8
+  },
+  "fim_de_semana_12_13_set_500": {
+   "total": 3.9,
+   "renda_1_menor": 5.9,
+   "renda_2": 6.1,
+   "renda_3": 2.7,
+   "renda_4": 3.4,
+   "renda_5_maior": 1.3
+  },
+  "fim_de_semana_12_13_set_800": {
+   "total": 8.8,
+   "renda_1_menor": 14.5,
+   "renda_2": 10.3,
+   "renda_3": 5.7,
+   "renda_4": 8.8,
+   "renda_5_maior": 5.0
+  },
+  "fim_de_semana_12_13_set_1000": {
+   "total": 13.3,
+   "renda_1_menor": 19.4,
+   "renda_2": 15.6,
+   "renda_3": 8.3,
+   "renda_4": 13.8,
+   "renda_5_maior": 9.2
+  },
+  "fim_de_semana_19_20_set_500": {
+   "total": 3.3,
+   "renda_1_menor": 6.0,
+   "renda_2": 4.7,
+   "renda_3": 3.0,
+   "renda_4": 1.9,
+   "renda_5_maior": 1.0
+  },
+  "fim_de_semana_19_20_set_800": {
+   "total": 7.2,
+   "renda_1_menor": 13.3,
+   "renda_2": 7.3,
+   "renda_3": 7.0,
+   "renda_4": 5.2,
+   "renda_5_maior": 3.4
+  },
+  "fim_de_semana_19_20_set_1000": {
+   "total": 11.2,
+   "renda_1_menor": 18.0,
+   "renda_2": 13.0,
+   "renda_3": 10.8,
+   "renda_4": 9.2,
+   "renda_5_maior": 4.9
+  },
+  "fim_de_semana_26_27_set_500": {
+   "total": 3.7,
+   "renda_1_menor": 6.0,
+   "renda_2": 5.8,
+   "renda_3": 3.5,
+   "renda_4": 2.8,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_26_27_set_800": {
+   "total": 8.1,
+   "renda_1_menor": 13.8,
+   "renda_2": 9.7,
+   "renda_3": 8.1,
+   "renda_4": 5.0,
+   "renda_5_maior": 3.9
+  },
+  "fim_de_semana_26_27_set_1000": {
+   "total": 12.5,
+   "renda_1_menor": 18.5,
+   "renda_2": 16.2,
+   "renda_3": 12.5,
+   "renda_4": 10.6,
+   "renda_5_maior": 5.0
+  },
+  "fim_de_semana_03_04_out_500": {
+   "total": 3.5,
+   "renda_1_menor": 6.1,
+   "renda_2": 5.5,
+   "renda_3": 3.0,
+   "renda_4": 2.0,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_03_04_out_800": {
+   "total": 7.1,
+   "renda_1_menor": 10.9,
+   "renda_2": 9.8,
+   "renda_3": 6.8,
+   "renda_4": 4.2,
+   "renda_5_maior": 4.0
+  },
+  "fim_de_semana_03_04_out_1000": {
+   "total": 11.2,
+   "renda_1_menor": 15.5,
+   "renda_2": 16.2,
+   "renda_3": 11.5,
+   "renda_4": 7.5,
+   "renda_5_maior": 5.4
+  },
+  "fim_de_semana_10_11_out_500": {
+   "total": 3.3,
+   "renda_1_menor": 6.3,
+   "renda_2": 4.4,
+   "renda_3": 3.4,
+   "renda_4": 2.3,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_10_11_out_800": {
+   "total": 6.9,
+   "renda_1_menor": 11.1,
+   "renda_2": 9.2,
+   "renda_3": 9.3,
+   "renda_4": 4.4,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_10_11_out_1000": {
+   "total": 11.5,
+   "renda_1_menor": 14.9,
+   "renda_2": 15.6,
+   "renda_3": 15.8,
+   "renda_4": 9.6,
+   "renda_5_maior": 1.7
+  },
+  "fim_de_semana_17_18_out_500": {
+   "total": 3.7,
+   "renda_1_menor": 6.0,
+   "renda_2": 5.8,
+   "renda_3": 3.5,
+   "renda_4": 2.8,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_17_18_out_800": {
+   "total": 8.1,
+   "renda_1_menor": 13.8,
+   "renda_2": 9.7,
+   "renda_3": 8.1,
+   "renda_4": 5.0,
+   "renda_5_maior": 3.9
+  },
+  "fim_de_semana_17_18_out_1000": {
+   "total": 12.5,
+   "renda_1_menor": 18.5,
+   "renda_2": 16.2,
+   "renda_3": 12.5,
+   "renda_4": 10.6,
+   "renda_5_maior": 5.0
+  },
+  "fim_de_semana_24_25_out_500": {
+   "total": 3.5,
+   "renda_1_menor": 6.6,
+   "renda_2": 5.5,
+   "renda_3": 2.6,
+   "renda_4": 2.0,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_24_25_out_800": {
+   "total": 7.2,
+   "renda_1_menor": 11.3,
+   "renda_2": 9.4,
+   "renda_3": 6.8,
+   "renda_4": 4.5,
+   "renda_5_maior": 4.0
+  },
+  "fim_de_semana_24_25_out_1000": {
+   "total": 11.0,
+   "renda_1_menor": 15.1,
+   "renda_2": 15.4,
+   "renda_3": 11.4,
+   "renda_4": 7.6,
+   "renda_5_maior": 5.4
+  },
+  "fim_de_semana_31_01_out_500": {
+   "total": 3.7,
+   "renda_1_menor": 5.8,
+   "renda_2": 5.5,
+   "renda_3": 3.0,
+   "renda_4": 3.4,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_31_01_out_800": {
+   "total": 7.4,
+   "renda_1_menor": 9.6,
+   "renda_2": 8.2,
+   "renda_3": 7.7,
+   "renda_4": 7.4,
+   "renda_5_maior": 3.9
+  },
+  "fim_de_semana_31_01_out_1000": {
+   "total": 11.0,
+   "renda_1_menor": 13.0,
+   "renda_2": 13.5,
+   "renda_3": 12.6,
+   "renda_4": 11.1,
+   "renda_5_maior": 5.0
+  },
+  "fim_de_semana_07_08_nov_500": {
+   "total": 3.7,
+   "renda_1_menor": 5.8,
+   "renda_2": 5.5,
+   "renda_3": 3.0,
+   "renda_4": 3.4,
+   "renda_5_maior": 0.6
+  },
+  "fim_de_semana_07_08_nov_800": {
+   "total": 7.4,
+   "renda_1_menor": 9.6,
+   "renda_2": 8.2,
+   "renda_3": 7.7,
+   "renda_4": 7.4,
+   "renda_5_maior": 3.9
+  },
+  "fim_de_semana_07_08_nov_1000": {
+   "total": 11.0,
+   "renda_1_menor": 13.0,
+   "renda_2": 13.5,
+   "renda_3": 12.6,
+   "renda_4": 11.1,
+   "renda_5_maior": 5.0
+  },
+  "fim_de_semana_14_15_nov_500": {
+   "total": 3.5,
+   "renda_1_menor": 5.8,
+   "renda_2": 4.4,
+   "renda_3": 3.0,
+   "renda_4": 3.9,
+   "renda_5_maior": 0.3
+  },
+  "fim_de_semana_14_15_nov_800": {
+   "total": 7.4,
+   "renda_1_menor": 10.1,
+   "renda_2": 8.7,
+   "renda_3": 9.3,
+   "renda_4": 8.1,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_14_15_nov_1000": {
+   "total": 12.1,
+   "renda_1_menor": 13.5,
+   "renda_2": 14.7,
+   "renda_3": 16.5,
+   "renda_4": 14.2,
+   "renda_5_maior": 1.7
+  },
+  "fim_de_semana_21_22_nov_500": {
+   "total": 3.3,
+   "renda_1_menor": 4.5,
+   "renda_2": 3.6,
+   "renda_3": 2.9,
+   "renda_4": 4.6,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_21_22_nov_800": {
+   "total": 7.1,
+   "renda_1_menor": 7.7,
+   "renda_2": 8.5,
+   "renda_3": 8.0,
+   "renda_4": 8.6,
+   "renda_5_maior": 2.8
+  },
+  "fim_de_semana_21_22_nov_1000": {
+   "total": 11.9,
+   "renda_1_menor": 11.0,
+   "renda_2": 14.8,
+   "renda_3": 14.6,
+   "renda_4": 14.9,
+   "renda_5_maior": 4.1
+  },
+  "fim_de_semana_28_29_nov_500": {
+   "total": 3.2,
+   "renda_1_menor": 0.6,
+   "renda_2": 3.3,
+   "renda_3": 4.1,
+   "renda_4": 6.5,
+   "renda_5_maior": 1.5
+  },
+  "fim_de_semana_28_29_nov_800": {
+   "total": 7.4,
+   "renda_1_menor": 3.0,
+   "renda_2": 6.4,
+   "renda_3": 8.8,
+   "renda_4": 13.5,
+   "renda_5_maior": 5.4
+  },
+  "fim_de_semana_28_29_nov_1000": {
+   "total": 11.5,
+   "renda_1_menor": 4.1,
+   "renda_2": 11.0,
+   "renda_3": 12.6,
+   "renda_4": 22.2,
+   "renda_5_maior": 7.5
+  },
+  "fim_de_semana_05_06_dez_500": {
+   "total": 4.4,
+   "renda_1_menor": 5.3,
+   "renda_2": 7.2,
+   "renda_3": 4.2,
+   "renda_4": 4.6,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_05_06_dez_800": {
+   "total": 9.3,
+   "renda_1_menor": 9.0,
+   "renda_2": 12.8,
+   "renda_3": 11.2,
+   "renda_4": 9.4,
+   "renda_5_maior": 4.0
+  },
+  "fim_de_semana_05_06_dez_1000": {
+   "total": 14.2,
+   "renda_1_menor": 12.3,
+   "renda_2": 18.3,
+   "renda_3": 18.2,
+   "renda_4": 16.7,
+   "renda_5_maior": 5.4
+  },
+  "fim_de_semana_12_13_dez_500": {
+   "total": 4.4,
+   "renda_1_menor": 5.3,
+   "renda_2": 7.2,
+   "renda_3": 4.2,
+   "renda_4": 4.6,
+   "renda_5_maior": 0.7
+  },
+  "fim_de_semana_12_13_dez_800": {
+   "total": 9.3,
+   "renda_1_menor": 9.0,
+   "renda_2": 12.8,
+   "renda_3": 11.2,
+   "renda_4": 9.4,
+   "renda_5_maior": 4.0
+  },
+  "fim_de_semana_12_13_dez_1000": {
+   "total": 14.2,
+   "renda_1_menor": 12.3,
+   "renda_2": 18.3,
+   "renda_3": 18.2,
+   "renda_4": 16.7,
+   "renda_5_maior": 5.4
+  },
+  "fim_de_semana_19_20_dez_500": {
+   "total": 4.8,
+   "renda_1_menor": 8.4,
+   "renda_2": 9.3,
+   "renda_3": 3.2,
+   "renda_4": 2.2,
+   "renda_5_maior": 0.9
+  },
+  "fim_de_semana_19_20_dez_800": {
+   "total": 10.2,
+   "renda_1_menor": 16.1,
+   "renda_2": 17.0,
+   "renda_3": 9.8,
+   "renda_4": 5.5,
+   "renda_5_maior": 2.7
+  },
+  "fim_de_semana_19_20_dez_1000": {
+   "total": 15.6,
+   "renda_1_menor": 21.7,
+   "renda_2": 24.0,
+   "renda_3": 16.4,
+   "renda_4": 11.8,
+   "renda_5_maior": 3.9
+  },
+  "fim_de_semana_26_27_dez_500": {
+   "total": 2.5,
+   "renda_1_menor": 3.4,
+   "renda_2": 3.4,
+   "renda_3": 0.8,
+   "renda_4": 3.2,
+   "renda_5_maior": 1.6
+  },
+  "fim_de_semana_26_27_dez_800": {
+   "total": 6.2,
+   "renda_1_menor": 8.5,
+   "renda_2": 8.7,
+   "renda_3": 2.5,
+   "renda_4": 5.6,
+   "renda_5_maior": 5.4
+  },
+  "fim_de_semana_26_27_dez_1000": {
+   "total": 9.7,
+   "renda_1_menor": 12.0,
+   "renda_2": 11.7,
+   "renda_3": 5.1,
+   "renda_4": 10.6,
+   "renda_5_maior": 9.1
+  }
+ },
+ "fim_de_semana": {
+  "domingos": 43,
+  "postos_min": 6,
+  "postos_max": 13,
+  "cobertura_min": 7.4,
+  "cobertura_max": 17.6,
+  "cobertura_mediana": 11.0,
+  "total_postos": 134,
+  "renda_1_min": 4.1,
+  "renda_1_max": 21.7,
+  "avisos_achados": 44,
+  "domingos_sem_aviso": 7,
+  "domingos_do_ano": 52,
+  "postos_mediana": 8.0,
+  "com_carnaval": {
+   "domingos": 44,
+   "postos_min": 2,
+   "postos_max": 13,
+   "cobertura_min": 1.5,
+   "cobertura_max": 17.6,
+   "cobertura_mediana": 11.0
+  },
+  "sem_avisos_genericos": {
+   "domingos": 38,
+   "postos_min": 6,
+   "postos_max": 13,
+   "cobertura_min": 7.4,
+   "cobertura_max": 17.6,
+   "cobertura_mediana": 11.1
+  },
+  "carnaval": {
+   "postos": 2,
+   "cobertura": 1.5
+  },
+  "sabados_com_nomes": {
+   "01-10": {
+    "postos": 6,
+    "total": 7.6
+   },
+   "02-28": {
+    "postos": 71,
+    "total": 65.5
+   },
+   "08-22": {
+    "postos": 83,
+    "total": 69.8
+   }
+  },
+  "medianas": {
+   "total": 11.0,
+   "renda_1_menor": 15.5,
+   "renda_2": 14.5,
+   "renda_3": 9.4,
+   "renda_4": 10.6,
+   "renda_5_maior": 4.6
+  }
+ }
+}

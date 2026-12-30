@@ -1,0 +1,278 @@
+{
+ "modelos": {
+  "construiu": "claude-opus-5-6 (effort low)",
+  "corrigiu": "claude-opus-5-6 (effort medium)"
+ },
+ "coletas": [
+  {
+   "id": "obras_2019",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=201900&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2019.json",
+   "http_status": 200,
+   "bytes": 66777,
+   "sha256": "6c6ffd4444cf25e7fc0c8c991993071b6f265d27139752f82cf56abf302b0b97",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "id": "obras_2020",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202000&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2020.json",
+   "http_status": 200,
+   "bytes": 107520,
+   "sha256": "3e3090dc3a09f1d701797bfae2aceeff473fd4a68fd60497fa9aa14f5823ba17",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:46:52+00:00"
+  },
+  {
+   "id": "obras_2021",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202100&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2021.json",
+   "http_status": 200,
+   "bytes": 15483,
+   "sha256": "204491ee4949275c0e34b9e2d1e5c055d4d76b3bb89760dffda113e45d0f8dcb",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:46:53+00:00"
+  },
+  {
+   "id": "obras_2022",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202200&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2022.json",
+   "http_status": 200,
+   "bytes": 55257,
+   "sha256": "a359c8576c862e344610c655c9d45ba76437db55c13db59844e23c2bc6590806",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:46:55+00:00"
+  },
+  {
+   "id": "obras_2023",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202300&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2023.json",
+   "http_status": 200,
+   "bytes": 60564,
+   "sha256": "af3f1651071d9d7efe984217d868b7c90d3bfe3b4d3a83d99e9166846bd85a89",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:46:56+00:00"
+  },
+  {
+   "id": "obras_2024",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202400&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2024.json",
+   "http_status": 200,
+   "bytes": 18865,
+   "sha256": "bb5c66459d76174ff08316759a91e4cda36fa3ac3ba65a62df8265e7e8bb1c96",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:46:58+00:00"
+  },
+  {
+   "id": "obras_2025",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202500&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2025.json",
+   "http_status": 200,
+   "bytes": 3051,
+   "sha256": "aa44c3d5346f987e717d9d1733c795c39f6c083893bda8a736b0d0e37a937d8f",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:47:00+00:00"
+  },
+  {
+   "id": "obras_2026",
+   "url": "https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202600&data_inicio=20100101&data_fim=20261231&$count=1000",
+   "arquivo": "raw/obras_2026.json",
+   "http_status": 200,
+   "bytes": 19444,
+   "sha256": "670f0134c4aa9d9b220e48a4a15c1ebd3e2407b6d9d02bca99c0c6a82b900480",
+   "licenca": "não localizada na documentação da API",
+   "coletado_em_utc": "2026-12-30T01:47:01+00:00"
+  },
+  {
+   "id": "canais",
+   "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/recursos-hidricos",
+   "arquivo": "raw/canais.html",
+   "http_status": 200,
+   "bytes": 511636,
+   "sha256": "17c0bcbd869cdc85178b7df5718c30fedb6016f27c9c1c68361169b76e26ae42",
+   "licenca": "não confirmada",
+   "coletado_em_utc": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "id": "canais_promessa",
+   "url": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-comeca-2026-reforcando-o-trabalho-preventivo-de-limpeza-de-lagoas-e-canais",
+   "arquivo": "raw/canais_promessa.html",
+   "http_status": 200,
+   "bytes": 43558,
+   "sha256": "0270b8e474bc0e0caab7524c06e8dc5f8d3fb1fa52f43085e73ac25c14ff0bda",
+   "licenca": "não confirmada",
+   "coletado_em_utc": "2026-12-30T01:46:55+00:00"
+  },
+  {
+   "id": "banco_mundial",
+   "url": "https://documents.worldbank.org/curated/en/099071026170533864/pdf/BOSIB-e1876fc8-071e-4239-8063-5a0167d46490.pdf",
+   "arquivo": "raw/banco_mundial.pdf",
+   "http_status": 200,
+   "bytes": 1484896,
+   "sha256": "36be7bcb8c7aa7cba51c97b7abed283a588700e0111b14d4d2cf28b1453426e8",
+   "licenca": "não confirmada (documento público do Banco Mundial)",
+   "coletado_em_utc": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "id": "bueiros",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5505146/fullTextXML",
+   "arquivo": "raw/bueiros.xml",
+   "http_status": 200,
+   "bytes": 57759,
+   "sha256": "26e3e0055ba4867f08c45bc1eca3a87b6f84df060144fc1f8f3f3a12658ac803",
+   "licenca": "CC BY 4.0",
+   "coletado_em_utc": "2026-12-30T01:46:51+00:00"
+  },
+  {
+   "id": "ahmedabad",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML",
+   "arquivo": "raw/ahmedabad.xml",
+   "http_status": 200,
+   "bytes": 85675,
+   "sha256": "4ff1cad1c8d844e57d75feaa84a9452aea949f5ac29c2e8e1070141316aa8475",
+   "licenca": "CC BY 4.0",
+   "coletado_em_utc": "2026-12-30T01:47:05+00:00"
+  },
+  {
+   "id": "montreal",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5089885/fullTextXML",
+   "arquivo": "raw/montreal.xml",
+   "http_status": 200,
+   "bytes": 92165,
+   "sha256": "15e59b9fd1f124b41ec0ff1374c7e1ed3a7d8af8bc9a5298b33a2db0df1b823a",
+   "licenca": "domínio público (indicado no artigo)",
+   "coletado_em_utc": "2026-12-30T01:47:15+00:00"
+  },
+  {
+   "id": "heraclito_promessa",
+   "url": "https://diariodonordeste.verdesmares.com.br/ceara/obra-da-heraclito-graca-sera-entregue-ate-30-de-abril-mas-nao-vai-acabar-com-alagamentos-diz-evandro-1.3613775",
+   "arquivo": "raw/heraclito_promessa.html",
+   "http_status": 200,
+   "bytes": 177044,
+   "sha256": "894f32d84e650f40a452d2c2536bd822cb8947b9b20cbe0c6aa89dc0c0c96c36",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "id": "heraclito_entrega",
+   "url": "https://diariodonordeste.verdesmares.com.br/ceara/avenida-heraclito-graca-e-liberada-para-transito-apos-obras-de-drenagem-e-requalificacao-1.3645547",
+   "arquivo": "raw/heraclito_entrega.html",
+   "http_status": 200,
+   "bytes": 172144,
+   "sha256": "9ad943cff6adde28e9a4370d7be6f77655607bc3d4aecde922ca078e116757a1",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:51+00:00"
+  },
+  {
+   "id": "decreto",
+   "url": "https://diariodonordeste.verdesmares.com.br/ceara/fortaleza-cria-plano-com-rotas-de-fuga-abrigos-e-possivel-suspensao-de-aulas-devido-ao-el-nino-1.3808270",
+   "arquivo": "raw/decreto.html",
+   "http_status": 200,
+   "bytes": 201479,
+   "sha256": "f91ee2b6b9ffd1d03ddc293d76e3ba779d5748f331022c7f9fde82b613248d5f",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:53+00:00"
+  },
+  {
+   "id": "salas_promessa",
+   "url": "https://diariodonordeste.verdesmares.com.br/ceara/todas-as-salas-de-aula-da-rede-publica-de-fortaleza-terao-ar-condicionado-ate-2028-promete-evandro-1.3612001",
+   "arquivo": "raw/salas_promessa.html",
+   "http_status": 200,
+   "bytes": 180885,
+   "sha256": "9850a0447da5136a41f7ddaf9c97461817c942ed87c6a233d6ed4c5153e68791",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:54+00:00"
+  },
+  {
+   "id": "heraclito_2026",
+   "url": "https://mais.opovo.com.br/reportagens-especiais/pajeu-redivivo/2026/03/18/pajeu-e-alagamentos-na-heraclito-graca-o-que-mudou.html",
+   "arquivo": "raw/heraclito_2026.html",
+   "http_status": 200,
+   "bytes": 106933,
+   "sha256": "08a92bd89ce2c9df0738ac80f61a5664d30c8365752def2fe2c2dc156abb321c",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "id": "salas_situacao",
+   "url": "https://mais.opovo.com.br/jornal/cidades/2026/12/10/fortaleza-antecipa-fim-do-calendario-da-educacao-infantil-para-obras-de-climatizacao.html",
+   "arquivo": "raw/salas_situacao.html",
+   "http_status": 200,
+   "bytes": 62360,
+   "sha256": "4b1c21801cd6b1b61423d82acfc6f16aa70fc674751f32a7bc93572561c1f053",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:52+00:00"
+  },
+  {
+   "id": "protocolo",
+   "url": "https://mais.opovo.com.br/colunistas/vertical/2026/12/09/prefeitura-inicia-elaboracao-de-novo-protocolo-de-calor-extremo-em-fortaleza.html",
+   "arquivo": "raw/protocolo.html",
+   "http_status": 200,
+   "bytes": 55563,
+   "sha256": "1db40730673e6b7f177cb8f9f1147a743396a828921c3d7aec4b06995495722f",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:53+00:00"
+  },
+  {
+   "id": "estacoes_promessa",
+   "url": "https://mais.opovo.com.br/jornal/cidades/2026/11/09/plano-de-enfrentamento-ao-el-nino-tera-avisos-por-mensagens-e-hidratacao-em-hospitais.html",
+   "arquivo": "raw/estacoes_promessa.html",
+   "http_status": 200,
+   "bytes": 79090,
+   "sha256": "7824fa5bf6e157e13a81a7f00b524610ddddbefbbb0927991102ded93ab4583f",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:55+00:00"
+  },
+  {
+   "id": "estacoes_situacao",
+   "url": "https://mais.opovo.com.br/jornal/farol/2026/11/22/fortaleza-passa-de-11-para-20-estacoes-de-monitoramento-meteorologico.html",
+   "arquivo": "raw/estacoes_situacao.html",
+   "http_status": 200,
+   "bytes": 64197,
+   "sha256": "11ac8638d90ace3bcab9e0d910bfb0ea03a806ea922fd70a89eef7e9f21a7a75",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:56+00:00"
+  },
+  {
+   "id": "palmeiras",
+   "url": "https://ointrigante.com.br/prefeito-sarto-entrega-1a-etapa-do-proinfra-no-palmeiras-com-urbanizacao-de-sete-ruas-e-nova-areninha/",
+   "arquivo": "raw/palmeiras.html",
+   "http_status": 200,
+   "bytes": 72589,
+   "sha256": "f0e122e93d73c893223fab0cc13ff735934dab97febe6142048d2f110d39ee1f",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "id": "ancuri",
+   "url": "https://www.portalin.com.br/in-connection/sarto-entrega-obras-de-urbanizacao-no-bairro-ancuri/",
+   "arquivo": "raw/ancuri.html",
+   "http_status": 200,
+   "bytes": 151633,
+   "sha256": "1c31e3138d43eb3377875896671f8d42c7aaac33a12057d2e088f9fdd7432093",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T02:54:48+00:00"
+  },
+  {
+   "id": "heraclito_buraco",
+   "url": "https://mais.opovo.com.br/jornal/cidades/2026/05/19/buraco-se-abre-na-heraclito-graca-durante-chuvas-do-fim-de-semana-em-fortaleza.html",
+   "arquivo": "raw/heraclito_buraco.html",
+   "http_status": 200,
+   "bytes": 74320,
+   "sha256": "82f3aad8b5e59bbdb00d8b113a5645bbfe4a4630eb6accff0f4220d500478b72",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T02:54:48+00:00"
+  },
+  {
+   "id": "canais_imprensa",
+   "url": "https://gcmais.com.br/noticias/2026/11/04/fortaleza-retira-58-mil-toneladas-de-lixo-de-canais-e-lagoas-em-2026",
+   "arquivo": "raw/canais_imprensa.html",
+   "http_status": 200,
+   "bytes": 373451,
+   "sha256": "1e12d52b082bf9bf2eaa1d4e966d3f09f44eb362f3709184e4d687be9f6c51ff",
+   "licenca": "imprensa: direitos reservados; só citação curta",
+   "coletado_em_utc": "2026-12-30T02:54:49+00:00"
+  }
+ ]
+}

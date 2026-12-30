@@ -28,6 +28,27 @@
 | **Querido Diário** | Código em [MIT](https://raw.githubusercontent.com/okfn-brasil/querido-diario/main/LICENSE.md). **Nenhuma licença de dados localizada** na documentação lida. Atos oficiais não são objeto de direito autoral: [Lei 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm), art. 8º, IV | Sem vedação localizada | Não localizado | **Alto (LGPD):** diários trazem nomes e CPFs | **Com condicionante:** quarentena e remoção de dado pessoal antes de indexar |
 | **SUPESP** | **Não verificado:** [ce.gov.br/supesp](https://www.ce.gov.br/supesp/) respondeu HTTP 403 | Desconhecido | Desconhecido | Médio a alto | **Pendente:** só agregados anonimizados; pedir termo de reuso (minuta 03) |
 
+### 2.1 Fontes novas da Sprint 4
+
+Leitura em 30/12/2026, por IA, no [laudo da Sprint 4](../../reports/auditoria/LEGAL_S4.md). Todas as linhas seguem **propostas**. "Não confirmada" não é autorização. Arquivo por arquivo: [FONTES](../../data/sprint4/FONTES.md).
+
+| Fonte | Licença ou termo encontrado | Situação | Parecer proposto |
+|---|---|---|---|
+| **TCE-CE (SIM, obras)** | A [página da API](https://api-dados-abertos.tce.ce.gov.br/sim/) não mostrou termo na leitura automática | Não confirmada | **Com condicionante:** recorte mínimo, com crédito |
+| **SIMDA (SMS Fortaleza)** | [Página inicial](https://simda.sms.fortaleza.ce.gov.br/simda/index) sem termo | Não confirmada | **Com condicionante:** só totais, sem contagem de 1 a 9 |
+| **DATASUS (SINAN e SIM)** | Site não respondeu | Não confirmada | **Com condicionante:** só totais, sem contagem de 1 a 9 |
+| **Observatório de Riscos Climáticos** | Os [termos](https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/termos-de-uso) não trazem permissão de reuso | Não confirmada | **Com condicionante:** só agregados; não copiar a base |
+| **SINISA (Ministério das Cidades)** | [Rodapé](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa) em CC BY-ND 3.0 | Declarada no rodapé; alcance sobre as planilhas em dúvida | **Não publicar recorte.** Citar poucos números |
+| **INEP e MDS** | Rodapé em CC BY-ND; [Decreto 8.777/2016](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8777.htm), art. 4º, em sentido aberto | Em dúvida | **Com condicionante:** crédito; decidir com advogado |
+| **Funceme** | Termo não localizado | Não confirmada | **Com condicionante:** crédito |
+| **OBPopRua/UFMG e CNMP** | Termo não localizado | Não confirmada | **Com condicionante:** crédito |
+| **Semace, por jornais** | Termo não localizado; usamos só fatos | Não confirmada | **Com condicionante:** crédito à Semace e aos jornais |
+| **Mapa Cultural do Ceará** | Termo não localizado | Não confirmada | **Não publicar a lista.** Horário conferido, com link |
+| **Imprensa** | Trechos curtos; Lei 9.610/1998, art. 46, III, pede autor e origem | Citação | **Com condicionante:** nome do jornal e link |
+| **OpenStreetMap, 9 coordenadas** | [ODbL 1.0](https://www.openstreetmap.org/copyright). A [diretriz](https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline) trata menos de 100 itens, em extração única, como não substancial | Lida | **Com condicionante:** crédito e link. Mais seguro: trocar a fonte |
+| **Iowa Environmental Mesonet** | [Domínio público](https://mesonet.agron.iastate.edu/disclaimer.php) | Lida | **Favorável:** crédito |
+| **Open-Meteo (ERA5)** | [CC BY 4.0](https://open-meteo.com/en/licence) | Lida | **Favorável:** crédito, link e aviso de alteração |
+
 ## 3. CKAN Fortaleza: distribuição real das licenças
 
 Contagem sobre os 640 datasets retornados em 2026-12-29.

@@ -1,0 +1,61 @@
+Fortaleza em Dados: tabelas dos gráficos
+
+RASCUNHO: falta revisão de advogado e profissional de saúde.
+Cite a fonte original. Onde a licença está pendente, confirme antes de republicar.
+
+Fonte: Prefeitura Municipal de Fortaleza - Fortaleza em Mapas (Ipplan Fortaleza). Acesso via API de Dados Abertos.
+Nove coordenadas: © OpenStreetMap contributors, sob a Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright e https://opendatacommons.org/licenses/odbl/1-0/
+Clima: contém informações modificadas do Copernicus Climate Change Service (ERA5), via Open-Meteo.com, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Vento no aeroporto: Iowa Environmental Mesonet.
+Praias: boletins da Semace, publicados por Blog do Eliomar, O Estado CE e iBand CE. Usamos só os fatos.
+Cálculos próprios com dados de IBGE, INEP, MDS, OBPopRua/UFMG, CNMP, Ministério da Saúde (SINAN e SIM), SMS Fortaleza (SIMDA), TCE-CE (SIM), Funceme, Defesa Civil e Observatório de Riscos Climáticos de Fortaleza. Esses órgãos não revisaram nem apoiam este trabalho.
+A licença MIT vale só para o código. Os dados seguem as regras de cada fonte. Onde está "não confirmada", consulte o órgão antes de republicar.
+
+postos.csv: Moradores com posto anunciado como aberto a até 1 km
+  Fonte: Prefeitura de Fortaleza, avisos de fevereiro a dezembro de 2026, e Fortaleza em Mapas; IBGE, Censo 2022
+  Endereço: https://www.fortaleza.ce.gov.br/noticias/fortaleza-mantem-nove-postos-de-saude-abertos-no-fim-de-semana-de-24-e-25-de-outubro
+  Consulta: 29/12/2026
+  Licença: Fortaleza em Mapas: uso com citação da fonte, conforme a página da API; licença não padronizada. IBGE, Censo 2022: licença a confirmar. Notícias: só os fatos foram usados.
+  Limite: Fica fora da conta o posto que só tinha vacina, só farmácia ou os dois. É o caso do Carnaval: dois postos, com 2% dos moradores a até 1 km. Isso não quer dizer cidade sem atendimento: as UPAs seguiram abertas. Em 5 dos 43 domingos, o aviso promete atendimento ou serviços de saúde, sem citar consulta; sem eles, a faixa não muda, e o valor do meio segue em 11%. Vale para o domingo, não para todo sábado: em 5 sábados houve mutirão em 67 a 131 postos, quase tudo com hora marcada. Em 26/9 e 17/10, eles também entregavam remédios. Nos dois mutirões com nomes, pelo menos 66% e 70% dos moradores tinham um posto a até 1 km, para quem tinha hora. Distância em linha reta, do centro do hexágono ao ponto: o caminho a pé é maior. População de 2022. Não é média do ano. Em 7 domingos não achamos aviso, o que não quer dizer posto fechado. O aviso de 2 e 3/5 não traz os nomes: entra só na contagem de postos. O POVO não foi lido por script, porque o site veda robôs. Anunciado não é conferido na porta. Não conta as UPAs, que abrem 24 horas para urgência.
+
+salas.csv: Salas climatizadas em Fortaleza, por rede
+  Fonte: INEP, Microdados do Censo Escolar da Educação Básica 2025 (Tabela_Escola_2025_V2)
+  Endereço: https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip
+  Consulta: 29/12/2026
+  Licença: Dados abertos INEP/MEC (LAI; licença específica não confirmada)
+  Limite: É o retrato declarado pelas escolas no Censo Escolar de 2025; não mostra obras posteriores nem se o aparelho funciona. O INEP conta como climatizada a sala com ar-condicionado, aquecedor ou climatizador; ventilador não conta. Os percentuais divulgados pela prefeitura usam outra base e não se comparam com este.
+
+refugios.csv: Lugares públicos, gratuitos e cobertos, sem contar os postos
+  Fonte: Sites oficiais dos lugares, Mapa Cultural do Ceará, OpenStreetMap, Prefeitura de Fortaleza e IBGE, Censo 2022
+  Endereço: https://github.com/tavares1/FortalezaEmDados/blob/main/data/sprint4/agua/refugios.csv
+  Consulta: 29/12/2026
+  Licença: Horários: só os fatos foram usados. Parte das coordenadas: OpenStreetMap, ODbL. Fortaleza em Mapas: uso com citação da fonte, conforme a página da API; licença não padronizada. IBGE, Censo 2022: licença a confirmar.
+  Limite: Distância em linha reta, do centro do hexágono ao ponto: o caminho a pé é maior. População de 2022. O menor número conta só abertura confirmada; o maior soma os lugares sem horário informado ou com fontes que divergem. Com parques e terminais, o domingo vai a 7% a 25%, e a terça, a 22% a 33%; no maior número, o parque é medido pela borda. Posto não é refúgio garantido: pode não ter sala fresca nem lugar para esperar. Com os postos anunciados em 43 domingos, o domingo vai a 10% a 23%. Se todos os 35 abrissem no domingo, seriam 20%. Praças ficam fora: 96% têm uma a até 1 km, sem garantia de sombra ou água.
+
+escada.csv: Ações do protocolo de calor que lemos, por nível
+  Fonte: Prefeitura de Fortaleza — Protocolo de Calor e Saúde (V01, nov/2026)
+  Endereço: https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/assets/docs/publications/V01_Publica%C3%A7%C3%A3o_Protocolo.pdf
+  Consulta: 29/12/2026
+  Licença: não confirmada (verificar Lei 9.610/1998, art. 8º, IV)
+  Limite: Mostra só o que está escrito, não o que foi feito. O nível 3 prevê medidas para "públicos prioritários" em geral (p. 28), sem dizer quais para quem vive na rua. Figuras podem ter escapado da busca.
+
+limpeza.csv: Limpezas de canais e lagoas concluídas por mês
+  Fonte: Observatório de Riscos Climáticos de Fortaleza
+  Endereço: https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/recursos-hidricos?ano=2025
+  Consulta: 29/12/2026
+  Licença: não confirmada nos termos de uso do Observatório (citação com fonte)
+  Limite: Conta ao menos uma conclusão registrada por local, não a extensão limpa nem o efeito na chuva. Não prova que a limpeza chegou a tempo. Foram 76 locais em 2024 e 125 em 2026, até 29/12. No portal, 12 de 46 limpezas de canal de 2025 terminaram antes de fevereiro.
+  Nota: Em outubro, novembro e dezembro de 2026, a fonte não traz nenhuma limpeza concluída. Pode ser atraso no registro, e não falta de limpeza.
+
+doencas.csv: Parte dos registros do ano em cada mês, de 2015 a 2025
+  Fonte: Secretaria Municipal da Saúde de Fortaleza, SIMDA; leptospirose: Ministério da Saúde, SINAN (arquivos públicos do DATASUS)
+  Endereço: https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2025&modo=bairro
+  Consulta: 30/12/2026
+  Licença: não confirmada
+  Limite: Não prova que a chuva causa os casos nem diz quantos haverá em 2027. É a parte do ano, não o tamanho do problema. Fora desses meses também há casos: em junho estão 12,2% dos registros de dengue e 14% dos de chikungunya.
+
+obras.csv: Obras com drenagem iniciadas em 2026
+  Fonte: Tribunal de Contas do Ceará, cadastro de obras municipais (SIM)
+  Endereço: https://api-dados-abertos.tce.ce.gov.br/sim/obras_municipais_servicos_engenharia?codigo_municipio=057&exercicio_orcamento=202600&data_inicio=20100101&data_fim=20261231&$count=1000
+  Consulta: 29/12/2026
+  Licença: não localizada na documentação da API
+  Limite: Não diz que as obras estão atrasadas, nem que nenhum trecho funciona antes do fim. Prazo longo é comum: 9 das 10 têm um ano ou mais. O cadastro não traz obra com drenagem em 2025. O valor inclui asfalto e urbanização.

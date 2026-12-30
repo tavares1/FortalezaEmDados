@@ -1,0 +1,118 @@
+[
+  {
+    "id": "S4-CALOR-01",
+    "capitulo": 1,
+    "frase": "No Censo Escolar de 2025, 68,3% das escolas municipais de Fortaleza tinham ao menos uma sala climatizada, mas só 25,5% das salas eram climatizadas. Segundo a imprensa, a prefeitura relatou avanço depois disso.",
+    "valor": 25.5,
+    "unidade": "% das salas municipais utilizadas climatizadas",
+    "periodo": "2025",
+    "lugar": "Fortaleza (CE), rede municipal",
+    "tipo": "CALCULADO",
+    "forca": "Forte",
+    "limite": "É o retrato declarado pelas escolas no Censo Escolar de 2025; não mostra obras posteriores nem se o aparelho funciona. O INEP conta como climatizada a sala com ar-condicionado, aquecedor ou climatizador; ventilador não conta. Os percentuais divulgados pela prefeitura usam outra base e não se comparam com este.",
+    "fonte_nome": "INEP, Microdados do Censo Escolar da Educação Básica 2025 (Tabela_Escola_2025_V2)",
+    "fonte_url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip",
+    "consulta": "2026-12-29",
+    "licenca": "Dados abertos INEP/MEC (LAI; licença específica não confirmada)",
+    "ressalva_curta": "Retrato de 2025. Conta ar ou climatizador; ventilador não conta.",
+    "dados": "data/sprint4/calor/escolas_climatizacao_2024_2025.csv",
+    "fontes_apoio": [
+      {
+        "nome": "Diário do Nordeste, promessa de julho de 2025",
+        "url": "https://diariodonordeste.verdesmares.com.br/ceara/com-71-escolas-com-ar-condicionado-ate-1-de-agosto-fortaleza-chegara-a-30-da-rede-climatizada-1.3672975",
+        "consulta": "2026-12-29"
+      },
+      {
+        "nome": "Diário do Nordeste, balanço de 2026",
+        "url": "https://diariodonordeste.verdesmares.com.br/ceara/rede-de-ensino-de-fortaleza-avanca-com-infraestrutura-e-cardapio-reformulado-1.3772549",
+        "consulta": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "S4-CALOR-03",
+    "capitulo": 1,
+    "frase": "Em Fortaleza, 36,0% de quem vai de ônibus ao trabalho leva mais de 1 hora só na ida. É a 5ª maior taxa entre as 27 capitais e 5,3 vezes a de quem vai de carro (6,7%).",
+    "valor": 36.0,
+    "unidade": "% dos usuários de ônibus que levam mais de 1 hora só na ida",
+    "periodo": "2022",
+    "lugar": "Fortaleza (CE), comparada às 27 capitais",
+    "tipo": "CALCULADO",
+    "forca": "Forte",
+    "limite": "Conta quem trabalha fora de casa, volta 3 dias ou mais por semana e passa a maior parte do trajeto no ônibus. O tempo é o declarado pela pessoa e soma cada meio e o trecho a pé; o IBGE não diz se inclui a espera. Não informa se o ônibus tinha ar-condicionado. É estimativa da amostra do Censo.",
+    "fonte_nome": "IBGE, Censo Demográfico 2022, amostra (SIDRA, tabela 10330)",
+    "fonte_url": "https://servicodados.ibge.gov.br/api/v3/agregados/10330/metadados",
+    "consulta": "2026-12-29",
+    "licenca": "Dados públicos IBGE (Decreto 8.777/2016; termo específico não confirmado)",
+    "ressalva_curta": "Soma o tempo em cada meio e a pé; estimativa da amostra do Censo.",
+    "dados": "data/sprint4/calor/deslocamento_onibus_capitais_2022.csv",
+    "fontes_apoio": [
+      {
+        "nome": "IBGE, publicação sobre deslocamentos no Censo 2022, página 27",
+        "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102210.pdf",
+        "consulta": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "S4-CALOR-04",
+    "capitulo": 1,
+    "frase": "Em Fortaleza, 20,2% dos trabalhadores que vivem em domicílio com renda por pessoa de 1/4 a 1/2 salário mínimo levam mais de 1 hora só na ida ao trabalho. É 3,4 vezes a taxa de quem vive em domicílio com mais de 5 salários por pessoa (6,0%). Vão de ônibus 34,6% de quem tem ensino médio e 16,5% de quem tem superior.",
+    "valor": 20.2,
+    "unidade": "% dos trabalhadores dessa faixa de renda que levam mais de 1 hora só na ida",
+    "periodo": "2022",
+    "lugar": "Fortaleza (CE)",
+    "tipo": "CALCULADO",
+    "forca": "Forte",
+    "limite": "A faixa de 1/4 a 1/2 salário é o pico, não a mais pobre: até 1/4 de salário são 17,1%. O tempo por renda soma todos os meios de transporte, e o IBGE não publica ônibus, tempo e renda na mesma tabela. Ensino médio inclui superior incompleto. São estimativas da amostra do Censo.",
+    "fonte_nome": "IBGE, Censo Demográfico 2022, amostra (SIDRA, tabelas 10331 e 10332)",
+    "fonte_url": "https://servicodados.ibge.gov.br/api/v3/agregados/10331/metadados",
+    "consulta": "2026-12-29",
+    "licenca": "Dados públicos IBGE (Decreto 8.777/2016; termo específico não confirmado)",
+    "ressalva_curta": "É a faixa com maior taxa; até 1/4 de salário são 17,1%. Soma todos os meios.",
+    "dados": "data/sprint4/calor/deslocamento_tempo_renda_2022.csv"
+  },
+  {
+    "id": "S4-CALOR-05",
+    "capitulo": 1,
+    "frase": "Em 2022, 19,8% dos moradores de Fortaleza viviam em casas com mais de 2 pessoas por dormitório, perto do Nordeste (20,0%) e acima do Brasil (18,0%); 5,4% viviam em casas com mais de 3.",
+    "valor": 19.8,
+    "unidade": "% dos moradores em casas com mais de 2 pessoas por dormitório",
+    "periodo": "2022",
+    "lugar": "Fortaleza (CE), comparada ao Nordeste e ao Brasil",
+    "tipo": "CALCULADO",
+    "forca": "Forte",
+    "limite": "O dado divide os moradores da casa pelos cômodos usados como dormitório; não mostra quantos dormem em cada quarto. Também não mede temperatura, ventilação nem posse de ventilador ou ar-condicionado.",
+    "fonte_nome": "IBGE, Censo Demográfico 2022 (SIDRA, tabela 9940)",
+    "fonte_url": "https://servicodados.ibge.gov.br/api/v3/agregados/9940/metadados",
+    "consulta": "2026-12-29",
+    "licenca": "Dados públicos IBGE (Decreto 8.777/2016; termo específico não confirmado)",
+    "ressalva_curta": "É a média de moradores por dormitório da casa; não mede o calor no quarto.",
+    "dados": "data/sprint4/calor/domicilios_calor_capitais_2022.csv"
+  },
+  {
+    "id": "S4-CALOR-06",
+    "capitulo": 1,
+    "frase": "Em 2022, 14,3% das pessoas de 60 anos ou mais de Fortaleza moravam sozinhas, menos que no Brasil (17,7%), mas são 52.396 pessoas. O protocolo municipal de calor põe idosos entre os prioritários, mas não cita os que moram sozinhos.",
+    "valor": 52396,
+    "unidade": "pessoas de 60 anos ou mais morando sozinhas",
+    "periodo": "2022",
+    "lugar": "Fortaleza (CE), comparada ao Brasil",
+    "tipo": "OBSERVADO",
+    "forca": "Forte",
+    "limite": "Morar sozinho não prova isolamento nem falta de apoio. O percentual divide idosos sós em domicílios particulares por idosos em domicílios particulares permanentes; a diferença entre as bases é de no máximo 752 domicílios na cidade. Quem vive em asilo ou abrigo fica fora. O protocolo manda priorizar usuários de maior risco em visitas e ações domiciliares já previstas.",
+    "fonte_nome": "IBGE, Censo Demográfico 2022 (SIDRA, tabelas 9879 e 9940); Prefeitura de Fortaleza, protocolo de calor",
+    "fonte_url": "https://servicodados.ibge.gov.br/api/v3/agregados/9879/metadados",
+    "consulta": "2026-12-29",
+    "licenca": "Dados públicos IBGE (Decreto 8.777/2016; termo específico não confirmado); protocolo: licença não confirmada",
+    "ressalva_curta": "Morar sozinho não prova isolamento nem falta de apoio.",
+    "dados": "data/sprint4/calor/domicilios_calor_capitais_2022.csv",
+    "fontes_apoio": [
+      {
+        "nome": "Prefeitura de Fortaleza, protocolo de calor (V01), páginas 10, 54 e 55 do PDF",
+        "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/assets/docs/publications/V01_Publica%C3%A7%C3%A3o_Protocolo.pdf",
+        "consulta": "2026-12-29"
+      }
+    ]
+  }
+]

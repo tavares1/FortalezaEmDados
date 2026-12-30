@@ -1,0 +1,16 @@
+grupo,momento,total,aberto,fechado,divergente,nao_informado,rodizio,minimo_aberto,maximo_aberto
+lugares sem postos,ter_15h,44,28,10,0,6,0,28,34
+lugares sem postos,ter_19h,44,9,22,7,6,0,9,22
+lugares sem postos,ter_20h,44,7,26,5,6,0,7,18
+lugares sem postos,sab_15h,44,18,13,5,8,0,18,31
+lugares sem postos,dom_15h,44,12,23,2,7,0,12,21
+"só os cobertos, sem postos nem terminais",ter_15h,35,24,9,0,2,0,24,26
+"só os cobertos, sem postos nem terminais",ter_19h,35,6,20,7,2,0,6,15
+"só os cobertos, sem postos nem terminais",ter_20h,35,4,24,5,2,0,4,11
+"só os cobertos, sem postos nem terminais",sab_15h,35,13,13,5,4,0,13,22
+"só os cobertos, sem postos nem terminais",dom_15h,35,7,23,2,3,0,7,12
+postos de saúde,ter_15h,134,134,0,0,0,0,134,134
+postos de saúde,ter_19h,134,0,134,0,0,0,0,0
+postos de saúde,ter_20h,134,0,134,0,0,0,0,0
+postos de saúde,sab_15h,134,0,0,0,0,134,,
+postos de saúde,dom_15h,134,0,0,0,0,134,6,13

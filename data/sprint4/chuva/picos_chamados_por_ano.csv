@@ -1,0 +1,11 @@
+ano,base_completa,ultimo_registro,chamados_alagamento,mes_pico_alagamento,chamados_no_pico_alagamento,chamados_risco_desabamento,mes_pico_risco_desabamento,chamados_no_pico_risco_desabamento,pico_alagamento_veio
+2017,1,30/12,147,3,44,658,3,164,mesmo mes
+2018,1,30/12,114,3,25,671,4,82,antes
+2019,1,31/12,308,2,126,2391,10,568,antes
+2020,1,31/12,71,1,30,1522,1,284,mesmo mes
+2021,1,30/12,62,5,28,1189,5,140,mesmo mes
+2022,1,31/12,80,4,43,1145,3,217,depois
+2023,1,31/12,51,3,16,892,3,125,mesmo mes
+2024,0,27/08,170,2,96,1028,2,270,
+2025,1,30/12,250,2,182,1156,3,219,antes
+2026,0,16/12,53,4,20,1295,4,192,

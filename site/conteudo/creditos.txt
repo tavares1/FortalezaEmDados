@@ -1,0 +1,11 @@
+Fonte: Prefeitura Municipal de Fortaleza - Fortaleza em Mapas (Ipplan Fortaleza). Acesso via API de Dados Abertos.
+
+Nove coordenadas: © OpenStreetMap contributors, sob a Open Database License (ODbL) 1.0: https://www.openstreetmap.org/copyright e https://opendatacommons.org/licenses/odbl/1-0/
+
+Clima: contém informações modificadas do Copernicus Climate Change Service (ERA5), via Open-Meteo.com, CC BY 4.0: https://creativecommons.org/licenses/by/4.0/. Vento no aeroporto: Iowa Environmental Mesonet.
+
+Praias: boletins da Semace, publicados por Blog do Eliomar, O Estado CE e iBand CE. Usamos só os fatos.
+
+Cálculos próprios com dados de IBGE, INEP, MDS, OBPopRua/UFMG, CNMP, Ministério da Saúde (SINAN e SIM), SMS Fortaleza (SIMDA), TCE-CE (SIM), Funceme, Defesa Civil e Observatório de Riscos Climáticos de Fortaleza. Esses órgãos não revisaram nem apoiam este trabalho.
+
+A licença MIT vale só para o código. Os dados seguem as regras de cada fonte. Onde está "não confirmada", consulte o órgão antes de republicar.

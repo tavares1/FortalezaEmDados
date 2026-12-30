@@ -1,0 +1,485 @@
+{
+  "status": "RASCUNHO: falta revisão de advogado e profissional de saúde.",
+  "consulta": "2026-12-30",
+  "aviso_saude": "Não é orientação médica. Em emergência, ligue 192, SAMU.",
+  "titulo": "Do calorão à chuva: onde Fortaleza se protege?",
+  "subtitulo": "O posto de saúde é perto. No domingo, poucos abrem.",
+  "ideia_central": "Fortaleza tem onde se proteger do calor e da chuva, mas nem sempre aberto, perto ou pronto na hora da necessidade.",
+  "abertura": {
+    "paragrafos": [
+      "De segunda a sexta, {{S4-DADOS-03.valor}} dos moradores têm um posto de saúde a até 1 km. Em 43 domingos de 2026 com atendimento anunciado, entre {{S4-DADOS-04.valor_min}} e {{S4-DADOS-04.valor_max}} tinham por perto um posto anunciado. Em metade deles, foram {{S4-DADOS-04.valor_mediana}} ou menos. No Carnaval, dois postos anunciaram só vacina e farmácia. Em alguns sábados, mutirões abriram muito mais postos, quase sempre com hora marcada.",
+      "É domingo: aonde ir? Veja o aviso da semana nas notícias da Prefeitura. Em urgência, a UPA abre 24 horas. Para se refrescar, há biblioteca, museus, centros culturais e parques com domingo confirmado. Em feriado, o horário muda."
+    ],
+    "fichas": [
+      "S4-DADOS-03",
+      "S4-DADOS-04",
+      "S4-AGUA-02"
+    ],
+    "grafico": {
+      "tipo": "blocos, 1 em cada 100 moradores, dois quadros",
+      "titulo": "Posto perto: dia útil e domingo",
+      "dados": "data/sprint4/dados/postos_dia_util_x_fim_de_semana.csv"
+    },
+    "ressalva": "Distância em linha reta: a pé, o caminho é maior.",
+    "links": [
+      {
+        "texto": "Postos abertos: notícias de saúde da Prefeitura",
+        "url": "https://www.fortaleza.ce.gov.br/noticias/categoria/saude"
+      }
+    ]
+  },
+  "capitulos": [
+    {
+      "numero": 1,
+      "vao": "calor",
+      "titulo": "O calor chega",
+      "abertura": "Quem tem menos saída?",
+      "paragrafos": [
+        "Em 2025, 68,3% das escolas municipais tinham alguma sala climatizada, mas só {{S4-CALOR-01.valor}} das salas eram. Houve avanço, segundo a imprensa.",
+        "Em 2022, {{S4-CALOR-06.valor}} pessoas de 60 anos ou mais moravam sozinhas. O protocolo de calor prioriza idosos, mas não cita os que moram sós.",
+        "De 2023 a 2025, {{S4-SAUDE-04.valor}} das 50.861 mortes de moradores tem código de efeito do calor. Isso não prova zero mortes: em outras 14 capitais, foram menos de 10 em 748.316.",
+        "Se a casa esquenta, aonde ir?"
+      ],
+      "fichas": [
+        "S4-CALOR-01",
+        "S4-CALOR-06",
+        "S4-SAUDE-04"
+      ],
+      "grafico": {
+        "tipo": "blocos, 1 em cada 100 salas",
+        "titulo": "Cerca de um quarto das salas era climatizado em 2025",
+        "dados": "data/sprint4/calor/escolas_climatizacao_2024_2025.csv"
+      },
+      "ressalva": "Morar só não prova abandono.",
+      "links": [
+        {
+          "texto": "Levantamento anterior: noites quentes de 2026",
+          "arquivo": "reports/009-calor-chuva-e-dengue-o-que-sabemos.md"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "vao": "refrescar",
+      "titulo": "Onde se refrescar",
+      "abertura": "Na terça à tarde, há porta aberta. No domingo, bem menos.",
+      "paragrafos": [
+        "Reunimos 35 lugares públicos, gratuitos e cobertos, fora os postos. Dois estão fechados, segundo a imprensa. Pelo horário publicado, numa terça às 15h, {{S4-DADOS-05.valor_comparacao}} dos moradores têm um deles aberto a até 1 km. No domingo às 15h, são de {{S4-DADOS-05.valor_min}} a {{S4-DADOS-05.valor_max}}. Com parques e terminais, de 7% a 25%.",
+        "Se os 35 abrissem no domingo, seriam 20%. Para os outros, não achamos um lugar desses por perto.",
+        "O posto está perto de 93% dos moradores onde a renda é menor e de 57% onde é maior. Com os lugares cobertos, no domingo, é o contrário: de 8% a 11% onde a renda é maior e de menos de 1% a 5% onde é menor.",
+        "Uma praça fica perto de 96% dos moradores, em mapa de 2019, sem garantia de sombra ou água. Na praia, de 23 a {{S4-AGUA-06.valor}} dos 33 trechos estavam próprios para banho no fim de 2026. Em maio, só de 7 a 10. Notícias associam a piora às chuvas.",
+        "E quem já está na rua, dia e noite?"
+      ],
+      "fichas": [
+        "S4-DADOS-05",
+        "S4-DADOS-03",
+        "S4-AGUA-06",
+        "S4-AGUA-03"
+      ],
+      "grafico": {
+        "tipo": "barras com faixa: terça 15h e domingo 15h",
+        "titulo": "No domingo, poucos têm lugar coberto por perto",
+        "dados": "data/sprint4/dados/refugios_por_horario_x_renda.csv"
+      },
+      "ressalva": "A lista não é completa, e coberto não quer dizer fresco. Antes do mar, veja o boletim."
+    },
+    {
+      "numero": 3,
+      "vao": "fora",
+      "titulo": "Quem fica de fora",
+      "abertura": "O plano lembra de quem vive na rua, mas não diz o que fazer.",
+      "paragrafos": [
+        "Nenhuma ação do protocolo, de novembro de 2026, cita esse grupo. O nível 3 fala em públicos prioritários, sem dizer o que vale para quem vive na rua. A assistência social só aparece no nível {{S4-SOCIAL-01.valor}}, \"conforme a necessidade\".",
+        "Em 29 de dezembro, quatro estações marcavam o nível 4. Não sabemos se a assistência foi chamada.",
+        "Tendas e água em pontos públicos ficam para o nível 5. Pela regra, {{S4-SOCIAL-03.valor}} dos 362 dias medidos de 2026 chegou lá.",
+        "Um novo protocolo está em preparo, segundo a imprensa.",
+        "Até aqui, o perigo era o calor. Em fevereiro, começa a estação da chuva."
+      ],
+      "fichas": [
+        "S4-SOCIAL-01",
+        "S4-SOCIAL-02",
+        "S4-SOCIAL-03",
+        "S4-SOCIAL-05"
+      ],
+      "grafico": {
+        "tipo": "escada de cinco níveis, com quem age em cada um",
+        "titulo": "A água chega à escola no nível 1. Aos pontos públicos, só no 5",
+        "dados": "data/sprint4/social/protocolo_niveis_acoes.csv"
+      },
+      "ressalva": "É o que está escrito, não o que foi feito. A coordenação pode agir antes.",
+      "links": [
+        {
+          "texto": "Novo protocolo, segundo O POVO",
+          "url": "https://mais.opovo.com.br/colunistas/vertical/2026/12/09/prefeitura-inicia-elaboracao-de-novo-protocolo-de-calor-extremo-em-fortaleza.html"
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "vao": "chuva",
+      "titulo": "A chuva chega",
+      "abertura": "A chuva não espera o ano ser chuvoso.",
+      "paragrafos": [
+        "Nas {{S4-CHUVA-04.valor}} estações chuvosas secas que comparamos, de 1999 a 2025, todas tiveram dia de 50 mm ou mais.",
+        "Na chuva, a própria casa pode deixar de proteger. Em todo o ano de 2025, desabamento e risco de desabamento foram {{S4-CHUVA-01.valor}} dos chamados da Defesa Civil.",
+        "Naquele ano, a limpeza chegou a {{S4-CHUVA-03.valor}} dos 235 canais e lagoas. Mas, das 269 limpezas, 149 terminaram entre fevereiro e maio.",
+        "Em 2026, até 29 de dezembro, o painel registra 135, contra 268 no mesmo período de 2025. Falta de registro não prova falta de limpeza.",
+        "Com a chuva, muda o cuidado com a saúde."
+      ],
+      "fichas": [
+        "S4-CHUVA-04",
+        "S4-CHUVA-01",
+        "S4-CHUVA-03",
+        "S4-CHUVA-02"
+      ],
+      "grafico": {
+        "tipo": "barras por período, com a estação da chuva marcada",
+        "titulo": "Limpezas de 2025: mais da metade na estação chuvosa",
+        "dados": "data/sprint4/chuva/limpeza_por_ano.csv"
+      },
+      "ressalva": "Chamado não é caso confirmado nem prova a causa."
+    },
+    {
+      "numero": 5,
+      "vao": "agua",
+      "titulo": "O que vem com a água",
+      "abertura": "A época de maior cuidado tem data para começar.",
+      "paragrafos": [
+        "Fevereiro a maio são um terço do ano, mas juntam, em média, mais da metade dos registros: {{S4-SAUDE-01.valor}} na diarreia, 56,6% na dengue, 51% na chikungunya e 54,3% na leptospirose. Dengue e chikungunya seguem altas em junho.",
+        "O que estará pronto até lá?"
+      ],
+      "fichas": [
+        "S4-SAUDE-01"
+      ],
+      "grafico": {
+        "tipo": "linhas por mês, uma por doença, no máximo três",
+        "titulo": "As doenças pesam mais de fevereiro a maio",
+        "dados": "data/sprint4/saude/calendario.csv"
+      },
+      "ressalva": "Média de 2015 a 2025. Mostra a época, não a causa."
+    },
+    {
+      "numero": 6,
+      "vao": "cidade",
+      "titulo": "A cidade está pronta?",
+      "abertura": "O que fica pronto antes da chuva?",
+      "paragrafos": [
+        "Das {{S4-GASTO-01.extra.total}} obras com drenagem iniciadas em 2026, só {{S4-GASTO-01.valor}} tem fim previsto antes de fevereiro.",
+        "A pergunta vale para posto, tenda e obra: vai funcionar quando eu precisar?"
+      ],
+      "fichas": [
+        "S4-GASTO-01",
+        "S4-GASTO-03"
+      ],
+      "grafico": {
+        "tipo": "linha do tempo das obras, com a estação da chuva marcada",
+        "titulo": "As obras e a chuva, mês a mês",
+        "dados": "data/sprint4/gasto/obras.csv"
+      },
+      "ressalva": "Prazo longo não é atraso. Trechos podem funcionar antes."
+    }
+  ],
+  "funcionou": [
+    {
+      "texto": "Pousadas Sociais recebem adultos das 20h às 7h, segundo a Prefeitura.",
+      "ressalva": "Não sabemos se faltou vaga.",
+      "ficha": "S4-SOCIAL-05",
+      "capitulo": 3,
+      "rotulo": "Uma porta anunciada para toda noite"
+    },
+    {
+      "texto": "No Ancuri, {{S4-GASTO-03.extra.ruas}} ruas com drenagem foram entregues {{S4-GASTO-03.valor}} dias antes da estação chuvosa de 2024.",
+      "ressalva": "Não achamos medição de alagamento.",
+      "ficha": "S4-GASTO-03",
+      "capitulo": 6,
+      "rotulo": "Uma obra que chegou antes da chuva, segundo a imprensa"
+    }
+  ],
+  "faca_hoje": [
+    {
+      "texto": "No calor, beba água mesmo sem sede, salvo orientação médica.",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo"
+    },
+    {
+      "texto": "Ligue ou visite idosos que moram sozinhos.",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo"
+    },
+    {
+      "texto": "Confusão mental, desmaio ou convulsão no calor: ligue 192 e comece a resfriar a pessoa. Não dê líquido a quem está confuso, sonolento ou inconsciente.",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo"
+    },
+    {
+      "texto": "Vede a caixa-d'água e retire o que junta água.",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue"
+    },
+    {
+      "texto": "Risco em casa: chame a Defesa Civil pelo 190.",
+      "fonte": "Prefeitura de Fortaleza",
+      "url": "https://seguranca.fortaleza.ce.gov.br/defesacivil/12-acione-a-defesa-civil.html"
+    },
+    {
+      "texto": "Evite água e lama de enchente. Na limpeza, use botas e luvas de borracha. Se adoecer, procure atendimento e conte esse contato.",
+      "fonte": "Ministério da Saúde",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/l/leptospirose"
+    }
+  ],
+  "pergunte": [
+    {
+      "a_quem": "Secretaria da Saúde",
+      "pergunta": "Que postos abrirão nos domingos de fevereiro a maio?"
+    },
+    {
+      "a_quem": "Secretaria da Cultura",
+      "pergunta": "Que lugares podem abrir no domingo?"
+    },
+    {
+      "a_quem": "Grupo do novo protocolo",
+      "pergunta": "O que será feito por quem vive na rua, e em que nível?"
+    },
+    {
+      "a_quem": "Defesa Civil",
+      "pergunta": "Que canais serão limpos antes de fevereiro?"
+    },
+    {
+      "a_quem": "Secretaria da Infraestrutura",
+      "pergunta": "Que trechos de obras funcionarão?"
+    }
+  ],
+  "nao_sabemos": [
+    "Quantos adoeceram ou morreram de calor.",
+    "A temperatura dentro das casas."
+  ],
+  "como_foi_feito": "Inteligência artificial coletou, calculou, escreveu e auditou. Seis das sete frentes foram reprovadas e corrigidas. Depois, outro modelo auditou todas de novo.",
+  "formatos": {
+    "S4-DADOS-03.valor": {
+      "casas": 0,
+      "sufixo": "%"
+    },
+    "S4-DADOS-04.valor_min": {
+      "casas": 0,
+      "sufixo": "%"
+    },
+    "S4-DADOS-04.valor_max": {
+      "casas": 0,
+      "sufixo": "%"
+    },
+    "S4-DADOS-05.valor_min": {
+      "casas": 0,
+      "sufixo": "%"
+    },
+    "S4-DADOS-05.valor_max": {
+      "casas": 0,
+      "sufixo": "%"
+    },
+    "S4-DADOS-05.valor_comparacao": {
+      "casas": 0,
+      "sufixo": "%"
+    },
+    "S4-CALOR-01.valor": {
+      "casas": 1,
+      "sufixo": "%"
+    },
+    "S4-CHUVA-01.valor": {
+      "casas": 1,
+      "sufixo": "%"
+    },
+    "S4-SAUDE-01.valor": {
+      "casas": 1,
+      "sufixo": "%"
+    },
+    "S4-CALOR-06.valor": {
+      "casas": 0,
+      "sufixo": "",
+      "milhar": "."
+    },
+    "S4-SAUDE-04.valor": {
+      "texto_se_zero": "nenhuma"
+    },
+    "S4-SOCIAL-03.valor": {
+      "texto_se_zero": "nenhum"
+    },
+    "S4-GASTO-01.valor": {
+      "texto_se_um": "uma"
+    },
+    "S4-DADOS-04.valor_mediana": {
+      "casas": 0,
+      "sufixo": "%"
+    }
+  },
+  "numeros_sem_campo": [
+    {
+      "ficha": "S4-CALOR-01",
+      "trecho": "68,3%"
+    },
+    {
+      "ficha": "S4-DADOS-05",
+      "trecho": "35"
+    },
+    {
+      "ficha": "S4-DADOS-05",
+      "trecho": "20%"
+    },
+    {
+      "ficha": "S4-DADOS-05",
+      "trecho": "96%"
+    },
+    {
+      "ficha": "S4-AGUA-06",
+      "trecho": "23 a 26"
+    },
+    {
+      "ficha": "S4-AGUA-06",
+      "trecho": "33 monitorados"
+    },
+    {
+      "ficha": "S4-SOCIAL-03",
+      "trecho": "362 dias"
+    },
+    {
+      "ficha": "S4-CHUVA-03",
+      "trecho": "235"
+    },
+    {
+      "ficha": "S4-CHUVA-03",
+      "trecho": "269 limpezas"
+    },
+    {
+      "ficha": "S4-CHUVA-03",
+      "trecho": "149 entre fevereiro e maio"
+    },
+    {
+      "ficha": "S4-CHUVA-04",
+      "trecho": "50 mm"
+    },
+    {
+      "ficha": "S4-SAUDE-01",
+      "trecho": "56,6%"
+    },
+    {
+      "ficha": "S4-SAUDE-01",
+      "trecho": "51%"
+    },
+    {
+      "ficha": "S4-SAUDE-01",
+      "trecho": "54,3%"
+    },
+    {
+      "ficha": "S4-SAUDE-04",
+      "trecho": "50.861 mortes"
+    },
+    {
+      "ficha": "S4-SOCIAL-05",
+      "trecho": "20h às 7h"
+    },
+    {
+      "ficha": "S4-AGUA-06",
+      "trecho": "7 a 10 trechos"
+    },
+    {
+      "ficha": "S4-DADOS-05",
+      "trecho": "7% a 25%"
+    },
+    {
+      "ficha": "S4-DADOS-03",
+      "trecho": "93%"
+    },
+    {
+      "ficha": "S4-DADOS-03",
+      "trecho": "57%"
+    },
+    {
+      "ficha": "S4-AGUA-03",
+      "trecho": "Dois apareciam com horário, mas estavam fechados"
+    },
+    {
+      "ficha": "S4-SOCIAL-02",
+      "trecho": "quatro estações no nível 4"
+    },
+    {
+      "ficha": "S4-CHUVA-02",
+      "trecho": "268 em 2025 para 135 em 2026"
+    },
+    {
+      "ficha": "S4-CHUVA-02",
+      "trecho": "Até 29 de dezembro"
+    },
+    {
+      "ficha": "S4-SAUDE-04",
+      "trecho": "748.316"
+    },
+    {
+      "ficha": "S4-CHUVA-04",
+      "trecho": "entre 1999 e 2025"
+    },
+    {
+      "ficha": "S4-DADOS-05",
+      "trecho": "8% a 11%",
+      "dados": "data/sprint4/dados/refugios_por_horario_x_renda.csv",
+      "onde": {
+        "conjunto": "só cobertos, sem postos",
+        "momento": "dom_15h",
+        "distancia_m": "1000",
+        "faixas": [
+          "min",
+          "max"
+        ],
+        "coluna": "renda_5_maior"
+      }
+    },
+    {
+      "ficha": "S4-DADOS-05",
+      "trecho": "menos de 1% a 5%",
+      "dados": "data/sprint4/dados/refugios_por_horario_x_renda.csv",
+      "onde": {
+        "conjunto": "só cobertos, sem postos",
+        "momento": "dom_15h",
+        "distancia_m": "1000",
+        "faixas": [
+          "min",
+          "max"
+        ],
+        "coluna": "renda_1_menor"
+      }
+    },
+    {
+      "ficha": "S4-DADOS-04",
+      "trecho": "Nos 43 com os nomes"
+    }
+  ],
+  "cartoes": [
+    {
+      "titulo": "O posto é perto. E no domingo?",
+      "ficha": "S4-DADOS-04",
+      "numero": "{{S4-DADOS-04.valor_mediana}}",
+      "frase": "dos moradores, ou menos, tinham posto anunciado a até 1 km em metade dos domingos. Em dia de semana, {{S4-DADOS-03.valor}}"
+    },
+    {
+      "titulo": "Escola com ar não é sala com ar",
+      "ficha": "S4-CALOR-01",
+      "numero": "25,5%",
+      "frase": "das salas municipais eram climatizadas em 2025. Depois houve avanço, diz a imprensa"
+    },
+    {
+      "titulo": "A tenda espera o nível 5",
+      "ficha": "S4-SOCIAL-03",
+      "numero": "0 dia",
+      "frase": "Pela regra de novembro, 2026 não teve dia no nível de calor que prevê tendas"
+    },
+    {
+      "titulo": "Ano seco também tem temporal",
+      "ficha": "S4-CHUVA-04",
+      "numero": "7 de 7",
+      "frase": "estações chuvosas secas comparadas (1999 a 2025) tiveram dia de 50 mm de chuva ou mais"
+    },
+    {
+      "titulo": "A chuva deve chegar antes da obra",
+      "ficha": "S4-GASTO-01",
+      "numero": "1 de 10",
+      "frase": "Só uma das obras com drenagem iniciadas em 2026 tem fim previsto antes de fevereiro de 2027. Prazo longo não é atraso"
+    }
+  ]
+}

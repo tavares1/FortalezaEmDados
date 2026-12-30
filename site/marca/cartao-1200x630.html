@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Cartão 1200x630, modelo</title>
+<!-- Troque: .numero, .frase, .fonte, .data e o vão do capítulo (vaos/calor, refrescar, fora, chuva, agua, cidade).
+     Limites: número com até 4 letras (ou 00,0%), até 13 com a classe "longo"; frase com até 90 letras.
+     Apague a linha .exemplo só quando o número tiver ficha de evidência. -->
+<link rel="stylesheet" href="tokens.css">
+<style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;overflow:hidden}
+.cartao{width:1200px;height:630px;background:var(--parede);color:var(--texto);font-family:var(--letra-texto);display:grid}
+.vao{display:block;width:100%;height:100%;object-fit:cover}
+.conteudo{display:flex;flex-direction:column}
+.numero{font:800 190px/.95 var(--letra-titulo);letter-spacing:-.03em;white-space:nowrap}.numero.longo{font-size:84px}
+.frase{font-size:46px;line-height:1.18;font-weight:600;margin-top:24px;text-wrap:balance}
+.exemplo{align-self:flex-start;background:var(--luz-sol);font-weight:700;font-size:28px;padding:6px 14px;margin-bottom:18px}
+.rodape{margin-top:auto;font-size:27px;line-height:1.3}
+.marca{display:block;height:92px;width:auto}
+.deitado{grid-template-columns:minmax(0,1fr) 390px}.deitado .vao{height:390px}.deitado .lado{background:var(--sombra);display:flex;flex-direction:column;justify-content:space-between}
+.deitado .marca{margin:0 0 40px 34px;height:120px;align-self:flex-start}.deitado .conteudo{padding:44px 40px 40px 56px}
+.em-pe{grid-template-rows:470px 1fr}.em-pe .lado{background:var(--sombra);display:flex;justify-content:space-between;align-items:flex-end}
+.em-pe .vao{width:470px}.em-pe .marca{height:150px;margin:0 64px 48px 0}.em-pe .conteudo{padding:56px 64px 56px}
+.em-pe .numero{font-size:270px}.em-pe .numero.longo{font-size:112px}.em-pe .frase{font-size:60px}.em-pe .rodape{font-size:33px}
+.em-pe .lado{order:-1}
+</style></head>
+<body><main class="cartao deitado">
+<div class="conteudo"><p class="exemplo">Exemplo, não publicar</p>
+<p class="numero">00%</p><p class="frase">Frase curta que diz o que o número quer dizer, para quem e onde.</p>
+<div class="rodape"><p class="fonte">Fonte: nome da fonte, período do dado</p><p class="data">Consulta em 00/00/0000</p></div></div>
+<div class="lado"><img class="vao" src="vaos/calor.svg" alt="Capítulo: o calor chega"><img class="marca" src="marca-negativo.svg" alt="Fortaleza em Dados"></div>
+</main></body></html>

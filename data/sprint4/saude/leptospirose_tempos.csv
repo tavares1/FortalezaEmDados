@@ -1,0 +1,12 @@
+intervalo,lugar,casos_com_data,casos,mediana_dias,p25,p75,depois_de_7_dias_pct
+Do primeiro sintoma ao atendimento,Fortaleza,350,350,6.0,3.0,8.0,30.6
+Do primeiro sintoma ao atendimento,"Fortaleza, quem morreu",59,59,5.0,4.0,7.0,22.0
+Do primeiro sintoma ao atendimento,"Fortaleza, demais casos",291,291,6.0,3.0,8.0,32.3
+Do primeiro sintoma ao atendimento,Demais capitais somadas,8981,9022,5.0,3.0,7.0,23.6
+Do primeiro sintoma ao atendimento,Brasil,31501,31759,5.0,2.0,7.0,23.3
+Do primeiro sintoma à internação,Fortaleza,oculto,350,6.0,4.0,8.0,32.8
+Do primeiro sintoma à internação,Demais capitais somadas,6451,9022,5.0,3.0,7.0,23.8
+Do primeiro sintoma à internação,Brasil,22248,31759,5.0,3.0,7.0,21.9
+Do primeiro sintoma à notificação,Fortaleza,oculto,350,9.0,6.0,14.0,62.2
+Do primeiro sintoma à notificação,Demais capitais somadas,8981,9022,7.0,4.0,10.0,42.8
+Do primeiro sintoma à notificação,Brasil,31564,31759,7.0,4.0,11.0,44.9

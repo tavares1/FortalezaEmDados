@@ -1,0 +1,20 @@
+lugar,casos,mortes,letalidade,ic_menor,ic_maior,internados_pct
+Aracaju,106,24,22.6,15.7,31.5,oculto
+São Luís,100,21,21.0,14.2,30.0,oculto
+Rio de Janeiro,537,96,17.9,14.9,21.3,93.1
+Belém,421,75,17.8,14.5,21.8,85.3
+Salvador,550,94,17.1,14.2,20.5,93.5
+Fortaleza,350,59,16.9,13.3,21.1,91.7
+Maceió,273,41,15.0,11.3,19.7,91.9
+Recife,929,135,14.5,12.4,16.9,76.0
+Brasília,180,24,13.3,9.1,19.1,90.0
+São Paulo,1600,202,12.6,11.1,14.3,92.1
+Manaus,337,41,12.2,9.1,16.1,85.5
+Demais capitais somadas,9022,951,10.5,9.9,11.2,73.0
+Brasil,31759,2844,9.0,8.6,9.3,71.6
+Curitiba,985,75,7.6,6.1,9.4,65.4
+Florianópolis,172,13,7.6,4.5,12.5,65.7
+Macapá,288,19,6.6,4.3,10.1,69.1
+Belo Horizonte,167,10,6.0,3.3,10.7,88.0
+Porto Alegre,635,38,6.0,4.4,8.1,56.5
+Rio Branco,1397,<10,oculto,oculto,oculto,27.3

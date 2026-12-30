@@ -1,0 +1,1307 @@
+{
+ "frente": "saude",
+ "sprint": 4,
+ "autoria": {
+  "construcao": "Claude Opus 5.6 (claude-opus-5-6), em 2026-12-29",
+  "auditoria": "Claude Opus 5.6, sessão nova (reports/auditoria/AUDIT_S4_saude.md): reprovado na primeira rodada",
+  "correcao": "Claude Opus 5.6 (claude-opus-5-6), a mesma sessão que construiu, em 2026-12-29"
+ },
+ "fontes": [
+  {
+   "arquivo": "LEPTBR15.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR15.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1531421,
+   "sha256": "37cef0c57a000d2b68cac285a889f01d8f13472c19e48f6479f11999fa17ed6d",
+   "consulta": "2026-12-30T01:44:42+00:00"
+  },
+  {
+   "arquivo": "LEPTBR16.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR16.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1287156,
+   "sha256": "c2f754a8c87116d0d6597a11b338ce4dd1ca59c2b09bbdf05cb8daf223da0c80",
+   "consulta": "2026-12-30T01:44:44+00:00"
+  },
+  {
+   "arquivo": "LEPTBR17.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR17.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1237296,
+   "sha256": "c12bf860639d4602f3952d0278a4f60bebda1e0f60a5792013805a35b52099d1",
+   "consulta": "2026-12-30T01:44:45+00:00"
+  },
+  {
+   "arquivo": "LEPTBR18.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR18.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1346482,
+   "sha256": "2d7d796b1c19798f4e8f684b77415871a51cbbd3681ada9cfc4a7b343ce71da4",
+   "consulta": "2026-12-30T01:44:47+00:00"
+  },
+  {
+   "arquivo": "LEPTBR19.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR19.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1466000,
+   "sha256": "df36600930c61a92f03e41451e890f690a8a4c3348abd02a32d0cdd298047b80",
+   "consulta": "2026-12-30T01:44:49+00:00"
+  },
+  {
+   "arquivo": "LEPTBR20.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR20.dbc",
+   "licenca": "não confirmada",
+   "bytes": 831068,
+   "sha256": "fbe40de65df83c9fc74af49166646f2aa86d2c27cc1de7be0fda0fdd98948259",
+   "consulta": "2026-12-30T01:44:51+00:00"
+  },
+  {
+   "arquivo": "LEPTBR21.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR21.dbc",
+   "licenca": "não confirmada",
+   "bytes": 731138,
+   "sha256": "4158ba2dae11fbdf80ca0f2661f145cec665076510dc88bd2f25ab2a0254ba2c",
+   "consulta": "2026-12-30T01:44:52+00:00"
+  },
+  {
+   "arquivo": "LEPTBR22.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR22.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1202389,
+   "sha256": "8b537e5b1925788a077342e04d379294e2aaccb6db9a2e975de80a1257502800",
+   "consulta": "2026-12-30T01:44:54+00:00"
+  },
+  {
+   "arquivo": "LEPTBR23.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR23.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1610118,
+   "sha256": "796714317665a9dea67a5caa3186cc1cd297a413886a565b5105e9219d3a4fd1",
+   "consulta": "2026-12-30T01:44:56+00:00"
+  },
+  {
+   "arquivo": "LEPTBR24.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/FINAIS/LEPTBR24.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1958674,
+   "sha256": "2023f6ada70b7db9c019ff5f8ae6553647478feca1def6e510e85bbad5407a2d",
+   "consulta": "2026-12-30T01:44:57+00:00"
+  },
+  {
+   "arquivo": "LEPTBR25.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/PRELIM/LEPTBR25.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1453703,
+   "sha256": "63e804156731da4263ae14666fe821d4ddea49f5fedc0692642d66007b269030",
+   "consulta": "2026-12-30T01:44:59+00:00"
+  },
+  {
+   "arquivo": "LEPTBR26.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/DADOS/PRELIM/LEPTBR26.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1152587,
+   "sha256": "5bbbceb09c4a9b5b4425c2da427227592113fce50a85c74dc9c78b7c76653783",
+   "consulta": "2026-12-30T01:45:01+00:00"
+  },
+  {
+   "arquivo": "DOCE2015.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2015.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5074007,
+   "sha256": "4d351af5770647ac11c090c904af9ca1caf87c9a9021f88540805893e4a199d3",
+   "consulta": "2026-12-30T01:45:33+00:00"
+  },
+  {
+   "arquivo": "DOCE2016.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2016.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5677208,
+   "sha256": "539071e65d2814c9866d329b098d227b4575bb5364166f2731d831b19e444c55",
+   "consulta": "2026-12-30T01:45:36+00:00"
+  },
+  {
+   "arquivo": "DOCE2017.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2017.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5935166,
+   "sha256": "42d4e32d900881c01507566f79645a004e9341d387e7900018b9c1291f3f1fe9",
+   "consulta": "2026-12-30T01:45:38+00:00"
+  },
+  {
+   "arquivo": "DOCE2018.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2018.dbc",
+   "licenca": "não confirmada",
+   "bytes": 4442643,
+   "sha256": "dd65983744fc4c0f62fe9846b7e3719960d65637c9706d0a45bf21eb685f1e2c",
+   "consulta": "2026-12-30T01:45:41+00:00"
+  },
+  {
+   "arquivo": "DOCE2019.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2019.dbc",
+   "licenca": "não confirmada",
+   "bytes": 4510591,
+   "sha256": "72e943ff8c60d2dc69a1fb668f30325e4f4ed0ac2bc8e6d3b873b26b4d3086ee",
+   "consulta": "2026-12-30T01:45:43+00:00"
+  },
+  {
+   "arquivo": "DOCE2020.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2020.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5666305,
+   "sha256": "3e7710e06b222c5aff66471272e938a99043b72bd4bf438544f8383670e1b96d",
+   "consulta": "2026-12-30T01:45:45+00:00"
+  },
+  {
+   "arquivo": "DOCE2021.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2021.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5828296,
+   "sha256": "38679c784d04d524cd633202a18bd4e3463d72fba939fc3ea3cd55a1618c5979",
+   "consulta": "2026-12-30T01:45:48+00:00"
+  },
+  {
+   "arquivo": "DOCE2022.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2022.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5218711,
+   "sha256": "b32b4f636e1ec6b9d192b521ae8953ade00b56172f3fe6b0f4e2ee74115c49b5",
+   "consulta": "2026-12-30T01:45:50+00:00"
+  },
+  {
+   "arquivo": "DOCE2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5153239,
+   "sha256": "46de0e893c9131ba00d085eb28763704e36b5e5a3146a31aa0d501a689d2e411",
+   "consulta": "2026-12-30T01:45:53+00:00"
+  },
+  {
+   "arquivo": "DOCE2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5414286,
+   "sha256": "8fd0642a35da123a34011b0c4df96b9656b8e1b302647f24b54dc35165a13e2a",
+   "consulta": "2026-12-30T01:45:55+00:00"
+  },
+  {
+   "arquivo": "DOCE2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOCE2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5168384,
+   "sha256": "be2475710e0bac5e1c359bd43df6cf27c3167e5115abc8babc92d3b45df22640",
+   "consulta": "2026-12-30T01:45:58+00:00"
+  },
+  {
+   "arquivo": "DOAL2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOAL2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1869612,
+   "sha256": "47f66941128d0a8044fc24ccfa77bc64f4dfcd3f7d60f657d6f0bbfe5b0b00d9",
+   "consulta": "2026-12-30T01:45:59+00:00"
+  },
+  {
+   "arquivo": "DOBA2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOBA2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 8746195,
+   "sha256": "8d5df8bd7813d61ef6fc38bec700a763598f437b57f064246e7460c4641e7286",
+   "consulta": "2026-12-30T01:46:02+00:00"
+  },
+  {
+   "arquivo": "DOMA2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOMA2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3308845,
+   "sha256": "1150385e8d0897f24f1657791168a9386c709f4de4883ce36c2b23d794652000",
+   "consulta": "2026-12-30T01:46:05+00:00"
+  },
+  {
+   "arquivo": "DOPB2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPB2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2400665,
+   "sha256": "73a0ad67a764ccfbd8155f58f5d190b9ee56f3b07a672493425e0fe383862545",
+   "consulta": "2026-12-30T01:46:06+00:00"
+  },
+  {
+   "arquivo": "DOPE2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPE2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5779997,
+   "sha256": "d5b5600d544cd82a7dfb13663b21c68ccfc004680d50c8dec72a26f97d219451",
+   "consulta": "2026-12-30T01:46:09+00:00"
+  },
+  {
+   "arquivo": "DOPI2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPI2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1933690,
+   "sha256": "410d966af8e339313e08cbfdb5a7713226ad255bdce35b1a735dc219444d197d",
+   "consulta": "2026-12-30T01:46:11+00:00"
+  },
+  {
+   "arquivo": "DORN2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORN2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1916710,
+   "sha256": "a744a9e73f6cbda359ff9f429cd8292ea1ca19f5f03800cdf36cd21598bb0906",
+   "consulta": "2026-12-30T01:46:13+00:00"
+  },
+  {
+   "arquivo": "DOSE2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOSE2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1227638,
+   "sha256": "97f198889b3d0143e2bd819f3dcb112a9ea62d0fb5586dd4a77c812527ffe157",
+   "consulta": "2026-12-30T01:46:14+00:00"
+  },
+  {
+   "arquivo": "DORJ2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORJ2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 11382859,
+   "sha256": "c988dd824c5c1be7cb7d6266fb828c289a4806b069feaed1c84133069fa20d07",
+   "consulta": "2026-12-30T01:46:18+00:00"
+  },
+  {
+   "arquivo": "DOSP2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOSP2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 27790415,
+   "sha256": "7743903b55efa96c3da9457fdfd300e2081051a3dc01afe0685544d51cf823e2",
+   "consulta": "2026-12-30T01:46:24+00:00"
+  },
+  {
+   "arquivo": "DORS2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORS2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 7756155,
+   "sha256": "3dae23288087e5fa2c17e0370311ad9cb8132b89efff1a5f36cd9b6e7801b150",
+   "consulta": "2026-12-30T01:46:27+00:00"
+  },
+  {
+   "arquivo": "DOPA2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPA2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3751208,
+   "sha256": "96af0c3be4dce9586069442b9d63bc4c1a69d6718241c2253b483bb96cca0a1e",
+   "consulta": "2026-12-30T01:46:29+00:00"
+  },
+  {
+   "arquivo": "DOAM2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOAM2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1720075,
+   "sha256": "7b40bbf806440da7d272cc9a5a9bf7249d76bbed2e9a6b1543190c4fd499954a",
+   "consulta": "2026-12-30T01:46:31+00:00"
+  },
+  {
+   "arquivo": "DOMT2023.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOMT2023.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2003853,
+   "sha256": "31bcd4fd9355b851bcf31afb31b21c3b48921d58adc28324c4761e2ef0f95e62",
+   "consulta": "2026-12-30T01:46:33+00:00"
+  },
+  {
+   "arquivo": "DOAL2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOAL2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1934549,
+   "sha256": "7973cae9d2f98bc3e68594d9d3804978273678843d8bd6d1538fb949cbb7dc5d",
+   "consulta": "2026-12-30T01:46:35+00:00"
+  },
+  {
+   "arquivo": "DOBA2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOBA2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 9182167,
+   "sha256": "7e9c57c4c39a8df21136691917a19f6ceb099ae9be83f33be27938266c2ee2aa",
+   "consulta": "2026-12-30T01:46:38+00:00"
+  },
+  {
+   "arquivo": "DOMA2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOMA2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3456110,
+   "sha256": "0b53d3af602d9bc73b05c0a34bacb7bee4b809f27996009c09761896c611928f",
+   "consulta": "2026-12-30T01:46:40+00:00"
+  },
+  {
+   "arquivo": "DOPB2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPB2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2539021,
+   "sha256": "44f4c5928ea55e444e7fbe2407abdb702395dc38e554e9deccfd09a01e7413e6",
+   "consulta": "2026-12-30T01:46:42+00:00"
+  },
+  {
+   "arquivo": "DOPE2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPE2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 6074344,
+   "sha256": "7e5589674aba4c61db99261fee8061262b406fd12c97434af831caebda661b87",
+   "consulta": "2026-12-30T01:46:45+00:00"
+  },
+  {
+   "arquivo": "DOPI2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPI2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2059995,
+   "sha256": "d13de1fa2f2e6d381be5a90e538c5c16b6685d7ed7e4fac8953a8778440f6f98",
+   "consulta": "2026-12-30T01:46:46+00:00"
+  },
+  {
+   "arquivo": "DORN2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORN2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2043467,
+   "sha256": "1af28ee443d7fdb1466159626f943c4a29bb900791d248bc6db70ae9f447fce4",
+   "consulta": "2026-12-30T01:46:48+00:00"
+  },
+  {
+   "arquivo": "DOSE2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOSE2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1274855,
+   "sha256": "a9133194fb138aa5da80ef36ebd564153223fe368439a0807b70ea1be65617f3",
+   "consulta": "2026-12-30T01:46:50+00:00"
+  },
+  {
+   "arquivo": "DORJ2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORJ2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 11739853,
+   "sha256": "82da177f5db7c6fd033b7712b1fc630e2eb51f80a410e2bfa150adfbb26c7059",
+   "consulta": "2026-12-30T01:46:54+00:00"
+  },
+  {
+   "arquivo": "DOSP2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOSP2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 29254325,
+   "sha256": "fac57a15fe3d7efa3b0f2d797043a9335ef3d9dd6e824623031d71471533daf8",
+   "consulta": "2026-12-30T01:47:00+00:00"
+  },
+  {
+   "arquivo": "DORS2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORS2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 8440285,
+   "sha256": "ec4d55abb09859d1dfe1af7ceae41667447bcbe3333b07bd55d39c22bf09d788",
+   "consulta": "2026-12-30T01:47:03+00:00"
+  },
+  {
+   "arquivo": "DOPA2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPA2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3953108,
+   "sha256": "1770cb2119df6234d43cabe037a6c2777f60d7b1781acad89a93780cec47aa68",
+   "consulta": "2026-12-30T01:47:06+00:00"
+  },
+  {
+   "arquivo": "DOAM2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOAM2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1730737,
+   "sha256": "da466988f4a966874e640560e47675f1bc459504d2643df431ef7356a7546495",
+   "consulta": "2026-12-30T01:47:07+00:00"
+  },
+  {
+   "arquivo": "DOMT2024.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOMT2024.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2105428,
+   "sha256": "a7c3ddf45da4ff5bcacd54add29fe58e73e73fce564dbc5974a869bc0c08070b",
+   "consulta": "2026-12-30T01:47:09+00:00"
+  },
+  {
+   "arquivo": "DOAL2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOAL2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1866752,
+   "sha256": "afab73cd1071f65038d5b3df2639a825eefb68d6a9efa3a2553a6c204d475b4f",
+   "consulta": "2026-12-30T01:47:11+00:00"
+  },
+  {
+   "arquivo": "DOBA2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOBA2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 8503878,
+   "sha256": "1d19b758019eed218e83c44a09985506e95aa504cccb96fbf0c16506dd9e6f9f",
+   "consulta": "2026-12-30T01:47:14+00:00"
+  },
+  {
+   "arquivo": "DOMA2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOMA2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3272570,
+   "sha256": "698889c9490177d795afe2c49db47a07789d822ace24c32a2b2f087a89b17ac1",
+   "consulta": "2026-12-30T01:47:16+00:00"
+  },
+  {
+   "arquivo": "DOPB2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPB2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2380211,
+   "sha256": "03dd1864eee53f3b313cc48dea2b760acc0ed774249cb27537a486b1c5ad25bb",
+   "consulta": "2026-12-30T01:47:18+00:00"
+  },
+  {
+   "arquivo": "DOPE2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPE2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 5933396,
+   "sha256": "d5ebd7e22353a02020b31d3c18dc50c3127d370b54e086d9fc5a4c2711a5a3fe",
+   "consulta": "2026-12-30T01:47:21+00:00"
+  },
+  {
+   "arquivo": "DOPI2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPI2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1890089,
+   "sha256": "a7323270062f8b769e98332920db4b974bbaaacb17960adafd54c8623a44f5c0",
+   "consulta": "2026-12-30T01:47:23+00:00"
+  },
+  {
+   "arquivo": "DORN2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORN2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1908539,
+   "sha256": "f1de9f966d8a0afe6b49b8bdc7b51a45069fa9b4987c6b64206b96f4ead148a7",
+   "consulta": "2026-12-30T01:47:24+00:00"
+  },
+  {
+   "arquivo": "DOSE2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOSE2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1250316,
+   "sha256": "dde5bb5a053936da0944908caa7f5094b10525e8cfff0cc5fbd6b9bf54219026",
+   "consulta": "2026-12-30T01:47:26+00:00"
+  },
+  {
+   "arquivo": "DORJ2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORJ2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 12253582,
+   "sha256": "c02fc5b41e76df09427c45824206b7f014b3a0622aca7c14c01745f7d5cc3aae",
+   "consulta": "2026-12-30T01:47:30+00:00"
+  },
+  {
+   "arquivo": "DOSP2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOSP2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 28452363,
+   "sha256": "f320ef634443ddfde4059f27afccd943d1fe95d22c4aae6c36a293340716af9f",
+   "consulta": "2026-12-30T01:47:37+00:00"
+  },
+  {
+   "arquivo": "DORS2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DORS2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 7714818,
+   "sha256": "245c7cfb25a465917710f044eece7ee76fd74b2871e9c2d2143b9b890fcebb3a",
+   "consulta": "2026-12-30T01:47:39+00:00"
+  },
+  {
+   "arquivo": "DOPA2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOPA2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3863053,
+   "sha256": "9f65dc3bf278d1c2bda1afe40c034772949d4be26f6376fcecb7d51ca2f02626",
+   "consulta": "2026-12-30T01:47:42+00:00"
+  },
+  {
+   "arquivo": "DOAM2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOAM2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 1664654,
+   "sha256": "674cffaea884bcc621c6abd34bcd2c1ccb20e3e62aeed351699d1e7699164a5b",
+   "consulta": "2026-12-30T01:47:43+00:00"
+  },
+  {
+   "arquivo": "DOMT2025.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DORES/DOMT2025.dbc",
+   "licenca": "não confirmada",
+   "bytes": 2005897,
+   "sha256": "f860b8ab6394db32663bad407c9c7fb70c845f4d6a4113cbb904d85f3fd84443",
+   "consulta": "2026-12-30T01:47:45+00:00"
+  },
+  {
+   "arquivo": "DOCE2026.dbc",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/PRELIM/DORES/DOCE2026.dbc",
+   "licenca": "não confirmada",
+   "bytes": 3123126,
+   "sha256": "a03b6353b819a8fcc2d7df4bc08fb9674720a443fb342b710f91f584c812392e",
+   "consulta": "2026-12-30T01:47:47+00:00"
+  },
+  {
+   "arquivo": "Estrutura_do_SIM_2025.pdf",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIM/CID10/DOCS/Estrutura_do_SIM_2025.pdf",
+   "licenca": "não confirmada",
+   "bytes": 634146,
+   "sha256": "b4195ac8e0f825a794cb487df93db41601a2f430a708172f494f1251b55eeeb1",
+   "consulta": "2026-12-30T01:47:49+00:00"
+  },
+  {
+   "arquivo": "TAB_SINANNET.zip",
+   "url": "ftp://ftp.datasus.gov.br/dissemin/publicos/SINAN/AUXILIAR/TAB_SINANNET.zip",
+   "licenca": "não confirmada",
+   "bytes": 44001396,
+   "sha256": "24ac0c62fb84e5458574fef5a9939b4e47f33ba67038549752b787006ca5944e",
+   "consulta": "2026-12-30T01:51:28+00:00"
+  },
+  {
+   "arquivo": "diarreia_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2015&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 383922,
+   "sha256": "a43e770ae1ad935b37a1137a4bbd6ee3b15acd417671fa6472d96089157dc8f7",
+   "consulta": "2026-12-30T01:44:45+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2015&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 407061,
+   "sha256": "231adc9b2f962392e19ddb7414c9bd1933a87255db64f6b301ad76fa3eb071be",
+   "consulta": "2026-12-30T01:44:48+00:00"
+  },
+  {
+   "arquivo": "diarreia_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2016&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 413045,
+   "sha256": "7b419dbcf514b168b34e81acf8c4ee5d699f250af500372b444b7d26837c8b5e",
+   "consulta": "2026-12-30T01:44:53+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2016&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 416880,
+   "sha256": "4964c7e9d20a5dcab9cc61ba32cbf3fdbb21a720f4c8af62a1092345affdbde3",
+   "consulta": "2026-12-30T01:44:57+00:00"
+  },
+  {
+   "arquivo": "diarreia_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2017&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 419932,
+   "sha256": "367f3fb72fd56b459cd6e2ea6201e8d4285e45155631fcd72d16196a2bd18667",
+   "consulta": "2026-12-30T01:45:01+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2017&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 413178,
+   "sha256": "a2ece5bbab6048fb5096764b923e08f1a1e8b9f0af33ec03a59d7cd417ae359f",
+   "consulta": "2026-12-30T01:45:04+00:00"
+  },
+  {
+   "arquivo": "diarreia_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2018&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 420152,
+   "sha256": "209a76e3f957e78a53fd0c757cbe7cb8aded95d025b4c874bec0703201a805e5",
+   "consulta": "2026-12-30T01:45:09+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2018&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 429132,
+   "sha256": "f0e31fca035f2356d1d8d5abd68eb9f328691a7cf31816f43f11678530211fc1",
+   "consulta": "2026-12-30T01:45:13+00:00"
+  },
+  {
+   "arquivo": "diarreia_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2019&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 417405,
+   "sha256": "be71582a314639cb29b7b8b69d19afa8d176f0f61f1fb0a31b971d93fd19c088",
+   "consulta": "2026-12-30T01:45:17+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2019&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 432678,
+   "sha256": "14d5f996ce3a90fdb8839f4bc39a70e3eb21f6c7693b0af32baad84c6275c339",
+   "consulta": "2026-12-30T01:45:22+00:00"
+  },
+  {
+   "arquivo": "diarreia_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2020&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 385269,
+   "sha256": "6f6c627fcd19e0915d9969b49cf4a1008d328a202ef366c90c891041434d4e4b",
+   "consulta": "2026-12-30T01:45:27+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2020&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 426047,
+   "sha256": "cccdfe8eebcd2b05cb4505dc105c216e1bd2a3f777270178b7ef42d436df7d87",
+   "consulta": "2026-12-30T01:45:31+00:00"
+  },
+  {
+   "arquivo": "diarreia_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2021&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 360995,
+   "sha256": "d35d6e216b542fec247e22f01f2b268170b4b7d38bab677efa439aa53a202b19",
+   "consulta": "2026-12-30T01:45:36+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2021&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 436591,
+   "sha256": "755868e5fcf4a2db3b6c78b5d2af5b829d39c68187792fbc56504b066979179d",
+   "consulta": "2026-12-30T01:45:41+00:00"
+  },
+  {
+   "arquivo": "diarreia_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2022&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 340010,
+   "sha256": "0e250d48f5f6b15f387990004a645876f6ad90ff8c1442422fbe79ddb212e5b9",
+   "consulta": "2026-12-30T01:45:45+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2022&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 422927,
+   "sha256": "930a1d789c36f9c24e23d4745c6022dc77f0157ad84654e0aa0e658eba891390",
+   "consulta": "2026-12-30T01:45:49+00:00"
+  },
+  {
+   "arquivo": "diarreia_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2023&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 415900,
+   "sha256": "0ce9511ece45d8b392250ad0e07f5f629322947ba14d1c9afb57acf245a52d22",
+   "consulta": "2026-12-30T01:45:52+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2023&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 434484,
+   "sha256": "171ef701529daea41a238c73e984f71ab4cdd5191f0159d4312c02e58c36aeeb",
+   "consulta": "2026-12-30T01:45:56+00:00"
+  },
+  {
+   "arquivo": "diarreia_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2024&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 427613,
+   "sha256": "eab2bd9fe96c21ebbbdd3e5aaa68bb2b47810d906fe80a10098eb98af91c5122",
+   "consulta": "2026-12-30T01:46:01+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2024&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 431028,
+   "sha256": "689ce2dfbdfb52078ad904fd143d8d9379fa7bd20dc87a0d4c782929efcc70c7",
+   "consulta": "2026-12-30T01:46:05+00:00"
+  },
+  {
+   "arquivo": "diarreia_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2025&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 430370,
+   "sha256": "350aa7640a4d05006ef6c6caa0b318d9118a93a9ab2c5b1a4ec5eec3f6bfd832",
+   "consulta": "2026-12-30T01:46:11+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2025&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 431028,
+   "sha256": "c6e36cbac42f21bae1214cb58543eb1969a2c755301b2f4f78dd4457f8149b5d",
+   "consulta": "2026-12-30T01:46:15+00:00"
+  },
+  {
+   "arquivo": "diarreia_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/mes?agravo=A09&ano=2026&modo=bairro",
+   "licenca": "não confirmada",
+   "bytes": 429744,
+   "sha256": "ff1116f173f0a9ed327e74377d6d2b35e1af8bba27c3107d0399ffee06b69b34",
+   "consulta": "2026-12-30T01:46:20+00:00"
+  },
+  {
+   "arquivo": "escorpiao_2026.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/animaisPeconhentos/tabela-mes-inicio-sintomas?ano=2026&modo=bairro&tp_acident=3",
+   "licenca": "não confirmada",
+   "bytes": 429817,
+   "sha256": "85930ee6faddbac75b9df869842d78da447977cb93a6ee77c2c75fe426c7fb83",
+   "consulta": "2026-12-30T01:46:24+00:00"
+  },
+  {
+   "arquivo": "dengue_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2015&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 213320,
+   "sha256": "1f4f77e7349394fdb960da14caf667078bcb88fad397d70df6f14c46b692da7c",
+   "consulta": "2026-12-30T01:51:24+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2015&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 136310,
+   "sha256": "862a98c1d8bcf24a3920103d90df7533e8f8abfcca08bf6e6cedb0d6d8651fcf",
+   "consulta": "2026-12-30T01:51:26+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2015",
+   "licenca": "não confirmada",
+   "bytes": 217102,
+   "sha256": "ecf1688d576b5bae300cc51967f49b49e79c391f05e276557544e2e8eb952123",
+   "consulta": "2026-12-30T01:51:29+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2015",
+   "licenca": "não confirmada",
+   "bytes": 85467,
+   "sha256": "2b3c2a3f2e0f4b1e95a1ddea31dbf6a6ed4040f6acccfc4ce23455a26823e42b",
+   "consulta": "2026-12-30T01:51:32+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2015&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 94397,
+   "sha256": "1ef69d1522fab89e448a02d542f8dc01a1f12bc000bb3ba405ec24798246caa3",
+   "consulta": "2026-12-30T01:51:33+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2015.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2015",
+   "licenca": "não confirmada",
+   "bytes": 84473,
+   "sha256": "c837f223925761223c6f3b83caa6eaff5877123bbd50cdc69f18496dd70d3eef",
+   "consulta": "2026-12-30T01:51:35+00:00"
+  },
+  {
+   "arquivo": "dengue_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2016&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 212366,
+   "sha256": "e2d04e12557e215a2e2f4f312e19b2a6e13478c5daab94410e89f7cf299e6630",
+   "consulta": "2026-12-30T01:51:40+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2016&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 318579,
+   "sha256": "b95fd42f8578fd4ebc695f08a12ae44e62b31a56a6cdf63edfbc9d809d2054e8",
+   "consulta": "2026-12-30T01:51:44+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2016",
+   "licenca": "não confirmada",
+   "bytes": 217124,
+   "sha256": "6ac61b5afa5cd5fe2c68686bdbcf8367b8bc610be258f9d3eaf344807d1bbdf3",
+   "consulta": "2026-12-30T01:51:46+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2016",
+   "licenca": "não confirmada",
+   "bytes": 85463,
+   "sha256": "e10baf2befc8fc60a0b6e19305e1126a9c27afb7376d0ce5cd2540bd1c219043",
+   "consulta": "2026-12-30T01:51:48+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2016&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 96841,
+   "sha256": "2be10d5153cd15db035bdee4055d1de7eaeb8393275bb1286ce60518b33d68f2",
+   "consulta": "2026-12-30T01:51:50+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2016.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2016",
+   "licenca": "não confirmada",
+   "bytes": 87134,
+   "sha256": "238e5915d635966223ce2f2add0b7424bc07f1e17f86c474cbd6e078fec18cf7",
+   "consulta": "2026-12-30T01:51:52+00:00"
+  },
+  {
+   "arquivo": "dengue_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2017&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 210777,
+   "sha256": "13571a8d55e28ae842673d33efcfff97a8cda4308cedd9d6ef6b1896a9736f44",
+   "consulta": "2026-12-30T01:51:57+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2017&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 393957,
+   "sha256": "14f51bd257b9504cddd32d1d4b5f53bb2b8ca409f15f4e31185d0bb2bc36c17d",
+   "consulta": "2026-12-30T01:52:03+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2017",
+   "licenca": "não confirmada",
+   "bytes": 217596,
+   "sha256": "ee9e3ee6207828334f047c7f4251c41f93bf760b6c71f3067331e7d318b07382",
+   "consulta": "2026-12-30T01:52:06+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2017",
+   "licenca": "não confirmada",
+   "bytes": 89269,
+   "sha256": "a20e8b3ec93b965ba773967eed3197b4b75959b78aa83611fd33593fb9956b96",
+   "consulta": "2026-12-30T01:52:08+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2017&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 96551,
+   "sha256": "f2324442b3c817dc0b957fbbaa169a3d53c5181dff8de2bbee82fe4e3494acd3",
+   "consulta": "2026-12-30T01:52:10+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2017.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2017",
+   "licenca": "não confirmada",
+   "bytes": 87138,
+   "sha256": "8a8767d2075994602ae4146d3c5f7e53edcff7bfb0728f42a7e0e5afdb6fbbed",
+   "consulta": "2026-12-30T01:52:12+00:00"
+  },
+  {
+   "arquivo": "dengue_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2018&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 175653,
+   "sha256": "bad02fad0d0a0aaa32d9b0b8ee0292dc17bc479aeec1c411dddcd1707096eb0b",
+   "consulta": "2026-12-30T01:52:14+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2018&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 279474,
+   "sha256": "be60d73d5d96330afaf58c9d111687d72cc1b7965f99311cc3283521cd8fb3a4",
+   "consulta": "2026-12-30T01:52:16+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2018",
+   "licenca": "não confirmada",
+   "bytes": 217749,
+   "sha256": "8b27a700cd94a02ed4c4b6f34a3ddf4d5d380845abf0da33cf196c6e880ed10e",
+   "consulta": "2026-12-30T01:52:19+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2018",
+   "licenca": "não confirmada",
+   "bytes": 85475,
+   "sha256": "bac081e09556e1adee744f3588efc8aaf864177891d38b42bb4b7ad7c6a2ba4f",
+   "consulta": "2026-12-30T01:52:21+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2018&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 95683,
+   "sha256": "5244a551f57e0873de42f1905f8575d2c66835504dea4e61ce057add12858960",
+   "consulta": "2026-12-30T01:52:23+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2018.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2018",
+   "licenca": "não confirmada",
+   "bytes": 88472,
+   "sha256": "58503049e5580c37cfdb26d2445fe1fb2ace8ab9498a73d0600a7155ccf5e4f9",
+   "consulta": "2026-12-30T01:52:25+00:00"
+  },
+  {
+   "arquivo": "dengue_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2019&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 199746,
+   "sha256": "30d92d14b8a41eb1b45e2ae7ccb3fcb7c0400bdac6fba764c77bc48606e76be2",
+   "consulta": "2026-12-30T01:52:27+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2019&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 298702,
+   "sha256": "cda3ea67ebbcae54a9f13359634f5465c386e68b3fd7ec395bc23c96e2726d5f",
+   "consulta": "2026-12-30T01:52:29+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2019",
+   "licenca": "não confirmada",
+   "bytes": 217965,
+   "sha256": "c1c45306867035931aae484aa2e813e7e7e17af94ee128cf1c58fb6a9783b712",
+   "consulta": "2026-12-30T01:52:32+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2019",
+   "licenca": "não confirmada",
+   "bytes": 89347,
+   "sha256": "886a454c426285b0be0bfeb44a4030f2bf043ea8c352a153f79b0aa5b72284d4",
+   "consulta": "2026-12-30T01:52:34+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2019&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 103515,
+   "sha256": "c901d8cab8bf0f76da9aee129424dbd2485481b1f496094bb1dad026f6a2159b",
+   "consulta": "2026-12-30T01:52:36+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2019.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2019",
+   "licenca": "não confirmada",
+   "bytes": 89816,
+   "sha256": "953d8bf186d6a99bc53598f0b0d556c556ea88b1129f865bc98065bb82d41144",
+   "consulta": "2026-12-30T01:52:38+00:00"
+  },
+  {
+   "arquivo": "dengue_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2020&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 187153,
+   "sha256": "4543ed51344369b1a19de2dc24b378e2658571317e27d6ff8f077e560a38fc70",
+   "consulta": "2026-12-30T01:52:41+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2020&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 218808,
+   "sha256": "435f96d522bfbe6b4240147847613fc016369ec7bca84e06eea1a6c15dc71b11",
+   "consulta": "2026-12-30T01:52:43+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2020",
+   "licenca": "não confirmada",
+   "bytes": 215938,
+   "sha256": "ff225101c5881dc52f5dc1c7820861c9a6453ebba809d5943a909e8c59ecff62",
+   "consulta": "2026-12-30T01:52:45+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2020",
+   "licenca": "não confirmada",
+   "bytes": 92890,
+   "sha256": "f3bf790b90323ac63c60fa15b10a2ee236b1d4fc691f59974dcf40780a52294c",
+   "consulta": "2026-12-30T01:52:48+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2020&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 95246,
+   "sha256": "c4e7fb14d54dbeab7568bb7dcbc3c26ab787c841e370a409de683514ae3dd956",
+   "consulta": "2026-12-30T01:52:50+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2020.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2020",
+   "licenca": "não confirmada",
+   "bytes": 85814,
+   "sha256": "61d0864cecec97d29261a05c3ba098f25016508d1c84f3310d31282791de7696",
+   "consulta": "2026-12-30T01:52:51+00:00"
+  },
+  {
+   "arquivo": "dengue_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2021&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 198084,
+   "sha256": "96909a824ae42756a2bf6e7839df6330fdbbc32dfdaa47760481e2efda99f5b6",
+   "consulta": "2026-12-30T01:52:56+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2021&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 177624,
+   "sha256": "d3a650c3d49c02ef90ed866bc6ebfa8db874a9910fa0de93dfb079922ef91f09",
+   "consulta": "2026-12-30T01:52:58+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2021",
+   "licenca": "não confirmada",
+   "bytes": 213796,
+   "sha256": "6cb855cf44dc5a69461463706405f9309e03929a2d692cae0dfe7753d39b85e9",
+   "consulta": "2026-12-30T01:53:00+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2021",
+   "licenca": "não confirmada",
+   "bytes": 85411,
+   "sha256": "0ee5247ee5b82910e90694e4fb19942db2cb73e30dba89b14812d31e6794139c",
+   "consulta": "2026-12-30T01:53:02+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2021&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 97351,
+   "sha256": "d0d863df35933ac12c72dc7757dfe24270f168a82a23b49607181b9e721090f8",
+   "consulta": "2026-12-30T01:53:04+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2021.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2021",
+   "licenca": "não confirmada",
+   "bytes": 87127,
+   "sha256": "2d7f6697b9d8d894e2eda03ebc9408f902172b6b050cc0179ad3de96e0965451",
+   "consulta": "2026-12-30T01:53:05+00:00"
+  },
+  {
+   "arquivo": "dengue_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2022&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 214421,
+   "sha256": "d9f2af2b230312890eb8e2846034eee65a344739d050d05a89f68be12c258d00",
+   "consulta": "2026-12-30T01:53:10+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2022&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 326591,
+   "sha256": "aa2ffa8c690ec8cd82b2f6a41bb24c13d3c135b27ed00c46c20b6710c81ee806",
+   "consulta": "2026-12-30T01:53:14+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2022",
+   "licenca": "não confirmada",
+   "bytes": 213616,
+   "sha256": "fcfa42c567c0c7c9d6fff1d0e970001f4d87c89bae5c28c4005b6fcb6d28b648",
+   "consulta": "2026-12-30T01:53:16+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2022",
+   "licenca": "não confirmada",
+   "bytes": 85427,
+   "sha256": "97369902382749c8431d160ce8d12b1758a5531b5b1304a3f2f6930a2f0c3835",
+   "consulta": "2026-12-30T01:53:18+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2022&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 108069,
+   "sha256": "6acfd3da8dd700c2d81da3d99e0725baf3ec30d48dbde5d87c85be4d37fe59ba",
+   "consulta": "2026-12-30T01:53:20+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2022.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2022",
+   "licenca": "não confirmada",
+   "bytes": 88496,
+   "sha256": "013173068d141d8d26970ef77bca941bfd9583e72807bf87146b3a689f13c9d7",
+   "consulta": "2026-12-30T01:53:22+00:00"
+  },
+  {
+   "arquivo": "dengue_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2023&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 208239,
+   "sha256": "7fc3d631fd12220ca096daf0c1c6456d4b96ed9f92556c2a210d4838f175e62a",
+   "consulta": "2026-12-30T01:53:25+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2023&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 284739,
+   "sha256": "0da7792396dd631982035e77f4aff470ecd7901a3db44bcf39025d2583efc333",
+   "consulta": "2026-12-30T01:53:28+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2023",
+   "licenca": "não confirmada",
+   "bytes": 215857,
+   "sha256": "12b8492bdb0593c1a985faa16a6ae88110efc37c458681c87d4c21b60952bd81",
+   "consulta": "2026-12-30T01:53:31+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2023",
+   "licenca": "não confirmada",
+   "bytes": 85403,
+   "sha256": "972eef57d7c7d0dddcdef4c7f2f4bd38499999909b285100dc79fc0311028d62",
+   "consulta": "2026-12-30T01:53:33+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2023&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 107618,
+   "sha256": "957c664914b78df317453840bd2f56002922e2db68067eb5a5eefd4818b36762",
+   "consulta": "2026-12-30T01:53:35+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2023.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2023",
+   "licenca": "não confirmada",
+   "bytes": 89112,
+   "sha256": "dead74f610e28a943591a5e25d3084554189af05567c22e6623d1ae4cd603aea",
+   "consulta": "2026-12-30T01:53:37+00:00"
+  },
+  {
+   "arquivo": "dengue_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2024&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 208353,
+   "sha256": "db0ec84aea420d07d1b48404a419e272c5b64cc60fcddc8c9d63f7af4a8f36b1",
+   "consulta": "2026-12-30T01:53:40+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2024&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 238028,
+   "sha256": "d084608ced3f2f38a516a842811ead5b988bf9f89bed2cd604f87d453161a7bf",
+   "consulta": "2026-12-30T01:53:44+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2024",
+   "licenca": "não confirmada",
+   "bytes": 216521,
+   "sha256": "56b00914d9613d454d2390d255c9762411714097b11ec040869c1d1dace55f6b",
+   "consulta": "2026-12-30T01:53:46+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2024",
+   "licenca": "não confirmada",
+   "bytes": 89363,
+   "sha256": "60faa99bc89640b5e1aaab89685197034829acf8081daad4f2a82e0c405f84e1",
+   "consulta": "2026-12-30T01:53:48+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2024&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 109109,
+   "sha256": "84ee90e241aa9d8a8dfdbff07f06c73ad339445badcf2144289357be90475504",
+   "consulta": "2026-12-30T01:53:50+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2024",
+   "licenca": "não confirmada",
+   "bytes": 89107,
+   "sha256": "b643bb20774e84f002583930e64166a062245910940b1152f0ff5cc1e38e3267",
+   "consulta": "2026-12-30T01:53:52+00:00"
+  },
+  {
+   "arquivo": "dengue_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/dengue/tabela-mes-inicio-sintomas?ano=2025&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 187000,
+   "sha256": "76f8a265650ceed64a8160f76a35e29b0a80091f625705c2581e8771dc8def7e",
+   "consulta": "2026-12-30T01:53:54+00:00"
+  },
+  {
+   "arquivo": "chikungunya_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/chikungunya/tabela-mes-inicio-sintomas?ano=2025&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 227114,
+   "sha256": "f323b3dd213ca93fe2282cfa8cfd1f3c6297771fb80088459b1a42720a97fe31",
+   "consulta": "2026-12-30T01:53:58+00:00"
+  },
+  {
+   "arquivo": "diarreia_plano_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/plano?agravo=A09&ano=2025",
+   "licenca": "não confirmada",
+   "bytes": 216338,
+   "sha256": "65f3925ff308593b4968ddee332153d670ca74e83ef758c19e6a66e04d7565dc",
+   "consulta": "2026-12-30T01:46:27+00:00"
+  },
+  {
+   "arquivo": "diarreia_servico_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/notificacao/tipoDeUnidade?agravo=A09&ano=2025",
+   "licenca": "não confirmada",
+   "bytes": 89354,
+   "sha256": "79b40c0826c2a3cc0ffb0688d8e78b50047d4102e830b88a8cb8cf8e1f5422fd",
+   "consulta": "2026-12-30T01:54:00+00:00"
+  },
+  {
+   "arquivo": "leptospirose_investigacao_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-investigacao?ano=2025&modo=municipio",
+   "licenca": "não confirmada",
+   "bytes": 101550,
+   "sha256": "2aea0f2766c14d68667ae6f75879b7d7902bd4f08625312327b15a656f5fdb71",
+   "consulta": "2026-12-30T01:54:02+00:00"
+  },
+  {
+   "arquivo": "leptospirose_servico_2025.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/leptospirose/tabela-estabelecimento-investigacao?ano=2025",
+   "licenca": "não confirmada",
+   "bytes": 90499,
+   "sha256": "457e19045a6daa6740a31ef9a92d16f2b0abae4bffaeec6ad14b6fc7bad7952c",
+   "consulta": "2026-12-30T01:54:04+00:00"
+  },
+  {
+   "arquivo": "diarreia_consolidado_2024.html",
+   "url": "https://simda.sms.fortaleza.ce.gov.br/simda/mdda/consolidado?agravo=A09&ano=2024",
+   "licenca": "não confirmada",
+   "bytes": 83757,
+   "sha256": "2679dd1c952d2f536df29b34d2065acf0bddbb0d427aa5325c2e8a63b93cddcf",
+   "consulta": "2026-12-30T01:54:06+00:00"
+  },
+  {
+   "arquivo": "dengue.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=dengue&format=csv&ew_start=1&ew_end=53&ey_start=2014&ey_end=2026",
+   "licenca": "não confirmada",
+   "bytes": 155266,
+   "sha256": "88729b63694dea51fd9fd351c2d335eb56c47b7e99bdd1369460c33ae635c0de",
+   "consulta": "2026-12-30T01:44:43+00:00"
+  },
+  {
+   "arquivo": "chikungunya.csv",
+   "url": "https://info.dengue.mat.br/api/alertcity?geocode=2304400&disease=chikungunya&format=csv&ew_start=1&ew_end=53&ey_start=2014&ey_end=2026",
+   "licenca": "não confirmada",
+   "bytes": 151277,
+   "sha256": "347f97a00636375281b38674c02f082acd60fbc86b7fb727f067bbc4f565af7e",
+   "consulta": "2026-12-30T01:44:45+00:00"
+  },
+  {
+   "arquivo": "ficha_leptospirose.pdf",
+   "url": "https://portovelho.ro.gov.br/uploads/editor/files/Ficha_Leptospirose.pdf",
+   "licenca": "não confirmada",
+   "bytes": 148154,
+   "sha256": "581b4dab1400497ba0f80d73e718793fd493fc27db740be5fa244ca597aaa27d",
+   "consulta": "2026-12-30T01:44:42+00:00"
+  }
+ ]
+}

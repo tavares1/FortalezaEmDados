@@ -1,0 +1,5 @@
+nivel,periodo,piso_dias,teto_regra_pdf_2_dias,teto_regra_painel_janela_movel
+2 ou mais,2026-01-01 a 2026-12-28,98,327,357
+3 ou mais,2026-01-01 a 2026-12-28,8,266,345
+4 ou mais,2026-01-01 a 2026-12-28,8,132,186
+5,2026-01-01 a 2026-12-28,0,0,0

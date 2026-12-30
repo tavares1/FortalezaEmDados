@@ -69,7 +69,9 @@ O report [008](008-o-que-fazer-no-calor.md) traz 19 medidas, com responsável, p
 | **6 a 12 meses** | Testar telhado claro em casas e prédios com pessoas vulneráveis | Telha fina, sem ar-condicionado; medir dentro antes e depois | Moderada para esfriar por dentro; sem prova para a saúde |
 | **2 a 5 anos** | Sombra nos caminhos até escola, posto e parada | Menor renda e sem árvore na quadra | Fraca |
 
-**Ainda faltam mapas.** Não achamos dados abertos de onde falta água, onde alaga e onde a dengue sobe em cada área. Por isso damos critérios, e não uma lista de lugares.
+**Ainda faltam mapas.** Não achamos dados abertos de onde falta água nem de onde a dengue sobe em cada área. Há dados abertos sobre onde alaga, mas parciais: marcações de 2019 no Pirambu (13 pontos, 6 sem descrição) e no Lagamar (2 áreas), e o mapa de chamados do Observatório, desde 2017. Não achamos mapa das áreas alagáveis da cidade toda. Por isso damos critérios, e não uma lista de lugares.
+
+> **Correção em 30/12/2026.** A primeira versão dizia que não havia dado aberto de onde alaga. Havia, mas parcial. Veja a [investigação da chuva](sprint4/chuva.md).
 
 **Prova fraca não quer dizer medida ruim.** Quer dizer que falta teste, e que é preciso medir o resultado.
 

@@ -1,0 +1,215 @@
+{
+  "frente": "calor",
+  "sprint": 4,
+  "gerado_utc": "2026-12-30T01:48:25.850580+00:00",
+  "itens": [
+    {
+      "id": "ibge_10330_deslocamento_meio_tempo",
+      "descricao": "IBGE Censo 2022 — Deslocamento para o trabalho por meio de transporte e tempo",
+      "arquivo_raw": "raw/ibge_10330_deslocamento_meio_tempo.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10330/periodos/2022/variaveis/13376?localidades=N1[1]|N2[2]|N6[1100205,1200401,1302603,1400100,1501402,1600303,1721000,2111300,2211001,2304400,2408102,2507507,2611606,2704302,2800308,2927408,3106200,3205309,3304557,3550308,4106902,4205407,4314902,5002704,5103403,5208707,5300108]&classificacao=2088[79488,79208,79209,79197,79193,79194,79195,79196,79198,79207,79210,79211]|537[31609,19429,79189,79190,19431,19432,79191,79192]|86[95251]|469[79176]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 375454,
+      "sha256": "711b0200abc20525799744044c96cba5f4c052ea89edfe19eba420e853f56300",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_10331_deslocamento_tempo_renda",
+      "descricao": "IBGE Censo 2022 — Tempo de deslocamento por classes de rendimento per capita",
+      "arquivo_raw": "raw/ibge_10331_deslocamento_tempo_renda.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10331/periodos/2022/variaveis/13556?localidades=N1[1]|N2[2]|N6[1100205,1200401,1302603,1400100,1501402,1600303,1721000,2111300,2211001,2304400,2408102,2507507,2611606,2704302,2800308,2927408,3106200,3205309,3304557,3550308,4106902,4205407,4314902,5002704,5103403,5208707,5300108]&classificacao=537[31609,19429,79189,79190,19431,19432,79191,79192]|2[6794]|86[95251]|386[9680,9681,9682,9683,9684,9685,9686,11780,9692]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 279830,
+      "sha256": "0be4821c1a9cd95e312a33332978dc092089b9c42e12c7dc1379a50aaee56f39",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_10332_deslocamento_meio_instrucao",
+      "descricao": "IBGE Censo 2022 — Meio de transporte para o trabalho por nivel de instrucao",
+      "arquivo_raw": "raw/ibge_10332_deslocamento_meio_instrucao.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/10332/periodos/2022/variaveis/13377?localidades=N1[1]|N2[2]|N6[2304400]&classificacao=2088[79488,79208,79209,79197,79193,79194,79195]|1568[all]|86[95251]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 23624,
+      "sha256": "9fd854c04fe28c5db75b7bfbc948fe6c41ae46fae46a0ecbd2b9dc0c610aa186",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_9879_idosos_sozinhos",
+      "descricao": "IBGE Censo 2022 — Domicilios particulares unipessoais com responsavel de 60 anos ou mais",
+      "arquivo_raw": "raw/ibge_9879_idosos_sozinhos.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9879/periodos/2022/variaveis/800?localidades=N1[1]|N2[2]|N6[1100205,1200401,1302603,1400100,1501402,1600303,1721000,2111300,2211001,2304400,2408102,2507507,2611606,2704302,2800308,2927408,3106200,3205309,3304557,3550308,4106902,4205407,4314902,5002704,5103403,5208707,5300108]&classificacao=460[45902,12076]|68[9902]|11561[100679,100680,100681]|12237[104570]|11562[72593,72598]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 48141,
+      "sha256": "fe1e55b95a02a54aec777a459de49814f6329a62cae1ae50fceb27409f1735f6",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_9933_domicilios_dormitorio",
+      "descricao": "IBGE Censo 2022 — Domicilios particulares permanentes ocupados por moradores por dormitorio",
+      "arquivo_raw": "raw/ibge_9933_domicilios_dormitorio.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9933/periodos/2022/variaveis/381?localidades=N1[1]|N2[2]|N6[1100205,1200401,1302603,1400100,1501402,1600303,1721000,2111300,2211001,2304400,2408102,2507507,2611606,2704302,2800308,2927408,3106200,3205309,3304557,3550308,4106902,4205407,4314902,5002704,5103403,5208707,5300108]&classificacao=1975[73086,73087,73088,73089,73090]|63[95826]|125[2932]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 19217,
+      "sha256": "7e52683ebaafbc9beca9c8af486154bfee80e3aa312496ecea52b2bb6c3302f9",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_9940_moradores_dormitorio",
+      "descricao": "IBGE Censo 2022 — Moradores em domicilios particulares ocupados por moradores por dormitorio",
+      "arquivo_raw": "raw/ibge_9940_moradores_dormitorio.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9940/periodos/2022/variaveis/382?localidades=N1[1]|N2[2]|N6[1100205,1200401,1302603,1400100,1501402,1600303,1721000,2111300,2211001,2304400,2408102,2507507,2611606,2704302,2800308,2927408,3106200,3205309,3304557,3550308,4106902,4205407,4314902,5002704,5103403,5208707,5300108]&classificacao=1975[73086,73087,73088,73089,73090]|86[95251]|58[95253]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 19148,
+      "sha256": "3c278679ff7b93e5d1836be41359fea74118511250d2b14d532fefa159a164ff",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_9940_moradores_60mais",
+      "descricao": "IBGE Censo 2022 — Moradores de 60 anos ou mais em domicilios particulares ocupados",
+      "arquivo_raw": "raw/ibge_9940_moradores_60mais.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/9940/periodos/2022/variaveis/382?localidades=N1[1]|N2[2]|N6[1100205,1200401,1302603,1400100,1501402,1600303,1721000,2111300,2211001,2304400,2408102,2507507,2611606,2704302,2800308,2927408,3106200,3205309,3304557,3550308,4106902,4205407,4314902,5002704,5103403,5208707,5300108]&classificacao=1975[73086]|86[95251]|58[1152,1153,3244]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 11447,
+      "sha256": "268a267648007971c6bf2addd5a43a5af6fdbcf92ff756f3ea3121579e35fa14",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "ibge_6677_geladeira_2025",
+      "descricao": "IBGE PNAD Continua Anual 2025 — Domicilios por posse de geladeira",
+      "arquivo_raw": "raw/ibge_6677_geladeira_2025.json",
+      "url": "https://servicodados.ibge.gov.br/api/v3/agregados/6677/periodos/2025/variaveis/162|10250?localidades=N1[1]|N2[2]|N6[2304400]&classificacao=845[all]",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 5433,
+      "sha256": "3d89161657de164d52d0cde472d3f4009e5ca1e9750b035f7258b602e106aed9",
+      "licenca": "Dados publicos IBGE (Decreto 8.777/2016; termo especifico de licenca nao confirmado)"
+    },
+    {
+      "id": "inep_censo_escolar_2024",
+      "descricao": "INEP Microdados do Censo Escolar 2024 — recorte Fortaleza (CO_MUNICIPIO=2304400)",
+      "arquivo_raw": "raw/inep_censo_escolar_2024_fortaleza.csv",
+      "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2024.zip",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_zip_original_bytes": 33829396,
+      "sha256_zip_original": "ae29d81d45ddecef59e11eda39788cbfd30dfa1cc71be9d29f23051fc2d640db",
+      "zip_acima_50mb_apagado_apos_extracao": false,
+      "tamanho_bytes": 1468385,
+      "sha256": "18eb1a85a39c22ba533f09849aa4f8ff7e03137bd6c52e3599e9898d05ca522a",
+      "detalhe_extracao": {
+        "csv_interno": "microdados_censo_escolar_2024_defeso/dados/microdados_ed_basica_2024.csv",
+        "linhas_fortaleza": 1348,
+        "ano": 2024
+      },
+      "licenca": "Dados abertos INEP/MEC (LAI; licenca especifica nao confirmada)"
+    },
+    {
+      "id": "inep_censo_escolar_2025",
+      "descricao": "INEP Microdados do Censo Escolar 2025 — recorte Fortaleza (CO_MUNICIPIO=2304400)",
+      "arquivo_raw": "raw/inep_censo_escolar_2025_fortaleza.csv",
+      "url": "https://download.inep.gov.br/dados_abertos/microdados_censo_escolar_2025_.zip",
+      "consulta_utc": "2026-12-30T01:48:25.850580+00:00",
+      "consulta_data": "2026-12-29",
+      "tamanho_zip_original_bytes": 537217189,
+      "sha256_zip_original": "ad2c389160be5cf6b8e32257677e9b5657f01d10a342355ad9757bfecd2fc90a",
+      "zip_acima_50mb_apagado_apos_extracao": true,
+      "tamanho_bytes": 967048,
+      "sha256": "ac14ac309b8f2fd24702516d4c3a11e117d76180d1fee9b4c93d12033930f74e",
+      "detalhe_extracao": {
+        "csv_interno": "microdados_censo_escolar_2025_v2/dados/Tabela_Escola_2025_V2.csv",
+        "linhas_fortaleza": 1403,
+        "ano": 2025
+      },
+      "licenca": "Dados abertos INEP/MEC (LAI; licenca especifica nao confirmada)"
+    },
+    {
+      "id": "sprint3_sbfz_2010_2019",
+      "descricao": "IEM METAR SBFZ 2010-2019 (reuso Sprint 3)",
+      "arquivo_referencia_repo": "data/sprint3/b_clima/raw/run_20261229T192708Z/iem_sbfz/SBFZ_2010_2019.csv",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 4426585,
+      "sha256": "3581f3c4cbcaacfd71eee01a702d2a46f2453fd9d3b7752133bddca29189c227",
+      "licenca": "CC BY 4.0 (ERA5/Open-Meteo) / IEM METAR uso aberto a confirmar"
+    },
+    {
+      "id": "sprint3_sbfz_2020_2024",
+      "descricao": "IEM METAR SBFZ 2020-2024 (reuso Sprint 3)",
+      "arquivo_referencia_repo": "data/sprint3/b_clima/raw/run_20261229T192708Z/iem_sbfz/SBFZ_2020_2024.csv",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 2238133,
+      "sha256": "70acbf413d609c616fa51cfe8f32587cea47ce56f37888728008f7c530191ed7",
+      "licenca": "CC BY 4.0 (ERA5/Open-Meteo) / IEM METAR uso aberto a confirmar"
+    },
+    {
+      "id": "sprint3_sbfz_2025_2026",
+      "descricao": "IEM METAR SBFZ 2025-2026 (reuso Sprint 3)",
+      "arquivo_referencia_repo": "data/sprint3/b_clima/raw/run_20261229T192708Z/iem_sbfz/SBFZ_2025_2026.csv",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 895618,
+      "sha256": "ff0a00254d5b19dceff87ce5dd901849539acbed1986ad3e1afea0a957605e71",
+      "licenca": "CC BY 4.0 (ERA5/Open-Meteo) / IEM METAR uso aberto a confirmar"
+    },
+    {
+      "id": "sprint3_era5_sbfz_diario",
+      "descricao": "Open-Meteo ERA5 (models=era5) diario Fortaleza (reuso Sprint 3)",
+      "arquivo_referencia_repo": "data/sprint3/b_clima/series/era5_sbfz_diario.csv",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 2125081,
+      "sha256": "d94e5b9786c792a69eb8505d77edef08d62cd6da52ce7001db4f78850d9ad0f4",
+      "licenca": "CC BY 4.0 (ERA5/Open-Meteo) / IEM METAR uso aberto a confirmar"
+    }
+  ],
+  "autoria": {
+    "construcao": "Agente Gemini (antigravity), que parou no limite de uso; versão exata do modelo não registrada",
+    "auditoria": "Claude Opus 5.6, fora da construção (reports/auditoria/AUDIT_S4_calor.md)",
+    "correcao": "Claude Opus 5.6 (claude-opus-5-6), em 2026-12-29"
+  },
+  "correcoes": [
+    "B1: percentuais e razões saem das contagens, com um só arredondamento; tabela do report gerada pelo script",
+    "B2: ficha 06 sem a expressão 'busca ativa'; cita o que o protocolo diz",
+    "B3: ficha 02 retirada por decisão da coordenação; o dado de água fica no CSV",
+    "R1: ficha 01 fala de 2025 e avisa do avanço relatado depois",
+    "R2: ficha 03 sem 'espera e baldeação'; posição entre as 27 capitais",
+    "R3: ficha 04 compara ônibus com ônibus e avisa que a faixa citada é o pico",
+    "R4: ficha 05 mostra o Nordeste e troca 'dormem' por 'viviam em casas'; o valor passa a ser o de mais de 2",
+    "R5: testar.py confere todas as células dos CSVs e todos os números das fichas e do report",
+    "Menor: ficha 06 anota a diferença entre as bases do numerador e do denominador"
+  ],
+  "documentos_consultados": [
+    {
+      "nome": "Protocolo municipal de calor (V01)",
+      "url": "https://observatorio.fortaleza.ce.gov.br/riscos-climaticos/assets/docs/publications/V01_Publica%C3%A7%C3%A3o_Protocolo.pdf",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 3122981,
+      "sha256": "cfba2c8151f26500a386b4ecec5d9ff8c22da88fc6b24e2c80996152c7d8e138",
+      "licenca": "não confirmada"
+    },
+    {
+      "nome": "IBGE, publicação sobre deslocamentos no Censo 2022",
+      "url": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102210.pdf",
+      "consulta_data": "2026-12-29",
+      "tamanho_bytes": 2248871,
+      "sha256": "a3f75510c8cfe9a682ab046cdf119c213b663602a44a25c09a5ae325ed00cb60",
+      "licenca": "não confirmada"
+    },
+    {
+      "nome": "Diário do Nordeste, promessa de julho de 2025",
+      "url": "https://diariodonordeste.verdesmares.com.br/ceara/com-71-escolas-com-ar-condicionado-ate-1-de-agosto-fortaleza-chegara-a-30-da-rede-climatizada-1.3672975",
+      "consulta_data": "2026-12-29",
+      "licenca": "só citação"
+    },
+    {
+      "nome": "Diário do Nordeste, balanço de 2026",
+      "url": "https://diariodonordeste.verdesmares.com.br/ceara/rede-de-ensino-de-fortaleza-avanca-com-infraestrutura-e-cardapio-reformulado-1.3772549",
+      "consulta_data": "2026-12-29",
+      "licenca": "só citação"
+    }
+  ]
+}

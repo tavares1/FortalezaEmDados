@@ -1,0 +1,502 @@
+{
+  "1_ocorrencias": {
+    "copdc_2025_total": 1972,
+    "copdc_2025_alagamento": 259,
+    "copdc_2025_alagamento_fev": 190,
+    "copdc_2025_alagamento_fev_pct": 73.4,
+    "copdc_2025_risco_desabamento": 1301,
+    "copdc_2025_desabamento": 154,
+    "copdc_2025_desab_conj": 1455,
+    "copdc_2025_desab_conj_pct": 73.8,
+    "copdc_2025_desab_conj_mar": 264,
+    "copdc_2025_rdes_jun_dez": 518,
+    "copdc_2025_rdes_jun_dez_pct": 39.8,
+    "copdc_2025_inundacao_abr": 16,
+    "chuva_fev_2025_mm": 486.7,
+    "chuva_mar_2025_mm": 450.5,
+    "orc_anos_total": 10,
+    "orc_anos_completos": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2025
+    ],
+    "orc_anos_parciais": [
+      {
+        "ano": 2024,
+        "ultimo": "27/08",
+        "chamados": 1503
+      },
+      {
+        "ano": 2026,
+        "ultimo": "16/12",
+        "chamados": 1630
+      }
+    ],
+    "orc_2025_total": 1695,
+    "orc_2026_total": 1630,
+    "orc_tipologia_2025_2026": {
+      "Risco de Desabamento": {
+        "c2025": 1134,
+        "c2026": 1295
+      },
+      "Explosão e Incêndio": {
+        "c2025": 97,
+        "c2026": 131
+      },
+      "Desabamento": {
+        "c2025": 128,
+        "c2026": 87
+      },
+      "Alagamento": {
+        "c2025": 249,
+        "c2026": 53
+      },
+      "Solapamento": {
+        "c2025": 15,
+        "c2026": 30
+      },
+      "Inundação": {
+        "c2025": 36,
+        "c2026": 17
+      },
+      "Risco de Deslizamento": {
+        "c2025": 1,
+        "c2026": 5
+      },
+      "Risco de Explosão e Incêndio": {
+        "c2025": 0,
+        "c2026": 5
+      },
+      "Desmoronamento": {
+        "c2025": 0,
+        "c2026": 2
+      },
+      "Risco de Alagamento": {
+        "c2025": 4,
+        "c2026": 2
+      },
+      "Risco de Desmoronamento": {
+        "c2025": 0,
+        "c2026": 2
+      },
+      "Deslizamento": {
+        "c2025": 0,
+        "c2026": 1
+      },
+      "Risco de Solapamento": {
+        "c2025": 0,
+        "c2026": 1
+      },
+      "Risco de Inundação": {
+        "c2025": 2,
+        "c2026": 0
+      }
+    },
+    "orc_pico_8anos": {
+      "alagamento": {
+        "mes": "Fev",
+        "media": 45.4
+      },
+      "risco_desabamento": {
+        "mes": "Mar",
+        "media": 152.2
+      },
+      "desabamento": {
+        "mes": "Mar",
+        "media": 23.2
+      },
+      "inundacao": {
+        "mes": "Abr",
+        "media": 19.5
+      }
+    },
+    "orc_picos_por_ano": [
+      {
+        "ano": 2017,
+        "base_completa": 1,
+        "ultimo_registro": "30/12",
+        "chamados_alagamento": 147,
+        "mes_pico_alagamento": 3,
+        "chamados_no_pico_alagamento": 44,
+        "chamados_risco_desabamento": 658,
+        "mes_pico_risco_desabamento": 3,
+        "chamados_no_pico_risco_desabamento": 164,
+        "pico_alagamento_veio": "mesmo mes"
+      },
+      {
+        "ano": 2018,
+        "base_completa": 1,
+        "ultimo_registro": "30/12",
+        "chamados_alagamento": 114,
+        "mes_pico_alagamento": 3,
+        "chamados_no_pico_alagamento": 25,
+        "chamados_risco_desabamento": 671,
+        "mes_pico_risco_desabamento": 4,
+        "chamados_no_pico_risco_desabamento": 82,
+        "pico_alagamento_veio": "antes"
+      },
+      {
+        "ano": 2019,
+        "base_completa": 1,
+        "ultimo_registro": "31/12",
+        "chamados_alagamento": 308,
+        "mes_pico_alagamento": 2,
+        "chamados_no_pico_alagamento": 126,
+        "chamados_risco_desabamento": 2391,
+        "mes_pico_risco_desabamento": 10,
+        "chamados_no_pico_risco_desabamento": 568,
+        "pico_alagamento_veio": "antes"
+      },
+      {
+        "ano": 2020,
+        "base_completa": 1,
+        "ultimo_registro": "31/12",
+        "chamados_alagamento": 71,
+        "mes_pico_alagamento": 1,
+        "chamados_no_pico_alagamento": 30,
+        "chamados_risco_desabamento": 1522,
+        "mes_pico_risco_desabamento": 1,
+        "chamados_no_pico_risco_desabamento": 284,
+        "pico_alagamento_veio": "mesmo mes"
+      },
+      {
+        "ano": 2021,
+        "base_completa": 1,
+        "ultimo_registro": "30/12",
+        "chamados_alagamento": 62,
+        "mes_pico_alagamento": 5,
+        "chamados_no_pico_alagamento": 28,
+        "chamados_risco_desabamento": 1189,
+        "mes_pico_risco_desabamento": 5,
+        "chamados_no_pico_risco_desabamento": 140,
+        "pico_alagamento_veio": "mesmo mes"
+      },
+      {
+        "ano": 2022,
+        "base_completa": 1,
+        "ultimo_registro": "31/12",
+        "chamados_alagamento": 80,
+        "mes_pico_alagamento": 4,
+        "chamados_no_pico_alagamento": 43,
+        "chamados_risco_desabamento": 1145,
+        "mes_pico_risco_desabamento": 3,
+        "chamados_no_pico_risco_desabamento": 217,
+        "pico_alagamento_veio": "depois"
+      },
+      {
+        "ano": 2023,
+        "base_completa": 1,
+        "ultimo_registro": "31/12",
+        "chamados_alagamento": 51,
+        "mes_pico_alagamento": 3,
+        "chamados_no_pico_alagamento": 16,
+        "chamados_risco_desabamento": 892,
+        "mes_pico_risco_desabamento": 3,
+        "chamados_no_pico_risco_desabamento": 125,
+        "pico_alagamento_veio": "mesmo mes"
+      },
+      {
+        "ano": 2024,
+        "base_completa": 0,
+        "ultimo_registro": "27/08",
+        "chamados_alagamento": 170,
+        "mes_pico_alagamento": 2,
+        "chamados_no_pico_alagamento": 96,
+        "chamados_risco_desabamento": 1028,
+        "mes_pico_risco_desabamento": 2,
+        "chamados_no_pico_risco_desabamento": 270,
+        "pico_alagamento_veio": null
+      },
+      {
+        "ano": 2025,
+        "base_completa": 1,
+        "ultimo_registro": "30/12",
+        "chamados_alagamento": 250,
+        "mes_pico_alagamento": 2,
+        "chamados_no_pico_alagamento": 182,
+        "chamados_risco_desabamento": 1156,
+        "mes_pico_risco_desabamento": 3,
+        "chamados_no_pico_risco_desabamento": 219,
+        "pico_alagamento_veio": "antes"
+      },
+      {
+        "ano": 2026,
+        "base_completa": 0,
+        "ultimo_registro": "16/12",
+        "chamados_alagamento": 53,
+        "mes_pico_alagamento": 4,
+        "chamados_no_pico_alagamento": 20,
+        "chamados_risco_desabamento": 1295,
+        "mes_pico_risco_desabamento": 4,
+        "chamados_no_pico_risco_desabamento": 192,
+        "pico_alagamento_veio": null
+      }
+    ],
+    "orc_ordem_contagem": {
+      "antes": 3,
+      "mesmo mes": 4,
+      "depois": 1
+    },
+    "copdc_2025_desab_conj_jan": 138,
+    "copdc_2025_desab_conj_fev": 197,
+    "copdc_2025_alagamento_jan": 15
+  },
+  "2_limpezas": {
+    "portal_total": 75,
+    "portal_por_trh": {
+      "CANAL": 46,
+      "LAGOA": 26,
+      "RIO": 3
+    },
+    "portal_por_tipo": {
+      "MANUAL E MECANIZADO": 54,
+      "MECANIZADO": 18,
+      "MANUAL": 3
+    },
+    "portal_por_situacao": {
+      "CONCLUÍDA": 66,
+      "EM ANDAMENTO": 5,
+      "PARCIALMENTE": 3,
+      "CONCLUÍDA/PARCIALMENTE": 1
+    },
+    "portal_ultima_data_ini": "2025-11-28",
+    "portal_erro_data_fim_antes_ini": 1,
+    "portal_canais_total": 46,
+    "portal_canais_ini_antes_fev": 16,
+    "portal_canais_fim_antes_fev": 12,
+    "portal_canais_ini_fev_mai": 16,
+    "portal_canais_ini_pos_mai": 14,
+    "orc_2024_total": 89,
+    "orc_2025_total_ano": 269,
+    "orc_2025_ate_29dez": 268,
+    "orc_2026_ate_29dez": 135,
+    "orc_var_2026_vs_2025_pct": -49.6,
+    "orc_2025_execucao": {
+      "manual": 144,
+      "mecanizada": 13,
+      "hibrida": 112
+    },
+    "orc_2026_execucao": {
+      "manual": 60,
+      "mecanizada": 7,
+      "hibrida": 68
+    },
+    "orc_2025_cobertura": {
+      "pct": 75.3,
+      "atendidos": 177,
+      "total": 235
+    },
+    "orc_2026_cobertura": {
+      "pct": 53.2,
+      "atendidos": 125,
+      "total": 235
+    },
+    "orc_situacao_atual_29dez26": {
+      "em_dia": 117,
+      "em_andamento": 16,
+      "planejada": 1,
+      "prazo_vencido": 55,
+      "sem_conclusao": 45,
+      "sem_periodicidade": 1
+    },
+    "orc_out_dez_2025": 35,
+    "orc_out_dez_2026": 0,
+    "orc_por_ano": {
+      "2023": {
+        "ano": 2023,
+        "conclusoes": 0,
+        "conclusoes_jan": 0,
+        "conclusoes_fev_mai": 0,
+        "conclusoes_mai_set": 0,
+        "conclusoes_out_dez": 0,
+        "locais_com_conclusao": null,
+        "locais_cadastrados": null,
+        "pct_locais_com_conclusao": null,
+        "nota": "painel mostra zero em todos os meses; pode ser falta de registro"
+      },
+      "2024": {
+        "ano": 2024,
+        "conclusoes": 89,
+        "conclusoes_jan": 19,
+        "conclusoes_fev_mai": 34,
+        "conclusoes_mai_set": 32,
+        "conclusoes_out_dez": 13,
+        "locais_com_conclusao": 76.0,
+        "locais_cadastrados": 235.0,
+        "pct_locais_com_conclusao": 32.3,
+        "nota": "ano inteiro"
+      },
+      "2025": {
+        "ano": 2025,
+        "conclusoes": 269,
+        "conclusoes_jan": 49,
+        "conclusoes_fev_mai": 149,
+        "conclusoes_mai_set": 44,
+        "conclusoes_out_dez": 36,
+        "locais_com_conclusao": 177.0,
+        "locais_cadastrados": 235.0,
+        "pct_locais_com_conclusao": 75.3,
+        "nota": "ano inteiro"
+      },
+      "2026": {
+        "ano": 2026,
+        "conclusoes": 135,
+        "conclusoes_jan": 20,
+        "conclusoes_fev_mai": 65,
+        "conclusoes_mai_set": 63,
+        "conclusoes_out_dez": 0,
+        "locais_com_conclusao": 125.0,
+        "locais_cadastrados": 235.0,
+        "pct_locais_com_conclusao": 53.2,
+        "nota": "ate 29/12/2026"
+      }
+    },
+    "orc_alta_2025_vs_2024_pct": 202.2,
+    "orc_jan_2025": 49,
+    "orc_jan_fev_2025": 112
+  },
+  "3_chuva_extrema": {
+    "limites_tercis_1991_2020_mm": [
+      959.5,
+      1161.0
+    ],
+    "rede_variavel_1974_2026": {
+      "total_secas": 21,
+      "secas_com_100mm": 10,
+      "anos_secas_100mm": [
+        1979,
+        1981,
+        1988,
+        1997,
+        1998,
+        2005,
+        2012,
+        2014,
+        2018,
+        2021
+      ],
+      "secas_com_50mm": 20
+    },
+    "por_posto_constante": {
+      "PICI": {
+        "anos_validos": 37,
+        "periodo": "1990-2026",
+        "secas_validas": 12,
+        "secas_com_50mm": 10,
+        "secas_com_100mm": 2,
+        "media_dias50_secas": 2.08,
+        "media_dias50_todos": 4.46
+      },
+      "CASTELAO": {
+        "anos_validos": 37,
+        "periodo": "1988-2025",
+        "secas_validas": 14,
+        "secas_com_50mm": 12,
+        "secas_com_100mm": 5,
+        "media_dias50_secas": 2.43,
+        "media_dias50_todos": 4.49
+      },
+      "AGUA FRIA": {
+        "anos_validos": 28,
+        "periodo": "1999-2026",
+        "secas_validas": 7,
+        "secas_com_50mm": 7,
+        "secas_com_100mm": 4,
+        "media_dias50_secas": 2.0,
+        "media_dias50_todos": 5.14
+      },
+      "MESSEJANA": {
+        "anos_validos": 29,
+        "periodo": "1986-2025",
+        "secas_validas": 10,
+        "secas_com_50mm": 10,
+        "secas_com_100mm": 3,
+        "media_dias50_secas": 2.5,
+        "media_dias50_todos": 3.76
+      }
+    },
+    "painel_3postos_constante": {
+      "postos": [
+        "PICI",
+        "CASTELAO",
+        "AGUA FRIA"
+      ],
+      "anos_validos": 26,
+      "periodo": "1999-2025",
+      "secas_validas": 7,
+      "secas_com_50mm_algum": 7,
+      "secas_com_100mm_algum": 5,
+      "media_dias50_por_posto_secas": 2.14,
+      "media_dias50_por_posto_todos": 4.9,
+      "nao_secas_validas": 19,
+      "nao_secas_com_100mm_algum": 15,
+      "secas_sem_100mm": [
+        2010,
+        2013
+      ]
+    }
+  },
+  "4_bueiros": {
+    "setores_total": 4295,
+    "moradores_entorno_setores": 2421600,
+    "sem_bueiro_setores": 1630461,
+    "pct_sem_bueiro_setores": 67.33,
+    "sidra_6591_conferencia": {
+      "Total": 2421758,
+      "Existência de bueiro / boca de lobo - Existe": 788886,
+      "Existência de bueiro / boca de lobo - Não existe": 1630570,
+      "Existência de bueiro / boca de lobo - Não declarado": 2302
+    },
+    "dif_setores_vs_sidra_sem_bueiro": -109,
+    "favela_pct_sem_bueiro": 71.56,
+    "favela_moradores": 577172,
+    "favela_sem_bueiro": 413010,
+    "fora_favela_pct_sem_bueiro": 66.01,
+    "q1_pct_sem_bueiro": 70.47,
+    "q5_pct_sem_bueiro": 54.38,
+    "pct_por_quinto": {
+      "Q1_menor_renda": 70.47,
+      "Q2": 68.87,
+      "Q3": 72.88,
+      "Q4": 70.08,
+      "Q5_maior_renda": 54.38
+    },
+    "setores_com_x_na_fonte": 25
+  },
+  "5_erro_009": {
+    "pirambu_sem_descricao": 6,
+    "observatorio_alagamento_localizados": 1292,
+    "observatorio_alagamento_total": 1306,
+    "sefin_amostra_feicoes": 5,
+    "lagamar_features": 2,
+    "lagamar_ano": 2019,
+    "pirambu_features": 13,
+    "pirambu_ano": 2019,
+    "sefin_alagados_tag_hidrografia": true,
+    "sefin_alagados_sample_classes": [
+      "ALAGADO"
+    ]
+  },
+  "6_esgoto_sinisa": {
+    "fortaleza": {
+      "economias_factiveis": 99885.0,
+      "economias_factiveis_com_tratamento": 99885.0,
+      "economias_rede_disponivel_total": 853893.0,
+      "pct_factiveis_sobre_disponivel": 11.7,
+      "pct_factiveis_sobre_ativas_mais_factiveis": 12.35,
+      "conexoes_factiveis": 82093.0
+    },
+    "capitais_total": 27,
+    "capitais_com_factiveis_preenchido_gt0": 14,
+    "capitais_factiveis_zero": 1,
+    "capitais_factiveis_vazio": 12,
+    "fortaleza_rank_abs_entre_preenchidas": 2,
+    "fortaleza_rank_pct_entre_preenchidas": 4,
+    "gte0014_sem_correspondencia_snis": true
+  }
+}

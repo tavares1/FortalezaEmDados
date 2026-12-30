@@ -1,0 +1,11 @@
+servico,fonte,unidades,vagas_ou_capacidade,unidade_cap,horario_resumo,acessibilidade_ou_infra
+Centro POP,Censo SUAS 2025,2,10,banheiros com chuveiro,"5 dias/sem., 8h/dia (1 unid. faz abordagem noturna)","1/2 ABNT completa; bebedouro: 2/2 têm, 1/2 abre aos usuários"
+Acolhimento Adultos e Famílias (total),Censo SUAS 2025,8,525,vagas,399 acolhidos na coleta (1 unid. acima da capacidade),7/8 bebedouro; 7/8 ventilador; 5/8 ar-condicionado
+Abrigos/Casa de Passagem PSR 24h,SDHDS CKAN fev/2024,3,150,vagas/dia,24 horas,Acesso via Central de Vagas (seg-sex 8h-17h no cadastro 2024)
+Refeitório Social,SDHDS CKAN fev/2024,1,,demanda espontânea,"Diariamente no cadastro de 2024, com sopa até 17h30; seg-sex no aviso de 1º de maio de 2025",As fontes divergem
+Centro de Convivência PSR,SDHDS CKAN fev/2024,1,120,vagas/dia,Seg-sex 8h-19h; sáb e dom 8h-12h,Fecha ao meio-dia no fim de semana
+Espaços Higiene Cidadã,Aviso PMF de Carnaval de 2026; vagas: SDHDS fev/2024,2,400,"vagas/dia (total de 3 unidades, em 2024)","Todos os dias, 8h-17h, no Carnaval de 2026; seg-sex em 2 das 3 unidades no cadastro de 2024","Banho, kits, almoço às 11h e sopa às 16h; o aviso de Natal de 2026 não cita o serviço"
+Pousadas Sociais,Avisos PMF de Carnaval e Natal de 2026; vagas: página SDHDS sem data,2,240,pernoites,"Todos os dias, 20h-7h","Só adultos, por ordem de chegada"
+Estação do Cuidado (Estado),"O POVO, 02/10/2024; páginas do Estado bloqueadas (HTTP 403) em 30/12/2026",1,100,atendimentos/dia,Seg-sex 8h-17h; sáb 8h-12h; dom só banho,"Horário da imprensa em 2024, sem confirmação oficial"
+Acolhimento Idosos (ILPIs),Censo SUAS 2025,6,337,vagas,303 acolhidos na coleta,Alta complexidade
+Acolhimento Adultos com Deficiência,Censo SUAS 2025,2,32,vagas,31 acolhidos na coleta,Alta complexidade

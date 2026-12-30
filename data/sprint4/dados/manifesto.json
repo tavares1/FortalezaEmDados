@@ -1,0 +1,1589 @@
+{
+ "frente": "dados",
+ "modelos": {
+  "construiu": "claude-opus-5-6",
+  "auditou": "claude-opus-5-6, em outra sessão (reports/auditoria/AUDIT_S4_dados.md)",
+  "corrigiu": "claude-opus-5-6, a mesma sessão que construiu",
+  "refez_os_avisos": "claude-opus-5-6, em outra sessão, em 30/12/2026",
+  "auditou_rodada_2": "Gemini (reports/auditoria/AUDIT_S4_dados_R2.md)"
+ },
+ "avisos_de_postos": [
+  {
+   "consulta": "2026-12-30",
+   "sabado": "02-14",
+   "grupo": "fim_de_semana_14_15_fev",
+   "quando": "14 e 15/2/2026",
+   "observacao": "Carnaval; só vacina e farmácia",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-anuncia-funcionamento-dos-orgaos-publicos-durante-o-carnaval-2026",
+   "lista": null,
+   "postos": [
+    "MATTOS DOURADO",
+    "PIO XII"
+   ],
+   "n": 2,
+   "estado": "caso_a_parte",
+   "servico": "só vacina e farmácia"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "02-21",
+   "grupo": "fim_de_semana_21_22_fev",
+   "quando": "21 e 22/2/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-abre-oito-postos-de-saude-neste-fim-de-semana-para-atendimento-de-doencas-respiratorias-2",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/aberturadepostos21fev22fev.jpeg",
+   "postos": [
+    "FRANCISCO DOMINGOS DA SILVA",
+    "FATIMA MARIA QUEZADO",
+    "SOBREIRA DE AMORIM",
+    "TURBAY BARREIRA",
+    "ARGEU HERBSTER",
+    "RITA MARIA LEMOS COELHO",
+    "MATTOS DOURADO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "02-28",
+   "grupo": "fim_de_semana_28_01_fev",
+   "quando": "28/2 e 1/3/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-abre-13-postos-de-saude-neste-fim-de-semana-para-reforcar-atendimento-a-sindromes-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/uapsfimdesemana28020103.png",
+   "postos": [
+    "FRANCISCO DOMINGOS DA SILVA",
+    "FATIMA MARIA QUEZADO",
+    "LIDUINA MARIA",
+    "SOBREIRA DE AMORIM",
+    "WALDEMAR ALCANTARA",
+    "TURBAY BARREIRA",
+    "ROBERTO BRUNO",
+    "ARGEU HERBSTER",
+    "RITA MARIA LEMOS COELHO",
+    "MACIEL DE BRITO",
+    "MATTOS DOURADO",
+    "PEDRO SAMPAIO",
+    "MARCIA MARIA MESQUITA VELOSO"
+   ],
+   "n": 13,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "03-07",
+   "grupo": "fim_de_semana_07_08_mar",
+   "quando": "7 e 8/3/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-abre-13-postos-de-saude-neste-fim-de-semana-07-e-08-3-para-reforcar-atendimento-a-doencas-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/POSTODESAUDEABERTO07E080326.jpeg",
+   "postos": [
+    "FRANCISCO DOMINGOS DA SILVA",
+    "FATIMA MARIA QUEZADO",
+    "SOBREIRA DE AMORIM",
+    "WALDEMAR ALCANTARA",
+    "TURBAY BARREIRA",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "RITA MARIA LEMOS COELHO",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "MATTOS DOURADO",
+    "PEDRO SAMPAIO",
+    "MARCIA MARIA MESQUITA VELOSO"
+   ],
+   "n": 13,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "03-14",
+   "grupo": "fim_de_semana_14_15_mar",
+   "quando": "14 e 15/3/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-abre-13-postos-de-saude-neste-fim-de-semana-14-e-15-3-para-ampliar-atendimentos",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPSFIMDESEMNA140326.pdf",
+   "postos": [
+    "FRANCISCO DOMINGOS DA SILVA",
+    "FATIMA MARIA QUEZADO",
+    "SOBREIRA DE AMORIM",
+    "WALDEMAR ALCANTARA",
+    "FRANCISCO MONTEIRO",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "GUARANY MONTALVERNE",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "JOSAFA GOMES",
+    "PEDRO SAMPAIO",
+    "ALBERTO TROMBINI"
+   ],
+   "n": 13,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "03-21",
+   "grupo": "fim_de_semana_21_22_mar",
+   "quando": "21 e 22/3/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-amplia-funcionamento-de-postos-de-saude-no-feriado-de-sao-jose-e-no-fim-de-semana-19-21-e-22-3",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/Postossazonalidade210326e220326.jpeg",
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "FATIMA MARIA QUEZADO",
+    "SOBREIRA DE AMORIM",
+    "ELIEZER STUDART",
+    "DOM JOSE BEZERRA",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "GUARANY MONTALVERNE",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "JOSAFA GOMES",
+    "PEDRO SAMPAIO",
+    "ALBERTO TROMBINI"
+   ],
+   "n": 13,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "04-04",
+   "grupo": "fim_de_semana_04_05_abr",
+   "quando": "4 e 5/4/2026",
+   "observacao": "Páscoa",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-informa-o-funcionamento-dos-servicos-municipais-durante-o-ponto-facultativo-da-quinta-feira-e-o-feriado-da-sexta-feira-santa-2-e-3-4",
+   "lista": "https://www.fortaleza.ce.gov.br/images/0710/1_4_SMS.jpeg",
+   "postos": [
+    "AIRTON MONTE",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "04-11",
+   "grupo": "fim_de_semana_11_12_abr",
+   "quando": "11 e 12/4/2026",
+   "observacao": "véspera de feriado",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-postos-de-saude-abertos-no-fim-de-semana-e-feriado-de-13-de-abril",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/SAZONALIDADE_11A1304.pdf",
+   "postos": [
+    "AIRTON MONTE",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "04-18",
+   "grupo": "fim_de_semana_18_19_abr",
+   "quando": "18 e 19/4/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-abre-oito-postos-de-saude-para-atendimento-de-sindrome-gripal-neste-fim-de-semana-18-e-19-4",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS18192104.pdf",
+   "postos": [
+    "AIRTON MONTE",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "04-25",
+   "grupo": "fim_de_semana_25_26_abr",
+   "quando": "25 e 26/4/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-amplia-pontos-de-vacinacao-e-atendimento-para-sindromes-respiratorias-neste-fim-de-semana-25-e-26-4",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS25e2604.pdf",
+   "postos": [
+    "AIRTON MONTE",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "05-02",
+   "grupo": "fim_de_semana_02_03_mai",
+   "quando": "2 e 3/5/2026",
+   "observacao": "feriado; aviso sem os nomes",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-pontos-de-vacinacao-e-atendimento-para-sindromes-respiratorias-neste-fim-de-semana-e-feriado-01-e-03-05",
+   "lista": null,
+   "postos": null,
+   "n": 8,
+   "estado": "conta_sem_nomes",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "05-09",
+   "grupo": "fim_de_semana_09_10_mai",
+   "quando": "9 e 10/5/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-oferta-vacinacao-e-atendimento-para-sindromes-respiratorias-neste-fim-de-semana-9-e-10-05",
+   "lista": null,
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "05-16",
+   "grupo": "fim_de_semana_16_17_mai",
+   "quando": "16 e 17/5/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-abre-oito-postos-de-saude-para-atendimento-de-sindromes-respiratorias-neste-fim-de-semana-16-e-17-5",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/Saude/UAPS-16e17.05.png",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "05-23",
+   "grupo": "fim_de_semana_23_24_mai",
+   "quando": "23 e 24/5/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-oferta-vacinacao-e-atendimento-para-sindromes-respiratorias-neste-fim-de-semana-23-e-24-05",
+   "lista": null,
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "ACRISIO EUFRASINO",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "05-30",
+   "grupo": "fim_de_semana_30_31_mai",
+   "quando": "30 e 31/5/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-pontos-de-vacinacao-e-atendimento-para-sindromes-respiratorias-neste-fim-de-semana-30-e-31-05",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS_30_e_31_05.pdf",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "JOSAFA GOMES",
+    "OSMAR VIANA"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "06-06",
+   "grupo": "fim_de_semana_06_07_jun",
+   "quando": "6 e 7/6/2026",
+   "observacao": "Corpus Christi",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-divulga-funcionamento-dos-orgaos-e-servicos-publicos-para-o-feriado-de-corpus-christi-4-6",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/Postosabertos04a06_06.pdf",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "JOSAFA GOMES",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "06-13",
+   "grupo": "fim_de_semana_13_14_jun",
+   "quando": "13 e 14/6/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-oito-postos-de-saude-abertos-neste-fim-de-semana-para-vacinacao-e-atendimento-de-sindromes-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS13e14.pdf",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "JOSAFA GOMES",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "06-20",
+   "grupo": "fim_de_semana_20_21_jun",
+   "quando": "20 e 21/6/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-oito-postos-de-saude-abertos-neste-fim-de-semana-para-vacinacao-e-atendimento-de-sindromes-respiratorias-2",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS202106.pdf",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "JOSAFA GOMES",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "06-27",
+   "grupo": "fim_de_semana_27_28_jun",
+   "quando": "27 e 28/6/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-mantem-oito-postos-de-saude-abertos-neste-fim-de-semana-para-vacinacao-e-atendimento-de-sindromes-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS27e2806.pdf",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "MACIEL DE BRITO",
+    "JOSAFA GOMES",
+    "OSMAR VIANA"
+   ],
+   "n": 8,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "07-04",
+   "grupo": "fim_de_semana_04_05_jul",
+   "quando": "4 e 5/7/2026",
+   "observacao": "domingo até as 15h",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-mantem-seis-postos-de-saude-abertos-neste-fim-de-semana-para-vacinacao-entrega-de-medicamentos-e-atendimento-de-sindromes-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS04e0507.pdf",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "07-11",
+   "grupo": "fim_de_semana_11_12_jul",
+   "quando": "11 e 12/7/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-seis-postos-de-saude-abertos-neste-fim-de-semana-para-vacinacao-e-atendimento-de-sindromes-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS11e1207.pdf",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "07-18",
+   "grupo": "fim_de_semana_18_19_jul",
+   "quando": "18 e 19/7/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-seis-postos-de-saude-abertos-no-fim-de-semana-para-vacinacao-e-atendimento-de-sindromes-respiratorias",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS18e1907.pdf",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "07-25",
+   "grupo": "fim_de_semana_25_26_jul",
+   "quando": "25 e 26/7/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-mantem-seis-postos-de-saude-abertos-neste-fim-de-semana-para-vacinacao-e-atendimento-de-sindromes-respiratorias-2",
+   "lista": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS25e2607.pdf",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "08-01",
+   "grupo": "fim_de_semana_01_02_ago",
+   "quando": "1 e 2/8/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-tera-seis-postos-de-saude-abertos-neste-sabado-e-domingo-1-e-2-08-para-atendimento-a-populacao",
+   "lista": "https://www.fortaleza.ce.gov.br/images/WhatsApp_Image_2026-07-31_at_15.18.08.jpeg",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "08-08",
+   "grupo": "fim_de_semana_08_09_ago",
+   "quando": "8 e 9/8/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-garante-atendimento-em-seis-postos-de-saude-neste-fim-de-semana",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/1/07-08-2026-SMS-0000.jpeg",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "08-15",
+   "grupo": "fim_de_semana_15_16_ago",
+   "quando": "15 e 16/8/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-garante-atendimento-em-seis-postos-de-saude-neste-fim-de-semana-2",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/2/15-e-16-SMS-postos-fim-de-semana.png",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "08-22",
+   "grupo": "fim_de_semana_22_23_ago",
+   "quando": "22 e 23/8/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-mantem-seis-postos-de-saude-abertos-neste-fim-de-semana",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/2/20-08-2026-SMS-003.png",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "OSMAR VIANA"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento, sem detalhe"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "08-29",
+   "grupo": "fim_de_semana_29_30_ago",
+   "quando": "29 e 30/8/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-mantem-nove-postos-de-saude-abertos-neste-fim-de-semana",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/4/27-08-2026-SMS-002.jpeg",
+   "postos": [
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "FRANCISCO MONTEIRO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "PEDRO SAMPAIO",
+    "OSMAR VIANA",
+    "SERGIO GOMES DE MATOS"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento, sem detalhe"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "09-05",
+   "grupo": "fim_de_semana_05_06_set",
+   "quando": "5 e 6/9/2026",
+   "observacao": "véspera de feriado",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-informa-funcionamento-dos-servicos-publicos-no-feriado-de-7-de-setembro",
+   "lista": "https://www.fortaleza.ce.gov.br/images/0119/03_09_2026_Postos_abertos.jpeg",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "JOSAFA GOMES"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "09-12",
+   "grupo": "fim_de_semana_12_13_set",
+   "quando": "12 e 13/9/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-mantem-nove-postos-de-saude-abertos-no-fim-de-semana-de-12-e-13-de-setembro",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Setembro/1/10-09-2026-postosfimdesemana.png",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "LIDUINA MARIA",
+    "ELIEZER STUDART",
+    "FABIO MARTINS DE LIMA",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "09-19",
+   "grupo": "fim_de_semana_19_20_set",
+   "quando": "19 e 20/9/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/saude-fortaleza-mantem-nove-postos-de-saude-abertos-neste-fim-de-semana",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Setembro/3/17-09-2026-SMS-000.jpeg",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "DOM JOSE BEZERRA",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "09-26",
+   "grupo": "fim_de_semana_26_27_set",
+   "quando": "26 e 27/9/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-realiza-maior-mutirao-de-saude-da-historia-neste-sabado-26-09-mais-de-10-mil-procedimentos-estao-agendados",
+   "lista": null,
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento, sem detalhe"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "10-03",
+   "grupo": "fim_de_semana_03_04_out",
+   "quando": "3 e 4/10/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-mantem-nove-postos-de-saude-abertos-neste-fim-de-semana-03-e-04-10",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/02-10-2026-Posto.jpeg",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "ALBERTO TROMBINI",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "10-10",
+   "grupo": "fim_de_semana_10_11_out",
+   "quando": "10 e 11/10/2026",
+   "observacao": "véspera de feriado",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-informa-funcionamento-dos-servicos-publicos-no-feriado-de-nossa-senhora-aparecida-no-dia-12-de-outubro",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/08-10-2026-SMS-postos.jpeg",
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "SERGIO GOMES DE MATOS"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "10-17",
+   "grupo": "fim_de_semana_17_18_out",
+   "quando": "17 e 18/10/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-realiza-dia-d-da-saude-da-mulher-com-mais-de-6-mil-procedimentos-na-rede-municipal-de-saude",
+   "lista": null,
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento, sem detalhe"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "10-24",
+   "grupo": "fim_de_semana_24_25_out",
+   "quando": "24 e 25/10/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-mantem-nove-postos-de-saude-abertos-no-fim-de-semana-de-24-e-25-de-outubro",
+   "lista": null,
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "ALBERTO TROMBINI"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento, sem detalhe"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "10-31",
+   "grupo": "fim_de_semana_31_01_out",
+   "quando": "31/10 e 1/11/2026",
+   "observacao": "véspera de feriado",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-informa-funcionamento-dos-servicos-publicos-durante-ponto-facultativo-do-dia-do-servidor-30-10-e-feriado-de-finados-2-11",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/3/30 a 02 Postos fim de semana.png",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "11-07",
+   "grupo": "fim_de_semana_07_08_nov",
+   "quando": "7 e 8/11/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/unidades-de-saude-municipais-funcionam-no-sabado-e-domingo-7-e-8-11-com-vacinacao-entrega-de-medicamentos-e-outros-servicos",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/1/06-11-2026-SMS-Postos.jpeg",
+   "postos": [
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "11-14",
+   "grupo": "fim_de_semana_14_15_nov",
+   "quando": "14 e 15/11/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-no-sabado-e-domingo-14-e-15-11-com-vacinacao-entrega-de-medicamentos-e-outros-servicos",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/3/13-11-2026-Postos.png",
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "FRANCISCO MONTEIRO",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "OSMAR VIANA",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "11-21",
+   "grupo": "fim_de_semana_21_22_nov",
+   "quando": "21 e 22/11/2026",
+   "observacao": "feriado na sexta",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-informa-funcionamento-dos-servicos-publicos-no-feriado-de-20-de-novembro-dia-da-consciencia-negra",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/4/19-11-2026-Postos.png",
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "ALBERTO TROMBINI",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "11-28",
+   "grupo": "fim_de_semana_28_29_nov",
+   "quando": "28 e 29/11/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/saude-fortaleza-abre-nove-postos-de-saude-no-fim-de-semana-de-28-e-29-de-novembro",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/5/28--29-11_postosfimdesemana.png",
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "MIGUEL SCHETTINI",
+    "FATIMA MARIA QUEZADO",
+    "FABIO MARTINS DE LIMA",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "ALBERTO TROMBINI",
+    "JOSAFA GOMES"
+   ],
+   "n": 9,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "12-05",
+   "grupo": "fim_de_semana_05_06_dez",
+   "quando": "5 e 6/12/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-5-e-6-12-com-multivacinacao-entrega-de-medicamentos-e-testagem-para-mpox",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Dezembro/04-12-2026-Postos.jpeg",
+   "postos": [
+    "AIRTON MONTE",
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "ALBERTO TROMBINI",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 11,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "12-12",
+   "grupo": "fim_de_semana_12_13_dez",
+   "quando": "12 e 13/12/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-12-e-13-12-com-testagem-para-mpox-vacinacao-e-entrega-de-medicamentos",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Dezembro/1/11-12-2026-Postos.jpeg",
+   "postos": [
+    "AIRTON MONTE",
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "CESAR CALS FILHO",
+    "RAIMUNDO PONTES",
+    "MACIEL DE BRITO",
+    "REGIS JUCA",
+    "ALBERTO TROMBINI",
+    "PEDRO SAMPAIO"
+   ],
+   "n": 11,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "12-19",
+   "grupo": "fim_de_semana_19_20_dez",
+   "quando": "19 e 20/12/2026",
+   "observacao": "",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/postos-de-saude-funcionam-neste-sabado-e-domingo-19-e-20-12-com-testagem-para-mpox-vacinacao-e-entrega-de-medicamentos",
+   "lista": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Dezembro/2/19e20.12_postosfimdesemana.jpg.jpeg",
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "MIGUEL SCHETTINI",
+    "FERNANDO FACANHA",
+    "FATIMA MARIA QUEZADO",
+    "ELIEZER STUDART",
+    "FRANCISCO MONTEIRO",
+    "ARGEU HERBSTER",
+    "RITA MARIA LEMOS COELHO",
+    "PARQUE SAO JOSE",
+    "OSMAR VIANA",
+    "JOSAFA GOMES"
+   ],
+   "n": 11,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  },
+  {
+   "consulta": "2026-12-30",
+   "sabado": "12-26",
+   "grupo": "fim_de_semana_26_27_dez",
+   "quando": "26 e 27/12/2026",
+   "observacao": "Natal",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/saude-de-fortaleza-mantem-servicos-de-urgencia-e-atendimento-em-postos-durante-o-natal",
+   "lista": null,
+   "postos": [
+    "ANTONIO TEIXEIRA DE SOUZA",
+    "LIDUINA MARIA",
+    "ELIEZER STUDART",
+    "RAIMUNDO PONTES",
+    "ARGEU HERBSTER",
+    "ALBERTO TROMBINI"
+   ],
+   "n": 6,
+   "estado": "conta",
+   "servico": "atendimento clínico"
+  }
+ ],
+ "sabados_diferentes": [
+  {
+   "sabado": "01-10",
+   "postos": 6,
+   "servico": "só farmácia",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/farmacias-polo-ampliam-atendimento-em-fortaleza-neste-sabado-10"
+  },
+  {
+   "sabado": "02-28",
+   "postos": 67,
+   "servico": "mutirão de saúde bucal, com hora marcada",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-inicia-implantacao-de-laserterapia-odontologica-durante-o-ii-mutirao-de-saude-bucal-neste-sabado-28-2"
+  },
+  {
+   "sabado": "03-28",
+   "postos": 134,
+   "servico": "Dia D, só vacina",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-abre-135-pontos-de-vacinacao-no-dia-d-nacional-contra-a-gripe-neste-sabado-28-03"
+  },
+  {
+   "sabado": "08-22",
+   "postos": 84,
+   "servico": "mutirão de saúde bucal, com hora marcada; vacina nos 134",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-tera-mutirao-de-saude-bucal-e-dia-d-de-vacinacao-humana-e-animal-neste-sabado-22-8"
+  },
+  {
+   "sabado": "09-26",
+   "postos": 131,
+   "servico": "mutirão com hora marcada, mais vacina, remédios e cadastro",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-de-fortaleza-realiza-maior-mutirao-de-saude-da-historia-neste-sabado-26-09-mais-de-10-mil-procedimentos-estao-agendados"
+  },
+  {
+   "sabado": "10-17",
+   "postos": 74,
+   "servico": "Dia D da Saúde da Mulher com hora marcada, mais remédios e cadastro",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/fortaleza-realiza-dia-d-da-saude-da-mulher-com-mais-de-6-mil-procedimentos-na-rede-municipal-de-saude"
+  },
+  {
+   "sabado": "11-28",
+   "postos": 68,
+   "servico": "mutirão da saúde do homem, com hora marcada",
+   "fonte": "https://www.fortaleza.ce.gov.br/noticias/prefeitura-realiza-mutirao-de-servicos-com-foco-na-saude-do-homem-neste-sabado-28-11"
+  }
+ ],
+ "listas_de_postos": {
+  "01-10_farmacias": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/aberturafarmaciaolo1001.pdf",
+   "arquivo": "01-10_farmacias.pdf",
+   "bytes": 133205,
+   "sha256": "84cd82d82eb813d67c837582154bda2abe36025e8c8728bf4e03e273e9851948",
+   "coletado_em_utc": "2026-12-30T07:54:57+00:00"
+  },
+  "02-21": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/aberturadepostos21fev22fev.jpeg",
+   "arquivo": "02-21.jpeg",
+   "bytes": 312118,
+   "sha256": "96a9adc19994f040747deb2d2fc66835f769f2d667121e1fd0b5da24fc14ba61",
+   "coletado_em_utc": "2026-12-30T07:55:00+00:00"
+  },
+  "02-28": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/uapsfimdesemana28020103.png",
+   "arquivo": "02-28.png",
+   "bytes": 177001,
+   "sha256": "53ea4680ffd49dc8754b032b22f05b8e94a93d53fc77571ce3a9fa2e6a2c7649",
+   "coletado_em_utc": "2026-12-30T07:55:02+00:00"
+  },
+  "02-28_bucal": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/LOCAIS2DIAB.pdf",
+   "arquivo": "02-28_bucal.pdf",
+   "bytes": 264781,
+   "sha256": "b09b4c649961a22d60a885316341114559d589fcbdd6cdbb26f3fba00215d637",
+   "coletado_em_utc": "2026-12-30T07:55:04+00:00"
+  },
+  "03-07": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/POSTODESAUDEABERTO07E080326.jpeg",
+   "arquivo": "03-07.jpeg",
+   "bytes": 365137,
+   "sha256": "0c815a3c507f6a60bd4827d89190e8d313e53d20d1d70319815e259ff420a886",
+   "coletado_em_utc": "2026-12-30T07:55:07+00:00"
+  },
+  "03-14": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPSFIMDESEMNA140326.pdf",
+   "arquivo": "03-14.pdf",
+   "bytes": 115971,
+   "sha256": "0ddca5e3190311588d235dea5515a6dd71514b98a26a2a532af8c84a6232a9e7",
+   "coletado_em_utc": "2026-12-30T07:55:09+00:00"
+  },
+  "03-21": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/Postossazonalidade210326e220326.jpeg",
+   "arquivo": "03-21.jpeg",
+   "bytes": 385057,
+   "sha256": "5ee86544b09c8ad93d1f8ca768a01b660d63096df14e6d8bb3c49d7b9782ca14",
+   "coletado_em_utc": "2026-12-30T07:55:11+00:00"
+  },
+  "04-11": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/SAZONALIDADE_11A1304.pdf",
+   "arquivo": "04-11.pdf",
+   "bytes": 108908,
+   "sha256": "3da3a5f735b8c198bec41f0af00ded74c8a8c1c5d17a80327aa078d409fe4654",
+   "coletado_em_utc": "2026-12-30T07:55:14+00:00"
+  },
+  "04-18": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS18192104.pdf",
+   "arquivo": "04-18.pdf",
+   "bytes": 109235,
+   "sha256": "4dc28a1ba35c262d995f6e4cfd1ebd1bdbe9ea7f8a816918b9e3a71b142b0388",
+   "coletado_em_utc": "2026-12-30T07:55:16+00:00"
+  },
+  "04-25": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS25e2604.pdf",
+   "arquivo": "04-25.pdf",
+   "bytes": 109879,
+   "sha256": "a2db1764a59062dbc2a95258770673f679e9f64569100e7864058ed30d61ff68",
+   "coletado_em_utc": "2026-12-30T07:55:18+00:00"
+  },
+  "05-16": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/Saude/UAPS-16e17.05.png",
+   "arquivo": "05-16.png",
+   "bytes": 390791,
+   "sha256": "968db53966327dc958e407e706b40d7ce9af2813e522ec4287bf64104dd78f8d",
+   "coletado_em_utc": "2026-12-30T07:55:20+00:00"
+  },
+  "05-30": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS_30_e_31_05.pdf",
+   "arquivo": "05-30.pdf",
+   "bytes": 107981,
+   "sha256": "8948572ca19d89b9f098c95bb8400d93f643e6055a58eea22191b6f3b1067658",
+   "coletado_em_utc": "2026-12-30T07:55:22+00:00"
+  },
+  "06-13": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS13e14.pdf",
+   "arquivo": "06-13.pdf",
+   "bytes": 109111,
+   "sha256": "6422919ff44c12999934e331549d6c68555b4b8a9b40d5dcde5c5560cb5ae677",
+   "coletado_em_utc": "2026-12-30T07:55:24+00:00"
+  },
+  "06-20": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/UAPS202106.pdf",
+   "arquivo": "06-20.pdf",
+   "bytes": 108933,
+   "sha256": "b35857745d4fc4be26c1efb59b640908143e765b324d1e4b140ad493656a1736",
+   "coletado_em_utc": "2026-12-30T07:55:27+00:00"
+  },
+  "06-27": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS27e2806.pdf",
+   "arquivo": "06-27.pdf",
+   "bytes": 109090,
+   "sha256": "03d980544f1342e3a9bb456815da02ee602e50e8349f979493f2e0aaeb9680d9",
+   "coletado_em_utc": "2026-12-30T07:55:29+00:00"
+  },
+  "07-04": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS04e0507.pdf",
+   "arquivo": "07-04.pdf",
+   "bytes": 110742,
+   "sha256": "fb01149183d528dce0766e007f5146b2d6bb8d27f0a764af301a387fbee37595",
+   "coletado_em_utc": "2026-12-30T07:55:31+00:00"
+  },
+  "07-11": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS11e1207.pdf",
+   "arquivo": "07-11.pdf",
+   "bytes": 108864,
+   "sha256": "6960c456c895131aec388ccaaf3faf00a9c94e62f7762f076ee3e335eac79993",
+   "coletado_em_utc": "2026-12-30T07:55:33+00:00"
+  },
+  "07-18": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS18e1907.pdf",
+   "arquivo": "07-18.pdf",
+   "bytes": 109111,
+   "sha256": "65fbc69c36affa5f7222ae1fa0157aa9f99036fe3d93627c068e54a197918caa",
+   "coletado_em_utc": "2026-12-30T07:55:35+00:00"
+  },
+  "07-25": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/a4UAPS25e2607.pdf",
+   "arquivo": "07-25.pdf",
+   "bytes": 109155,
+   "sha256": "f18832d761ecba760a58d651a9fbbc970bc420ca0706e82eaff0b3050e12d6a4",
+   "coletado_em_utc": "2026-12-30T07:55:37+00:00"
+  },
+  "08-01": {
+   "url": "https://www.fortaleza.ce.gov.br/images/WhatsApp_Image_2026-07-31_at_15.18.08.jpeg",
+   "arquivo": "08-01.jpeg",
+   "bytes": 269619,
+   "sha256": "bf1f4bd97add0f5ff549e560f1ee4965b724a057c8ea925922cf76cd8d8f5ae6",
+   "coletado_em_utc": "2026-12-30T07:55:39+00:00"
+  },
+  "08-08": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/1/07-08-2026-SMS-0000.jpeg",
+   "arquivo": "08-08.jpeg",
+   "bytes": 267460,
+   "sha256": "a944ee462628d17a22904275de78ff582fe092e0ab6d460f7d3951dff3b74d72",
+   "coletado_em_utc": "2026-12-30T07:55:41+00:00"
+  },
+  "08-15": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/2/15-e-16-SMS-postos-fim-de-semana.png",
+   "arquivo": "08-15.png",
+   "bytes": 238915,
+   "sha256": "d3b88ce3984b294d531640d6ef1611069724c086401f508a9f46f4816953ba21",
+   "coletado_em_utc": "2026-12-30T07:55:43+00:00"
+  },
+  "08-22": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/2/20-08-2026-SMS-003.png",
+   "arquivo": "08-22.png",
+   "bytes": 200542,
+   "sha256": "ef42bab27d967026bec1fb561e82e3c0bc4b79529529ba75ee6129541c76de71",
+   "coletado_em_utc": "2026-12-30T07:55:45+00:00"
+  },
+  "08-22_bucal": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/mutiraosaudebucal2208.pdf",
+   "arquivo": "08-22_bucal.pdf",
+   "bytes": 185607,
+   "sha256": "10c78e59af115f473293462be11a2e1256c36bbe4ce32fdb9d440bcf32250371",
+   "coletado_em_utc": "2026-12-30T07:55:48+00:00"
+  },
+  "08-29": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Agosto/4/27-08-2026-SMS-002.jpeg",
+   "arquivo": "08-29.jpeg",
+   "bytes": 126744,
+   "sha256": "c89a9dbeb0a82b5d81fa57578a43250dad0655c3d7e1142b61ddcf6f0bbbccd4",
+   "coletado_em_utc": "2026-12-30T07:55:50+00:00"
+  },
+  "09-12": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Setembro/1/10-09-2026-postosfimdesemana.png",
+   "arquivo": "09-12.png",
+   "bytes": 286392,
+   "sha256": "17c0e40f197a13b09c17030e96de4abb87a8fe1cc67a540a1c48e859c5d7b027",
+   "coletado_em_utc": "2026-12-30T07:55:52+00:00"
+  },
+  "09-19": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Setembro/3/17-09-2026-SMS-000.jpeg",
+   "arquivo": "09-19.jpeg",
+   "bytes": 322962,
+   "sha256": "3d75a797b7ba9ef4bebbe10dbfdf1277e2e7afd938895da41735566ddfd9ddfd",
+   "coletado_em_utc": "2026-12-30T07:55:54+00:00"
+  },
+  "10-03": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/02-10-2026-Posto.jpeg",
+   "arquivo": "10-03.jpeg",
+   "bytes": 301648,
+   "sha256": "bd974fdbb97777e73ffe47c92ef0955a6cb3ea8fe396eb68daa4f21702fae864",
+   "coletado_em_utc": "2026-12-30T07:55:56+00:00"
+  },
+  "10-17": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/1/16-10-2026-SMS.png",
+   "arquivo": "10-17.png",
+   "bytes": 2138376,
+   "sha256": "2c3684c564c22a86852e0c48c51dd1a65186d9b8d1ddf53ed59d78f0f348874c",
+   "coletado_em_utc": "2026-12-30T07:55:59+00:00"
+  },
+  "11-07": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/1/06-11-2026-SMS-Postos.jpeg",
+   "arquivo": "11-07.jpeg",
+   "bytes": 127395,
+   "sha256": "88aba39c2921823126037ce1c8c63b1d0e93876c4eaf733b59e7975c51e58037",
+   "coletado_em_utc": "2026-12-30T07:56:00+00:00"
+  },
+  "11-14": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/3/13-11-2026-Postos.png",
+   "arquivo": "11-14.png",
+   "bytes": 86426,
+   "sha256": "a17c23534cfe6ace8a49bc2ed110b3f963e667d22de1a9c12959d26411cd9db1",
+   "coletado_em_utc": "2026-12-30T07:56:02+00:00"
+  },
+  "11-28": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/5/28--29-11_postosfimdesemana.png",
+   "arquivo": "11-28.png",
+   "bytes": 179279,
+   "sha256": "f93eb4f4abf1ba5b6fe19cd15aa6c18ab6a596bfd40780f1c6c08b3189732a70",
+   "coletado_em_utc": "2026-12-30T07:56:04+00:00"
+  },
+  "12-05": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Dezembro/04-12-2026-Postos.jpeg",
+   "arquivo": "12-05.jpeg",
+   "bytes": 339588,
+   "sha256": "dd69453ba0e095ce6458ca818c73f4a0fff45e5cec683273bd7ac9a8bdb14481",
+   "coletado_em_utc": "2026-12-30T07:56:06+00:00"
+  },
+  "12-12": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Dezembro/1/11-12-2026-Postos.jpeg",
+   "arquivo": "12-12.jpeg",
+   "bytes": 142568,
+   "sha256": "d9b7aa6982c8c90d8e63a2332af3bacbfbeee4740b4c3941b17175ce15f0fb0d",
+   "coletado_em_utc": "2026-12-30T07:56:08+00:00"
+  },
+  "12-19": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Dezembro/2/19e20.12_postosfimdesemana.jpg.jpeg",
+   "arquivo": "12-19.jpeg",
+   "bytes": 225494,
+   "sha256": "5d57ca00e5d47eb8ed90b27cedad138393088e3f8ebc145aab61d5e340916e3e",
+   "coletado_em_utc": "2026-12-30T07:56:10+00:00"
+  },
+  "04-04": {
+   "url": "https://www.fortaleza.ce.gov.br/images/0710/1_4_SMS.jpeg",
+   "arquivo": "04-04.jpeg",
+   "bytes": 284678,
+   "sha256": "ede256d23556e6c395c012a52dc187a962a804af1ae18c9c4089da14f425198f",
+   "coletado_em_utc": "2026-12-30T08:01:42+00:00"
+  },
+  "06-06": {
+   "url": "https://ms.dados.sms.fortaleza.ce.gov.br/Postosabertos04a06_06.pdf",
+   "arquivo": "06-06.pdf",
+   "bytes": 109431,
+   "sha256": "85b98d8ab9ad4e5e47a17370f025143903e52491b51adbfe52c21ff4fc2ecab3",
+   "coletado_em_utc": "2026-12-30T08:01:44+00:00"
+  },
+  "09-05": {
+   "url": "https://www.fortaleza.ce.gov.br/images/0119/03_09_2026_Postos_abertos.jpeg",
+   "arquivo": "09-05.jpeg",
+   "bytes": 308305,
+   "sha256": "90b55a2d41de01bdecad909daea5c15df316fc32ae0d8e202f49813a598ecabb",
+   "coletado_em_utc": "2026-12-30T08:01:46+00:00"
+  },
+  "10-10": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/08-10-2026-SMS-postos.jpeg",
+   "arquivo": "10-10.jpeg",
+   "bytes": 135337,
+   "sha256": "11c77dfbba73007b09f1ab19892d943d0fcc61965f3e6985293df5da2444a69a",
+   "coletado_em_utc": "2026-12-30T08:01:48+00:00"
+  },
+  "10-31": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Outubro/3/30 a 02 Postos fim de semana.png",
+   "arquivo": "10-31.png",
+   "bytes": 293648,
+   "sha256": "e81450044a84cbfa3cf9363d3997a5af2e52dd4e20674ca64b643622e934e436",
+   "coletado_em_utc": "2026-12-30T08:01:50+00:00"
+  },
+  "11-21": {
+   "url": "https://www.fortaleza.ce.gov.br/images/images3/midias/2026/Novembro/4/19-11-2026-Postos.png",
+   "arquivo": "11-21.png",
+   "bytes": 442472,
+   "sha256": "28d2acceda389a720d1db566f5103c008e26e663973ac238f852be0792bec254",
+   "coletado_em_utc": "2026-12-30T08:01:52+00:00"
+  }
+ },
+ "coletas": [
+  {
+   "id": "copdc_2025",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/de0b5257-3163-4176-acf8-27bde37b934c/resource/7543af75-a5c7-40c4-a5a4-35098ea05601/download/ocorrencias_defesa_civil_2025_dados_abertos.csv",
+   "coletado_em_utc": "2026-12-30T01:44:02+00:00",
+   "licenca": "cc-by, pelo filtro de licença do catálogo do portal (a página do conjunto não mostra)",
+   "http_status": 200,
+   "last_modified": "Wed, 10 Jun 2026 19:39:53 GMT",
+   "bytes": 698,
+   "sha256": "749db635d5a14120a7a59573ec26425a23f070a00069d1f50c827b66e1136593",
+   "arquivo": "raw/copdc_2025.csv",
+   "nota": "Único ano publicado em 29/12/2026. Total da cidade por mês e tipo; sem bairro"
+  },
+  {
+   "id": "limpezas_2025",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/538d65ef-8750-4f11-85cb-892c20b5748c/resource/4fe76cf8-162e-4aee-a23e-834416899c3f/download/intervencoes_recursos_hidricos_fortaleza_2025.csv",
+   "coletado_em_utc": "2026-12-30T01:46:39+00:00",
+   "licenca": "cc-by, pelo filtro de licença do catálogo do portal (a página do conjunto não mostra)",
+   "http_status": 200,
+   "last_modified": "Mon, 15 Jun 2026 13:35:00 GMT",
+   "bytes": 25034,
+   "sha256": "6d88814b1eecfd8d91d311d255d7b983b7765120a8210d47de854db82d851187",
+   "nota": "Único ano publicado em 29/12/2026. 75 registros. Colunas de operador e de observações removidas por trazer nomes; original não guardado. Duas marcas sim/não resumem as observações",
+   "sha256_guardado": "afc0d2198f278554753c77c676629678059413427653b42438c5af56c3a1409b",
+   "arquivo": "raw/limpezas_2025_sem_nomes.csv"
+  },
+  {
+   "id": "xiringadores",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/a2238b7b-b95a-4168-a556-9a4e767f088b/resource/07234eda-3062-4563-b09f-61882a04f45c/download/xiringadores.geojson",
+   "coletado_em_utc": "2026-12-30T01:44:33+00:00",
+   "licenca": "Não informada no catálogo do portal",
+   "http_status": 200,
+   "last_modified": "Fri, 07 Jun 2024 19:06:10 GMT",
+   "bytes": 1634,
+   "sha256": "eae0e412a3338629ca7266dae8624a9b0962dadcbeb84e4d99e59940c30a54ec",
+   "arquivo": "raw/xiringadores.geojson",
+   "nota": "Atualizado em 07/06/2024. Dez pontos no mapa; segundo a imprensa, só oito foram instalados, e saíram em 2024"
+  },
+  {
+   "id": "limpeza_lagoas_2020_2021",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/28fdc12f-a288-4350-bc4d-9fac21e0cb10/resource/2e23d048-dabf-4620-8808-c337add22bc0/download/limpeza-publica-limpeza-de-lagoas.geojson",
+   "coletado_em_utc": "2026-12-30T01:44:44+00:00",
+   "licenca": "Não informada (docs/legal/FONTES_SPRINT3.md)",
+   "http_status": 200,
+   "last_modified": "Mon, 20 Nov 2023 14:24:41 GMT",
+   "bytes": 66858,
+   "sha256": "4193581ba0023397a729ad05c86babdec91d95a255c93b21685f1b39a12ee5ac",
+   "arquivo": "raw/limpeza_lagoas_2020_2021.geojson"
+  },
+  {
+   "id": "canais_portal",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/277f1c08-712b-41df-88ad-9d9d8d1a353b/resource/ede6bd64-d950-4457-8a9a-62fd15ab5ab7/download/meio-ambiente-canais.geojson",
+   "coletado_em_utc": "2026-12-30T01:44:54+00:00",
+   "licenca": "cc-by, pelo filtro de licença do catálogo do portal (a página do conjunto não mostra)",
+   "http_status": 200,
+   "last_modified": "Fri, 05 Jan 2024 17:26:53 GMT",
+   "bytes": 481247,
+   "sha256": "722b071df9a716ae7000f83430c9eb4e994a5493bce70026ada07ea76a6a1b8c",
+   "arquivo": "raw/canais_portal.geojson"
+  },
+  {
+   "id": "drenagem_2024",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/576caf4e-3e39-46df-97e3-80f4aa3f5bfc/resource/590f7cb2-072c-44ac-8a54-82a45e11a45b/download/rede_drenagem_fortaleza_2024.kml",
+   "coletado_em_utc": "2026-12-30T01:45:05+00:00",
+   "licenca": "gfdl, conforme docs/legal/FONTES_SPRINT3.md",
+   "http_status": 200,
+   "last_modified": "Fri, 09 Aug 2024 11:48:00 GMT",
+   "bytes": 2396749,
+   "sha256": "83084cbae479a83d5bc5689c948030eaec7b93d91f2d524a74755b7e99cdf573",
+   "arquivo": "raw/drenagem_2024.kml",
+   "nota": "O nome diz 2024, mas todos os trechos têm ano de referência 2020 (Seinf)"
+  },
+  {
+   "id": "drenagem_antiga",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/576caf4e-3e39-46df-97e3-80f4aa3f5bfc/resource/715985de-0f09-49ec-8a09-791d3a166691/download/drenagem_for.kmz",
+   "coletado_em_utc": "2026-12-30T01:45:17+00:00",
+   "licenca": "gfdl, conforme docs/legal/FONTES_SPRINT3.md",
+   "http_status": 200,
+   "last_modified": "Thu, 22 Dec 2022 16:06:53 GMT",
+   "bytes": 341377,
+   "sha256": "455245e83ff1d94c1548274593ea6590f030411d8cf2e8c90bf75bb634596b9f",
+   "arquivo": "raw/drenagem_antiga.kmz"
+  },
+  {
+   "id": "recursos_hidricos_kml",
+   "url": "https://dados.fortaleza.ce.gov.br/dataset/538d65ef-8750-4f11-85cb-892c20b5748c/resource/d20d7df6-28dd-42b1-a3b5-29dc07d92300/download/rh_fortaleza_2025.kml",
+   "coletado_em_utc": "2026-12-30T01:45:28+00:00",
+   "licenca": "cc-by, pelo filtro de licença do catálogo do portal (a página do conjunto não mostra)",
+   "http_status": 200,
+   "last_modified": "Wed, 21 Oct 2026 13:43:44 GMT",
+   "bytes": 25910529,
+   "sha256": "98d0d78c40d57b2ccfadb5ea3870b42bba2c6c7ac3b9714cf4199c3c8026eb55",
+   "arquivo": "raw/recursos_hidricos_2025.kml",
+   "nota": "O nome diz 2025, mas a geometria é de 2016 a 2020. O campo Limpeza_2025 traz só a situação, sem data"
+  },
+  {
+   "id": "fm_canais",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=92",
+   "coletado_em_utc": "2026-12-30T01:45:55+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 480473,
+   "sha256": "bfd34ffb4033f2906bd7fe6db821c02b6d7166143212554fbd77aad8f0811ac2",
+   "arquivo": "raw/fm_canais.geojson"
+  },
+  {
+   "id": "fm_lagoas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=93",
+   "coletado_em_utc": "2026-12-30T01:45:57+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 1916526,
+   "sha256": "ea3c4517c387ca6fe39a1e8d5e5e772791fd1f233b361aa0bb6e50117b0924e5",
+   "arquivo": "raw/fm_lagoas.geojson"
+  },
+  {
+   "id": "fm_limpeza_lagoas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=330",
+   "coletado_em_utc": "2026-12-30T01:46:00+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 66858,
+   "sha256": "799f09b939b818d6d3ff5e7614afeed867792976a2739435ca4c3201c3716ee8",
+   "arquivo": "raw/fm_limpeza_lagoas.geojson"
+  },
+  {
+   "id": "fm_uaps",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=824",
+   "coletado_em_utc": "2026-12-30T01:46:01+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 61706,
+   "sha256": "462e5fba64406ff03ddb768589cdf9e14319df320767cb079780ac2485134251",
+   "arquivo": "raw/fm_uaps.geojson"
+  },
+  {
+   "id": "fm_upas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=825",
+   "coletado_em_utc": "2026-12-30T01:46:03+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 2934,
+   "sha256": "7bd8b75804fdf44189e4d1f34c1974f5a7f9cc055b68883392dc21d2a04ef7c2",
+   "arquivo": "raw/fm_upas.geojson",
+   "nota": "Traz só 6 UPAs; a Prefeitura cita 12 em 24/12/2026. Não usar como lista completa"
+  },
+  {
+   "id": "fm_pracas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=99",
+   "coletado_em_utc": "2026-12-30T01:46:04+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 345955,
+   "sha256": "a783548cd1de98df1611cba5eebb89118803767ec43a08e85bcaae9b7e6a42d2",
+   "arquivo": "raw/fm_pracas.geojson",
+   "nota": "Ano de referência 2019. Contorno das praças, sem horário, sombra ou água"
+  },
+  {
+   "id": "fm_ciclovias",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=578",
+   "coletado_em_utc": "2026-12-30T01:46:06+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 231611,
+   "sha256": "697363e6c50451b636bbc24946e3cd8c012bf44da8e8d1cf5aebd1753134d590",
+   "arquivo": "raw/fm_ciclovias.geojson"
+  },
+  {
+   "id": "fm_ciclofaixas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=819",
+   "coletado_em_utc": "2026-12-30T01:46:07+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 293480,
+   "sha256": "acc530871f4e3fb13caa6076a5ae1c781d6a85e5c98d418a4e3897bf15328348",
+   "arquivo": "raw/fm_ciclofaixas.geojson"
+  },
+  {
+   "id": "fm_ciclorrotas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=576",
+   "coletado_em_utc": "2026-12-30T01:46:09+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 27760,
+   "sha256": "a47f412e8856c638eedd43c47c17767344d2c87e8d60c6d3e623b904c78a0bd8",
+   "arquivo": "raw/fm_ciclorrotas.geojson"
+  },
+  {
+   "id": "fm_bairros",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=21",
+   "coletado_em_utc": "2026-12-30T01:46:10+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 830386,
+   "sha256": "b4269396f6e0cb390c9146f24c99242619bdc6493e4abe6b4bf4a0939e0f25ac",
+   "arquivo": "raw/fm_bairros.geojson"
+  },
+  {
+   "id": "fm_areninhas",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=348",
+   "coletado_em_utc": "2026-12-30T03:04:25+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 62426,
+   "sha256": "81e229c9f7b96024471edfd437e88146566444fa1ba8cd2d0180e770b6304c5a",
+   "arquivo": "raw/fm_areninhas.geojson",
+   "nota": "Ano de referência 2021. Pontos, sem horário, sombra ou água"
+  },
+  {
+   "id": "fm_parques_urbanos",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=86",
+   "coletado_em_utc": "2026-12-30T03:04:26+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 151153,
+   "sha256": "d69ce7d6ef04202df86b2d1bd19cd5ddf61cf52ed41fac740a4883c10d99aeff",
+   "arquivo": "raw/fm_parques_urbanos.geojson",
+   "nota": "Ano de referência 2023. Contorno legal; não traz o Parque do Cocó, que é estadual"
+  },
+  {
+   "id": "fm_faixa_de_praia",
+   "url": "https://mapas.fortaleza.ce.gov.br/api/v1/geojson?id=89",
+   "coletado_em_utc": "2026-12-30T03:04:28+00:00",
+   "licenca": "Sem licença padronizada; termo da página da API permite uso com citação da fonte (docs/legal/MATRIZ_LICENCAS_ATRIBUICAO.md)",
+   "http_status": 200,
+   "last_modified": null,
+   "bytes": 337611,
+   "sha256": "2f26f6fc9d7eb061e453f3d94ea8536c82955b7052265889fb0a6812886fffce",
+   "arquivo": "raw/fm_faixa_de_praia.geojson",
+   "nota": "Ano de referência 2019. Contorno da faixa de praia para gestão, sem horário, sombra ou água"
+  }
+ ]
+}

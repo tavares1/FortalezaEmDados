@@ -6,22 +6,28 @@ Quantas pessoas moram em rua sem árvore? O que mudou no seu bairro? O que diz a
 
 Este projeto junta essas peças, confere cada número na fonte e explica em português claro. É aberto, gratuito e feito para a cidade.
 
-> 🚧 **Estamos no começo.** Já conferimos as primeiras fontes e montamos a base de bairros. Ainda não existe site nem aplicativo para consultar.
+> 🚧 **Estamos no começo.** Já temos a primeira história completa e uma página pronta, que ainda não está no ar. Tudo é rascunho até a revisão de um advogado e de um profissional de saúde.
 
-## 🌡️ Especial: o calor, a chuva e a dengue em 2027
+## Do calorão à chuva: onde Fortaleza se protege?
 
-**O calorão é culpa do El Niño? Vem epidemia de dengue por aí?** Fomos conferir. A resposta honesta: ninguém consegue garantir, mas já dá para saber quem precisa de cuidado e o que fazer agora.
+[![Do calorão à chuva: onde Fortaleza se protege?](site/cartoes/previa-1200x630.png)](reports/010-do-calorao-a-chuva.md)
 
-- **2026 não foi o ano mais quente da história.** Até 22 de dezembro, foi o 9º desde 1940. O que chamou atenção foram as **noites quentes**: só 2021 teve mais.
-- **Não dá para pôr a culpa no El Niño.** A maior parte do calor de outubro a dezembro segue sem explicação segura.
-- **O histórico aponta mais para pouca chuva do que para muita.** Das 9 estações chuvosas depois de um El Niño forte, 7 foram secas. Mas em 2024 choveu 65% acima da média.
-- **Dengue: não dá para dizer que vai estourar, nem que não vai.** Os casos costumam subir na virada do ano. A hora de tampar a água e preparar os postos é agora.
-- **Onde a renda é menor, falta mais árvore.** Ali, 51% vivem em quadra sem árvore. Onde a renda é maior, são 26%.
-- **O plano da Prefeitura contra a dengue se contradiz.** O texto diz que o limite de epidemia não foi superado em 2022. O gráfico, na página seguinte, mostra três semanas acima.
+**Fortaleza tem onde se proteger do calor e da chuva, mas nem sempre aberto, perto ou pronto na hora da necessidade.**
 
-**[Leia o texto completo, com o que fazer e as perguntas para cobrar →](reports/009-calor-chuva-e-dengue-o-que-sabemos.md)**
+- **O posto é perto. E no domingo?** De segunda a sexta, 87% dos moradores têm um posto de saúde a até 1 km. No domingo, contando os postos que a Prefeitura anunciou com atendimento, foram 11% ou menos em metade dos 43 domingos de 2026 que conseguimos medir.
+- **O posto fica mais perto de quem tem menos renda.** Biblioteca, museu e centro cultural abertos no domingo, não: esses alcançam mais quem tem mais renda.
+- **Escola com ar não é sala com ar.** Em 2025, 68,3% das escolas municipais tinham ao menos uma sala climatizada. Das salas, só 25,5%.
+- **O plano de calor lembra de quem vive na rua, mas não diz o que fazer por essas pessoas.** Isso é o que está escrito, não o que foi feito.
+- **Ano seco também tem temporal.** Foi assim nas 7 estações chuvosas secas que comparamos.
+- **Das 10 obras com drenagem iniciadas em 2026, só uma tem fim previsto antes de fevereiro,** quando a chuva começa.
 
-<sub>Rascunho auditado por agentes de IA; falta a revisão jurídica. Não é orientação médica. Fontes: Copernicus/ECMWF (ERA5, via Open-Meteo, CC BY 4.0, dados adaptados), NOAA, IBGE (Censo 2022), Funceme, InfoDengue e Secretaria Municipal da Saúde.</sub>
+**[Leia a história completa, com o que fazer hoje e o que perguntar à Prefeitura →](reports/010-do-calorao-a-chuva.md)**
+
+<sub>Rascunho auditado por agentes de IA. Não é orientação médica: em emergência, ligue 192. Distâncias em linha reta. Fontes: Prefeitura de Fortaleza, IBGE, INEP, Funceme e TCE-CE. Fontes e licenças de cada arquivo em [FONTES.md](data/sprint4/FONTES.md).</sub>
+
+### 🌡️ E o El Niño? E a dengue em 2027?
+
+2026 não foi o ano mais quente da história, mas as noites quentes chamaram atenção: desde 1940, só 2021 teve mais. Não dá para pôr a culpa no El Niño, nem para garantir que a dengue vai estourar. **[Veja o que dá e o que não dá para dizer →](reports/009-calor-chuva-e-dengue-o-que-sabemos.md)**
 
 ## O que já descobrimos
 
@@ -55,7 +61,7 @@ O portal de dados abertos da Prefeitura lista 640 conjuntos de dados. Em **279 d
 
 O plano inicial do projeto tinha números errados. Conferimos, corrigimos e deixamos tudo registrado. O que não conseguimos confirmar aparece como **pendente**, não como verdade.
 
-**[Veja os 153 fatos e a situação de cada um →](reports/facts/FACTS_LOG.md)**
+**[Veja os 194 fatos e a situação de cada um →](reports/facts/FACTS_LOG.md)**
 
 ## Para quem é
 
@@ -69,15 +75,16 @@ Você pergunta do seu jeito, por exemplo *"como é a arborização no Bom Jardim
 
 Próximos passos:
 
-1. Cruzar informações por pedacinhos do mapa, e não só por bairro.
-2. Fazer um retrato do verde na cidade.
-3. Abrir as primeiras consultas por inteligência artificial, sempre com a fonte junto.
+1. Montar uma base de saúde de Fortaleza, com nascimentos, internações, vacinas e atendimentos.
+2. Colocar a página no ar.
+3. Fazer um retrato do verde na cidade.
+4. Abrir as primeiras consultas por inteligência artificial, sempre com a fonte junto.
 
 ## Por que confiar
 
 - **Tudo tem fonte.** Sem fonte, não vira fato.
-- **Quem faz não aprova.** Agentes de IA diferentes, Claude e Gemini, fazem e auditam o trabalho um do outro. Das 11 entregas até agora, oito foram reprovadas na primeira auditoria e tiveram de ser corrigidas. Quando os dois lados foram do mesmo modelo, o laudo avisa.
-- **Gente não vira alvo.** Não publicamos dados pessoais nem rankings de "bairro mais perigoso".
+- **Quem faz não aprova.** Agentes de IA diferentes, Claude e Gemini, fazem e auditam o trabalho um do outro. Das 19 entregas até agora, 14 foram reprovadas na primeira auditoria e tiveram de ser corrigidas. Quando os dois lados foram do mesmo modelo, o laudo avisa.
+- **Gente não vira alvo.** Não publicamos dados pessoais, contagens de saúde menores que 10 nem rankings de "bairro mais perigoso".
 - **Dizemos o que falta.** Os reports são rascunhos, e as análises jurídicas feitas por IA ainda precisam da revisão de um advogado.
 
 **Vai publicar algo?** Confira a situação do fato na lista e abra a fonte original. Se achar um erro, avise: corrigir faz parte do projeto.
@@ -97,6 +104,8 @@ Procuramos especialmente **advogados** (direito público, urbanístico e proteç
 | Quero ver | Onde |
 | :--- | :--- |
 | Todos os fatos e sua situação | [Registro de fatos](reports/facts/FACTS_LOG.md) |
+| Do calorão à chuva: a história completa | [Report 010 (rascunho)](reports/010-do-calorao-a-chuva.md) |
+| As contas de cada parte da história | [reports/sprint4](reports/sprint4) |
 | Calor, chuva e dengue em 2027 | [Report 009 (rascunho)](reports/009-calor-chuva-e-dengue-o-que-sabemos.md) |
 | O que fazer no calor: 19 medidas | [Report 008 (rascunho)](reports/008-o-que-fazer-no-calor.md) |
 | Onde moram as pessoas mais sensíveis ao calor | [Report 004 (rascunho)](reports/004-grade-e-exposicao.md) |
@@ -106,6 +115,9 @@ Procuramos especialmente **advogados** (direito público, urbanístico e proteç
 | Tabelas de bairros e regionais | [data/sprint2/canonico](data/sprint2/canonico) |
 | As auditorias, inclusive as reprovações | [reports/auditoria](reports/auditoria) |
 | Como o projeto funciona | [docs/governance](docs/governance) |
+| A equipe de agentes, os instrumentos e as lições | [docs/equipe](docs/equipe/README.md) |
+| O que foi bom e ruim na última etapa | [Avaliação da Sprint 4](docs/sprints/sprint-4/RETROSPECTIVA.md) |
+| Identidade visual e página | [Guia](docs/design/GUIA.md) e [site](site) |
 
 ## Licença
 

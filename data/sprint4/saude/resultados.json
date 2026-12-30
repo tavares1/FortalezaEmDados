@@ -1,0 +1,184 @@
+{
+ "calendario": {
+  "Leptospirose": {
+   "fev_mai_media": 54.3,
+   "fev_mai_menor": 37.5,
+   "fev_mai_maior": 75.0,
+   "anos_acima_de_um_terco": 11,
+   "anos_pico_fev_mai": 10,
+   "anos_retirados": [],
+   "anos": 11,
+   "casos": 389
+  },
+  "Diarreia": {
+   "fev_mai_media": 51.4,
+   "fev_mai_menor": 30.8,
+   "fev_mai_maior": 61.6,
+   "fev_mai_sem_2020_2021": 50.3,
+   "anos_acima_de_um_terco": 10,
+   "anos_pico_fev_mai": 10,
+   "fev_mai_sem_2020_a_2023": 49.5,
+   "anos_retirados": [],
+   "anos": 11,
+   "casos": 75665
+  },
+  "Dengue": {
+   "fev_mai_media": 56.6,
+   "fev_mai_menor": 31.9,
+   "fev_mai_maior": 82.8,
+   "fev_mai_sem_2020_2021": 59.8,
+   "anos_acima_de_um_terco": 10,
+   "anos_pico_fev_mai": 10,
+   "fev_mai_sem_2020_a_2023": 61.6,
+   "anos_retirados": [],
+   "anos": 11,
+   "casos": 259360
+  },
+  "Chikungunya": {
+   "fev_mai_media": 51.0,
+   "fev_mai_menor": 33.2,
+   "fev_mai_maior": 86.1,
+   "fev_mai_sem_2020_2021": 53.8,
+   "anos_acima_de_um_terco": 10,
+   "anos_pico_fev_mai": 7,
+   "fev_mai_sem_2020_a_2023": 53.7,
+   "anos_retirados": [],
+   "anos": 11,
+   "casos": 129434
+  },
+  "Escorpião": {
+   "fev_mai_media": 35.1,
+   "fev_mai_menor": 30.0,
+   "fev_mai_maior": 38.4,
+   "fev_mai_sem_2020_2021": 36.0,
+   "anos_acima_de_um_terco": 8,
+   "anos_pico_fev_mai": 6,
+   "fev_mai_sem_2020_a_2023": 35.9,
+   "anos_retirados": [
+    2017
+   ],
+   "anos": 10,
+   "casos": 28368
+  }
+ },
+ "diarreia": {
+  "registros": 75772,
+  "plano_a_pct": 79.1
+ },
+ "leptospirose": {
+  "fortaleza": {
+   "casos": 350,
+   "mortes": 59,
+   "letalidade": 16.9,
+   "ic_menor": 13.3,
+   "ic_maior": 21.1
+  },
+  "brasil": {
+   "casos": 31759,
+   "mortes": 2844,
+   "letalidade": 9.0,
+   "ic_menor": 8.6,
+   "ic_maior": 9.3
+  },
+  "demais_capitais": {
+   "casos": 9022,
+   "mortes": 951,
+   "letalidade": 10.5,
+   "ic_menor": 9.9,
+   "ic_maior": 11.2
+  },
+  "resto_do_ceara": {
+   "casos": 296,
+   "mortes": 16,
+   "letalidade": 5.4,
+   "ic_menor": 3.4,
+   "ic_maior": 8.6
+  },
+  "so_exame": {
+   "fortaleza": {
+    "casos": 316,
+    "mortes": 48,
+    "letalidade": 15.2,
+    "ic_menor": 11.7,
+    "ic_maior": 19.6
+   },
+   "brasil": {
+    "casos": 26024,
+    "mortes": 1906,
+    "letalidade": 7.3,
+    "ic_menor": 7.0,
+    "ic_maior": 7.6
+   }
+  },
+  "so_desfecho_conhecido": {
+   "fortaleza": {
+    "casos": 332,
+    "mortes": 59,
+    "letalidade": 17.8,
+    "ic_menor": 14.0,
+    "ic_maior": 22.2
+   },
+   "brasil": {
+    "casos": 29056,
+    "mortes": 2844,
+    "letalidade": 9.8,
+    "ic_menor": 9.5,
+    "ic_maior": 10.1
+   }
+  },
+  "homens_pct": 79.1,
+  "demais_capitais_sem_rio_branco_pct_aproximado": 12,
+  "2015_2019": {
+   "fortaleza": {
+    "casos": 170,
+    "mortes": 36,
+    "letalidade": 21.2,
+    "ic_menor": 15.7,
+    "ic_maior": 27.9
+   },
+   "brasil": {
+    "casos": 17199,
+    "mortes": 1492,
+    "letalidade": 8.7,
+    "ic_menor": 8.3,
+    "ic_maior": 9.1
+   }
+  },
+  "2020_2024": {
+   "fortaleza": {
+    "casos": 180,
+    "mortes": 23,
+    "letalidade": 12.8,
+    "ic_menor": 8.7,
+    "ic_maior": 18.4
+   },
+   "brasil": {
+    "casos": 14560,
+    "mortes": 1352,
+    "letalidade": 9.3,
+    "ic_menor": 8.8,
+    "ic_maior": 9.8
+   }
+  },
+  "atendimento_no_dia_da_internacao_pct": 90.9
+ },
+ "calor": {
+  "fortaleza": [
+   50861,
+   0
+  ],
+  "capitais": 15,
+  "capitais_com_zero": 9,
+  "ceara_inteiro": 0,
+  "fortaleza_2026_parcial": [
+   10879,
+   0
+  ],
+  "ultima_morte_2026": "202608",
+  "outras": [
+   748316,
+   "<10"
+  ],
+  "esperado_se_como_as_outras": "menos de 1"
+ }
+}
